@@ -1,0 +1,81 @@
+import Foundation
+
+/// One album from an Apple Music search.
+struct CatalogCandidate: Sendable {
+    var id: String
+    var title: String
+    var artist: String
+    var year: Int?
+    var trackCount: Int
+    var isSingle = false
+    var isExplicit = false
+    var isClean = false
+    var artwork: String?
+    var color: String?
+}
+
+/// Picks the search result that really is the album a recipe names.
+/// Returning nothing is better than returning the wrong album.
+enum AlbumMatcher {
+    private static let unwanted: Set<String> = [
+        "instrumental", "instrumentals", "karaoke", "tribute", "chopped", "screwed", "remix", "remixes", "remixed",
+    ]
+
+    static func best(for recipe: RecipeAlbum, in candidates: [CatalogCandidate]) -> CatalogCandidate? {
+        var best: (candidate: CatalogCandidate, score: Int)?
+        for candidate in candidates {
+            guard let score = score(candidate, for: recipe) else { continue }
+            if best == nil || score > best!.score { best = (candidate, score) }
+        }
+        return best?.candidate
+    }
+
+    static func score(_ candidate: CatalogCandidate, for recipe: RecipeAlbum) -> Int? {
+        guard !candidate.isSingle, candidate.trackCount >= 6 else { return nil }
+
+        let artist = normalize(candidate.artist)
+        let names = ([recipe.artist] + (recipe.aliases ?? [])).map(normalize)
+        guard names.contains(where: { containsWords(artist, $0) || containsWords($0, artist) }) else { return nil }
+
+        let wanted = normalize(recipe.title)
+        let title = normalize(candidate.title)
+        let extraWords = Set(title.split(separator: " ").map(String.init))
+            .subtracting(wanted.split(separator: " ").map(String.init))
+        guard extraWords.isDisjoint(with: unwanted) else { return nil }
+
+        var score: Int
+        if title == wanted {
+            score = 100
+        } else if normalize(withoutBrackets(candidate.title)) == normalize(withoutBrackets(recipe.title)) {
+            score = 80
+        } else {
+            return nil
+        }
+        if candidate.isExplicit { score += 5 }
+        if candidate.isClean { score -= 30 }
+        if let year = candidate.year, abs(year - recipe.year) <= 1 { score += 10 }
+        return score
+    }
+
+    /// Lowercase words with accents and punctuation removed, so "Cee-Lo" equals "Cee Lo".
+    static func normalize(_ text: String) -> String {
+        let plain = text
+            .folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US"))
+            .replacingOccurrences(of: "&", with: " and ")
+            .replacingOccurrences(of: "['’‘`.]", with: "", options: .regularExpression)
+        return plain
+            .components(separatedBy: CharacterSet.alphanumerics.inverted)
+            .filter { !$0.isEmpty }
+            .joined(separator: " ")
+    }
+
+    private static func withoutBrackets(_ text: String) -> String {
+        let stripped = text.replacingOccurrences(
+            of: "\\s*[\\(\\[][^\\)\\]]*[\\)\\]]", with: "", options: .regularExpression)
+        return stripped.isEmpty ? text : stripped
+    }
+
+    private static func containsWords(_ text: String, _ words: String) -> Bool {
+        !words.isEmpty && " \(text) ".contains(" \(words) ")
+    }
+}

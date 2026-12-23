@@ -1,0 +1,23 @@
+# Crates
+
+An album-only music discovery app and player for iPhone, built on Apple Music. It should feel like a record store: big covers, bins to flip through, and no end of crates to dig in.
+
+**Status:** one complete crate, "Atlanta Hip-Hop, 1994–2006", with a wall of covers, Flip through, an album page and a mini player. Next up are the Floor (home) and the Aisles.
+
+## Run it
+
+Open `Crates.xcodeproj` in Xcode, choose an iPhone, and press Run. You need an Apple Music subscription, and an app ID registered with MusicKit in a paid Apple developer account.
+
+Apple Music requests don't work in the Simulator, so it shows sample albums with drawn covers.
+
+## How it fits together
+
+- `Crates/Recipes`: crates written ahead of time, as lists of artist, title and year.
+- `Crates/Music`: matches a recipe to the Apple Music catalog and remembers the result on the phone.
+- `Crates/Crate`, `Crates/Album`, `Crates/Player`: the screens and playback.
+- `Crates/Design`: the Walnut look, and loading of cover art.
+- `CratesTests`: tests for matching, filling a crate and flipping.
+
+Check a new recipe before shipping it:
+
+    python3 scripts/check_recipe.py Crates/Recipes/atlanta-hip-hop.json
