@@ -62,10 +62,10 @@ struct RecipeTests {
         "contentRating":"explicit","artwork":{"url":"https://x/{w}x{h}.jpg","bgColor":"112233"},"playParams":{"id":"1"}}},
         {"id":"2","attributes":{"name":"C","artistName":"D"}}]}}}
         """
-        let found = try SearchPayload.candidates(from: Data(json.utf8))
+        let found = try JSONDecoder().decode(SearchPayload.self, from: Data(json.utf8)).candidates
         #expect(found.count == 1 && found[0].year == 1996 && found[0].isExplicit)
         #expect(CoverStore.address(found[0].artwork, size: .wall)?.absoluteString == "https://x/600x600.jpg")
-        #expect(try SearchPayload.candidates(from: Data(#"{"results":{}}"#.utf8)).isEmpty)
+        #expect(try JSONDecoder().decode(SearchPayload.self, from: Data(#"{"results":{}}"#.utf8)).candidates.isEmpty)
     }
 }
 
@@ -77,6 +77,7 @@ private struct PatchySource: AlbumSource {
         return CrateAlbum(id: recipe.key, title: recipe.title, artist: recipe.artist, year: recipe.year, artwork: nil, color: nil)
     }
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack] { [] }
+    func pools(partial: @Sendable (Pools) async -> Void) async -> Pools { Pools() }
 }
 
 @MainActor
@@ -115,5 +116,65 @@ struct FlipMathTests {
         #expect(FlipMath.held(0.9, index: 3, count: 10) == 0.9)
         #expect(FlipMath.window(around: 0, count: 1) == [0])
         #expect(FlipMath.window(around: 9, count: 10).last == 9)
+    }
+}
+
+struct StockingTests {
+    private let now = Date(timeIntervalSince1970: 1_798_000_000) // late December 2026
+
+    private func album(_ title: String, by artist: String = "Artist", _ released: String, compilation: Bool = false) -> PoolAlbum {
+        PoolAlbum(album: CrateAlbum(id: title + artist, title: title, artist: artist, year: Int(released.prefix(4))!, artwork: nil, color: nil),
+                  released: released, isCompilation: compilation)
+    }
+
+    @Test func leavesOutSinglesAndEPs() {
+        #expect(!Stocking.isFullAlbum(title: "Song - Single", isSingle: false, tracks: 4))
+        #expect(!Stocking.isFullAlbum(title: "Four Songs - EP", isSingle: false, tracks: 5))
+        #expect(!Stocking.isFullAlbum(title: "Four Songs EP", isSingle: false, tracks: 6))
+        #expect(!Stocking.isFullAlbum(title: "Song", isSingle: true, tracks: 12))
+        #expect(Stocking.isFullAlbum(title: "A Love Supreme", isSingle: false, tracks: 4))
+        #expect(Stocking.isFullAlbum(title: "Deep", isSingle: false, tracks: 9))
+    }
+
+    @Test func sortsNewOldAndUnreleased() throws {
+        var pools = Pools()
+        pools.yourArtists = [album("Fresh", "2026-12-01"), album("Fresher", "2026-12-18"),
+                             album("Not out yet", "2027-02-01"), album("Hits", "2026-11-01", compilation: true)]
+            + (1...6).map { album("Old \($0)", "1999-01-0\($0)") }
+        pools.library = [album("Old 1", "1999-01-01")]
+        let crates = Stocking.crates(from: pools, now: now)
+        let new = try #require(crates.first { $0.id == "new-your-artists" })
+        #expect(new.albums.map(\.title) == ["Fresher", "Fresh"])
+        let deeper = try #require(crates.first { $0.id == "deeper" })
+        #expect(Set(deeper.albums.map(\.title)) == Set((2...6).map { "Old \($0)" }))
+        #expect(!crates.contains { $0.albums.contains { $0.title == "Not out yet" } })
+    }
+
+    @Test func splitsGenresIntoDecades() throws {
+        let jazz = (0..<30).map { album("J\($0)", "\($0 < 12 ? 1959 : 1965)-01-01") }
+        let crates = Stocking.crates(from: Pools(charts: [.init(genre: "Jazz", albums: jazz)]), now: now)
+        #expect(crates.first { $0.id == "genre-Jazz" }?.albums.count == 30)
+        #expect(crates.first { $0.id == "genre-Jazz-1960" }?.albums.count == 18)
+        #expect(crates.first { $0.id == "decade-1950" }?.albums.count == 12)
+        #expect(Set(crates.map(\.id)).count == crates.count)
+        #expect(Stocking.featured(from: crates, now: now).count <= 8)
+    }
+
+    @Test func countsEditionsAsOneAlbum() {
+        let albums = [album("Aquemini", by: "OutKast", "1998-09-29"), album("Aquemini (Deluxe)", by: "Outkast", "2018-01-01")].map(\.album)
+        #expect(Stocking.withoutRepeats(albums).count == 1)
+    }
+
+    @Test func readsMixedRecommendations() throws {
+        let json = """
+        {"data":[{"relationships":{"contents":{"data":[
+        {"id":"1","type":"albums","attributes":{"name":"A","artistName":"B","releaseDate":"1996","trackCount":12,"playParams":{"id":"1"}}},
+        {"id":"p","type":"playlists","attributes":{"name":"Mix"}},
+        {"id":"2","type":"albums","attributes":{"name":"C - EP","artistName":"D","releaseDate":"2020-01-01","trackCount":5,"playParams":{"id":"2"}}}
+        ]}}},{"relationships":{}}]}
+        """
+        let reply = try JSONDecoder().decode(RecommendationPayload.self, from: Data(json.utf8))
+        let albums = reply.data.flatMap { $0.relationships?.contents?.albums ?? [] }.compactMap(Stocking.album)
+        #expect(albums.map(\.album.id) == ["1"] && albums.first?.released == "1996-01-01")
     }
 }

@@ -1,20 +1,41 @@
 import SwiftUI
 
+enum Route: Hashable {
+    case aisle(Aisle)
+    /// Carries the crate itself, so a background refresh can't change it while it's open.
+    case crate(Crate)
+    case recipe
+}
+
 struct RootView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var path = NavigationPath(LaunchOptions.firstScreen.map { [$0] } ?? [])
 
     var body: some View {
         if model.access == .ready {
             VStack(spacing: 0) {
-                NavigationStack {
-                    // Step 3 puts the Floor here. Until then the app opens on its one crate.
-                    CrateView(store: model.crate)
+                NavigationStack(path: $path) {
+                    FloorView()
+                        .navigationDestination(for: Route.self) { route in
+                            switch route {
+                            case .aisle(let aisle): AisleView(aisle: aisle)
+                            case .recipe: RecipeCrateView(store: model.crate)
+                            case .crate(let crate):
+                                CrateView(name: crate.fullName, detail: crate.fullDetail, albums: crate.albums)
+                            }
+                        }
                         .navigationDestination(for: CrateAlbum.self) { AlbumView(album: $0) }
                 }
                 MiniPlayer()
             }
             .background(Theme.wall)
             .tint(Theme.ink)
+            .onChange(of: scenePhase, initial: true) { _, phase in
+                guard phase == .active else { return }
+                Task { await model.crate.fill() }
+                Task { await model.floor.restockIfNeeded() }
+            }
         } else {
             ConnectView()
         }

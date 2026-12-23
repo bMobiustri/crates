@@ -12,12 +12,14 @@ final class AppModel {
     let source: any AlbumSource
     let player: Player
     let crate: CrateStore
+    let floor: FloorStore
 
     init(useSampleData: Bool = LaunchOptions.useSampleData) {
         let source: any AlbumSource = useSampleData ? SampleSource() : AppleMusicSource()
         self.source = source
         player = Player(source: source)
         crate = CrateStore(recipe: .atlantaHipHop, source: source, remembers: !useSampleData)
+        floor = FloorStore(source: source, remembers: !useSampleData)
         access = useSampleData ? .ready : Self.access(for: MusicAuthorization.currentStatus)
     }
 
@@ -49,4 +51,10 @@ enum LaunchOptions {
 
     static var startsInFlip: Bool { arguments.contains("-flip") }
     static var opensAlbum: Bool { arguments.contains("-album") }
+
+    static var firstScreen: Route? {
+        if arguments.contains("-aisle") { return .aisle(.genre) }
+        if startsInFlip || opensAlbum || arguments.contains("-crate") { return .recipe }
+        return nil
+    }
 }

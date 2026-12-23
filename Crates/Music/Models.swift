@@ -54,4 +54,6 @@ protocol AlbumSource: Sendable {
     /// The Apple Music album for a recipe entry, or nil if there isn't one.
     func album(for recipe: RecipeAlbum) async throws -> CrateAlbum?
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack]
+    /// Everything the Floor's crates are sorted from. `partial` hears about what has arrived so far.
+    func pools(partial: @Sendable (Pools) async -> Void) async -> Pools
 }

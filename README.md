@@ -2,7 +2,7 @@
 
 An album-only music discovery app and player for iPhone, built on Apple Music. It should feel like a record store: big covers, bins to flip through, and no end of crates to dig in.
 
-**Status:** one complete crate, "Atlanta Hip-Hop, 1994–2006", with a wall of covers, Flip through, an album page and a mini player. Next up are the Floor (home) and the Aisles.
+**Status:** the Floor (home) and the Aisles, filled from Apple Music's charts, your recommendations and your library, plus one handwritten crate, "Atlanta Hip-Hop, 1994–2006". Every crate has a wall of covers and Flip through. Next up are more handwritten crates, Keep digging, and Unheard only.
 
 ## Run it
 
@@ -14,6 +14,7 @@ Apple Music requests don't work in the Simulator, so it shows sample albums with
 
 - `Crates/Recipes`: crates written ahead of time, as lists of artist, title and year.
 - `Crates/Music`: matches a recipe to the Apple Music catalog and remembers the result on the phone.
+- `Crates/Floor`: the Floor, the Aisles, and the saved copy that makes them open at once.
 - `Crates/Crate`, `Crates/Album`, `Crates/Player`: the screens and playback.
 - `Crates/Design`: the Walnut look, and loading of cover art.
 - `CratesTests`: tests for matching, filling a crate and flipping.
