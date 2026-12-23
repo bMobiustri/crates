@@ -24,6 +24,7 @@ struct FloorView: View {
                 .contentMargins(.horizontal, 20, for: .scrollContent)
                 .scrollTargetBehavior(.viewAligned)
                 .scrollIndicators(.hidden)
+                .scrollClipDisabled() // Otherwise the bins' shadows end in a hard line.
 
                 if floor.couldNotStock {
                     VStack(alignment: .leading, spacing: 12) {
@@ -70,6 +71,7 @@ struct FloorView: View {
                     if let first { CoverView(album: first, size: .thumb) } else { Theme.line }
                 }
                 .frame(width: 48, height: 48)
+                .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(aisle.name).font(Theme.font(19, .headline))
                     Text(count == 0 ? (floor.isStocking ? "Filling" : "Nothing here yet") : count == 1 ? "1 crate" : "\(count) crates")

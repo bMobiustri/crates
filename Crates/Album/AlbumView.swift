@@ -17,6 +17,9 @@ struct AlbumView: View {
                     .shadow(color: .black.opacity(0.25), radius: 10, y: 5)
                     .padding(.bottom, 20)
                 Text(album.title).font(Theme.font(28, .title))
+                    // A one-word title shrinks to fit instead of breaking mid-word.
+                    .lineLimit(album.title.contains(" ") ? nil : 1)
+                    .minimumScaleFactor(0.6)
                 Text("\(album.artist), \(String(album.year))")
                     .font(Theme.font(18, .body)).foregroundStyle(Theme.muted)
                     .padding(.top, 2)
