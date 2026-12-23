@@ -8,8 +8,12 @@ actor AppleMusicSource: AlbumSource {
     private var storefront: String?
 
     func album(for recipe: RecipeAlbum) async throws -> CrateAlbum? {
-        let candidates = try await search("\(recipe.artist) \(recipe.title)")
-        guard let match = AlbumMatcher.best(for: recipe, in: candidates) else { return nil }
+        // Apple's search sometimes trips over an artist's name, so a miss gets a second try by title.
+        var match = AlbumMatcher.best(for: recipe, in: try await search("\(recipe.artist) \(recipe.title)"))
+        if match == nil {
+            match = AlbumMatcher.best(for: recipe, in: try await search(AlbumMatcher.withoutBrackets(recipe.title)))
+        }
+        guard let match else { return nil }
         // The recipe's year is the original release; Apple's can be a reissue's.
         return CrateAlbum(id: match.id, title: match.title, artist: match.artist, year: recipe.year,
                           artwork: match.artwork, color: match.color)

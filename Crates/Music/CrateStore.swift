@@ -90,11 +90,13 @@ final class CrateStore {
                 if growsOnScreen {
                     let ready = Array(recipe.albums.prefix { settled.contains($0.key) })
                     let next = memory.albums(in: ready)
-                    if next.count > albums.count { albums = next }
+                    // In batches, so the wall isn't redrawn for every single album.
+                    if next.count >= albums.count + 8 { albums = next }
                 }
                 startNext()
             }
         }
+        if growsOnScreen { albums = memory.albums(in: recipe.albums) }
         if albums.isEmpty { problem = firstFailure ?? "Apple Music didn't have any of these albums." }
         save()
     }

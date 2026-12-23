@@ -32,6 +32,12 @@ struct AlbumMatcherTests {
         #expect(AlbumMatcher.best(for: atliens, in: [clean, explicit])?.id == "explicit")
     }
 
+    @Test func acceptsATitledCleanEditionOnlyAsAFallback() {
+        let clean = candidate("ATLiens - Clean", "Outkast")
+        #expect(AlbumMatcher.best(for: atliens, in: [clean])?.title == "ATLiens - Clean")
+        #expect(AlbumMatcher.best(for: atliens, in: [clean, candidate("ATLiens", "Outkast")])?.title == "ATLiens")
+    }
+
     @Test func seesThroughSpellingDifferences() {
         let jeezy = RecipeAlbum(artist: "Young Jeezy", title: "Let's Get It: Thug Motivation 101", year: 2005, aliases: ["Jeezy"])
         #expect(AlbumMatcher.best(for: jeezy, in: [candidate("Let’s Get It: Thug Motivation 101", "Jeezy")]) != nil)

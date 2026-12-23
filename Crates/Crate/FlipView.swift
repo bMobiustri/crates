@@ -17,7 +17,7 @@ struct FlipView: View {
             let side = min(space.size.width - 40, space.size.height * 0.52)
             VStack(spacing: 0) {
                 bin(side: side)
-                    .frame(height: side + FlipMath.peek * CGFloat(FlipMath.visibleBehind) + 14, alignment: .top)
+                    .frame(height: side + FlipMath.peek * CGFloat(FlipMath.visibleBehind), alignment: .top)
                     .zIndex(0)
                 front.zIndex(1)
             }

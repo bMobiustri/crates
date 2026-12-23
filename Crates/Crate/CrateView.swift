@@ -6,6 +6,9 @@ struct CrateView: View {
     @State private var isFlipping = LaunchOptions.startsInFlip
     /// Where you are in the bin. Kept here so the wall doesn't lose your place.
     @State private var flipIndex = 0
+    #if DEBUG
+    @State private var showsFirstAlbum = false
+    #endif
 
     var body: some View {
         Group {
@@ -33,7 +36,11 @@ struct CrateView: View {
         // Not .task: opening an album would cancel a crate that's still filling.
         .onAppear { Task { await store.fill() } }
         #if DEBUG
-        .navigationDestination(isPresented: .constant(LaunchOptions.opensAlbum && !store.albums.isEmpty)) {
+        // Set once: a constant binding would present again each time the crate grows.
+        .onChange(of: store.albums.isEmpty, initial: true) { _, isEmpty in
+            if LaunchOptions.opensAlbum, !isEmpty { showsFirstAlbum = true }
+        }
+        .navigationDestination(isPresented: $showsFirstAlbum) {
             if let album = store.albums.first { AlbumView(album: album) }
         }
         #endif

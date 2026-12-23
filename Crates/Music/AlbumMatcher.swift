@@ -38,7 +38,7 @@ enum AlbumMatcher {
         guard names.contains(where: { containsWords(artist, $0) || containsWords($0, artist) }) else { return nil }
 
         let wanted = normalize(recipe.title)
-        let title = normalize(candidate.title)
+        let title = normalize(withoutCleanSuffix(candidate.title))
         let extraWords = Set(title.split(separator: " ").map(String.init))
             .subtracting(wanted.split(separator: " ").map(String.init))
         guard extraWords.isDisjoint(with: unwanted) else { return nil }
@@ -46,13 +46,13 @@ enum AlbumMatcher {
         var score: Int
         if title == wanted {
             score = 100
-        } else if normalize(withoutBrackets(candidate.title)) == normalize(withoutBrackets(recipe.title)) {
+        } else if normalize(withoutBrackets(withoutCleanSuffix(candidate.title))) == normalize(withoutBrackets(recipe.title)) {
             score = 80
         } else {
             return nil
         }
         if candidate.isExplicit { score += 5 }
-        if candidate.isClean { score -= 30 }
+        if candidate.isClean || withoutCleanSuffix(candidate.title) != candidate.title { score -= 30 }
         if let year = candidate.year, abs(year - recipe.year) <= 1 { score += 10 }
         return score
     }
@@ -69,7 +69,12 @@ enum AlbumMatcher {
             .joined(separator: " ")
     }
 
-    private static func withoutBrackets(_ text: String) -> String {
+    /// Some edited versions are titled "Name - Clean". They're a fallback when there's no original.
+    private static func withoutCleanSuffix(_ text: String) -> String {
+        text.replacingOccurrences(of: "\\s+-\\s+clean$", with: "", options: [.regularExpression, .caseInsensitive])
+    }
+
+    static func withoutBrackets(_ text: String) -> String {
         let stripped = text.replacingOccurrences(
             of: "\\s*[\\(\\[][^\\)\\]]*[\\)\\]]", with: "", options: .regularExpression)
         return stripped.isEmpty ? text : stripped
