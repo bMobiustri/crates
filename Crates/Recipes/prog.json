@@ -18,7 +18,7 @@
     {"artist": "Genesis", "title": "Foxtrot", "year": 1972},
     {"artist": "Jethro Tull", "title": "Thick as a Brick", "year": 1972},
     {"artist": "Gentle Giant", "title": "Octopus", "year": 1972},
-    {"artist": "Premiata Forneria Marconi", "title": "Per un amico", "year": 1972},
+    {"artist": "Premiata Forneria Marconi", "title": "Per un amico", "year": 1972, "aliases": ["PFM"]},
     {"artist": "Banco del Mutuo Soccorso", "title": "Darwin!", "year": 1972},
     {"artist": "King Crimson", "title": "Larks' Tongues in Aspic", "year": 1973},
     {"artist": "Genesis", "title": "Selling England by the Pound", "year": 1973},
