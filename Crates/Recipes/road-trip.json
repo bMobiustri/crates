@@ -1,0 +1,33 @@
+{
+  "id": "road-trip",
+  "order": 38,
+  "section": "Moods",
+  "name": "Long Drive",
+  "detail": "Windows down, one more side",
+  "albums": [
+    {"artist": "Creedence Clearwater Revival", "title": "Cosmo's Factory", "year": 1970},
+    {"artist": "J.J. Cale", "title": "Naturally", "year": 1971},
+    {"artist": "The Rolling Stones", "title": "Sticky Fingers", "year": 1971},
+    {"artist": "The Allman Brothers Band", "title": "Eat a Peach", "year": 1972},
+    {"artist": "Steely Dan", "title": "Can't Buy a Thrill", "year": 1972},
+    {"artist": "The Rolling Stones", "title": "Exile on Main St.", "year": 1972},
+    {"artist": "ZZ Top", "title": "Tres Hombres", "year": 1973},
+    {"artist": "Big Star", "title": "Radio City", "year": 1974},
+    {"artist": "Bruce Springsteen", "title": "Born to Run", "year": 1975},
+    {"artist": "J.J. Cale", "title": "Troubadour", "year": 1976},
+    {"artist": "Fleetwood Mac", "title": "Rumours", "year": 1977},
+    {"artist": "Steely Dan", "title": "Aja", "year": 1977},
+    {"artist": "Bruce Springsteen", "title": "Darkness on the Edge of Town", "year": 1978},
+    {"artist": "Dire Straits", "title": "Dire Straits", "year": 1978},
+    {"artist": "Fleetwood Mac", "title": "Tusk", "year": 1979},
+    {"artist": "Tom Petty", "title": "Full Moon Fever", "year": 1989, "aliases": ["Tom Petty & The Heartbreakers"]},
+    {"artist": "Tom Petty", "title": "Wildflowers", "year": 1994, "aliases": ["Tom Petty & The Heartbreakers"]},
+    {"artist": "Lucinda Williams", "title": "Car Wheels on a Gravel Road", "year": 1998},
+    {"artist": "Queens of the Stone Age", "title": "Songs for the Deaf", "year": 2002},
+    {"artist": "Kurt Vile", "title": "Wakin on a Pretty Daze", "year": 2013},
+    {"artist": "The War on Drugs", "title": "Lost in the Dream", "year": 2014},
+    {"artist": "The War on Drugs", "title": "A Deeper Understanding", "year": 2017},
+    {"artist": "Khruangbin", "title": "Con Todo El Mundo", "year": 2018},
+    {"artist": "Waxahatchee", "title": "Saint Cloud", "year": 2020}
+  ]
+}

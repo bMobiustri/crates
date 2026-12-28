@@ -1,0 +1,27 @@
+{
+  "id": "cbgb",
+  "order": 7,
+  "section": "Scenes",
+  "name": "Downtown New York",
+  "detail": "1973–1981",
+  "albums": [
+    {"artist": "New York Dolls", "title": "New York Dolls", "year": 1973},
+    {"artist": "Patti Smith", "title": "Horses", "year": 1975, "aliases": ["Patti Smith Group"]},
+    {"artist": "Ramones", "title": "Ramones", "year": 1976},
+    {"artist": "Ramones", "title": "Rocket to Russia", "year": 1977},
+    {"artist": "Television", "title": "Marquee Moon", "year": 1977},
+    {"artist": "Talking Heads", "title": "Talking Heads: 77", "year": 1977},
+    {"artist": "Suicide", "title": "Suicide", "year": 1977},
+    {"artist": "Richard Hell & The Voidoids", "title": "Blank Generation", "year": 1977},
+    {"artist": "Johnny Thunders & The Heartbreakers", "title": "L.A.M.F.", "year": 1977, "aliases": ["The Heartbreakers", "Johnny Thunders"]},
+    {"artist": "Dead Boys", "title": "Young, Loud and Snotty", "year": 1977},
+    {"artist": "Television", "title": "Adventure", "year": 1978},
+    {"artist": "Blondie", "title": "Plastic Letters", "year": 1978},
+    {"artist": "Blondie", "title": "Parallel Lines", "year": 1978},
+    {"artist": "Talking Heads", "title": "Fear of Music", "year": 1979},
+    {"artist": "James Chance & The Contortions", "title": "Buy", "year": 1979, "aliases": ["The Contortions", "Contortions"]},
+    {"artist": "Lizzy Mercier Descloux", "title": "Press Color", "year": 1979},
+    {"artist": "Talking Heads", "title": "Remain in Light", "year": 1980},
+    {"artist": "The Feelies", "title": "Crazy Rhythms", "year": 1980}
+  ]
+}

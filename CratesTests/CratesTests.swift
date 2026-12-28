@@ -47,12 +47,28 @@ struct AlbumMatcherTests {
     }
 }
 
+private let atlanta = CrateRecipe.all.first { $0.id == "atlanta-hip-hop" }!
+
 struct RecipeTests {
-    @Test func atlantaIsWellFormed() {
-        let recipe = CrateRecipe.atlantaHipHop
-        #expect(recipe.albums.count >= 40)
-        #expect(Set(recipe.albums.map(\.key)).count == recipe.albums.count)
-        #expect(recipe.albums.allSatisfy { (1994...2006).contains($0.year) })
+    @Test func everyRecipeIsWellFormed() {
+        #expect(CrateRecipe.all.count == 52)
+        #expect(Set(CrateRecipe.all.map(\.id)).count == 52 && Set(CrateRecipe.all.map(\.order)).count == 52)
+        for recipe in CrateRecipe.all {
+            #expect(recipe.albums.count >= 15, "\(recipe.id)")
+            #expect(Set(recipe.albums.map(\.key)).count == recipe.albums.count, "\(recipe.id)")
+            // A detail such as "1994–2006" is a promise.
+            let years = recipe.detail.split(separator: "–").compactMap { Int($0) }
+            if years.count == 2 {
+                #expect(recipe.albums.allSatisfy { (years[0]...years[1]).contains($0.year) }, "\(recipe.id)")
+            }
+        }
+    }
+
+    @Test func acceptsShortAlbumsButNotSingles() {
+        let zombie = RecipeAlbum(artist: "Fela Kuti", title: "Zombie", year: 1976)
+        #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", year: 1976, tracks: 2)]) != nil)
+        #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", year: 1976, tracks: 1)]) == nil)
+        #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", tracks: 2), candidate("Zombie", "Fela Kuti", tracks: 7)])?.trackCount == 7)
     }
 
     @Test func readsAppleSearchAndSkipsUnplayable() throws {
@@ -78,12 +94,15 @@ private struct PatchySource: AlbumSource {
     }
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack] { [] }
     func pools(partial: @Sendable (Pools) async -> Void) async -> Pools { Pools() }
+    func related(to album: CrateAlbum) async throws -> [PoolAlbum] { throw URLError(.notConnectedToInternet) }
+    func recentPlays() async -> [Play] { [] }
+    func libraryPlays() async -> [Play] { [] }
 }
 
 @MainActor
 struct CrateStoreTests {
     @Test func skipsWhatItCannotFindAndKeepsOrder() async {
-        let recipe = CrateRecipe.atlantaHipHop
+        let recipe = atlanta
         let store = CrateStore(recipe: recipe, source: PatchySource(), remembers: false)
         await store.fill()
         let expected = recipe.albums.filter { $0.year != 1998 && $0.year != 2003 }.map(\.key)
@@ -98,6 +117,8 @@ struct CrateStoreTests {
         memory.misses[album.key] = .now
         #expect(!memory.needsLookup(album))
         #expect(memory.needsLookup(album, now: .now + 8 * 86_400))
+        memory.matches[album.key] = CrateAlbum(id: "1", title: "B", artist: "A", year: 2000, artwork: nil, color: nil, tracks: 9)
+        #expect(!memory.needsLookup(album, now: .now + 8 * 86_400))
     }
 }
 
@@ -176,5 +197,111 @@ struct StockingTests {
         let reply = try JSONDecoder().decode(RecommendationPayload.self, from: Data(json.utf8))
         let albums = reply.data.flatMap { $0.relationships?.contents?.albums ?? [] }.compactMap(Stocking.album)
         #expect(albums.map(\.album.id) == ["1"] && albums.first?.released == "1996-01-01")
+    }
+}
+
+private func record(_ title: String, by artist: String, _ year: Int = 2000, tracks: Int? = 10) -> CrateAlbum {
+    CrateAlbum(id: title + artist, title: title, artist: artist, year: year, artwork: nil, color: nil, tracks: tracks)
+}
+
+private func pool(_ albums: [CrateAlbum]) -> [PoolAlbum] { albums.map { PoolAlbum(album: $0, released: "\($0.year)-01-01") } }
+
+struct HeardTests {
+    private func plays(_ count: Int, _ album: String, _ artist: String) -> [Play] {
+        (0..<count).map { Play(track: "T\($0)", album: album, artist: artist) }
+    }
+
+    @Test func needsMoreThanHalf() {
+        var heard = HeardRecord()
+        heard.add(plays(5, "ATLiens", "OutKast"))
+        #expect(!heard.isHeard(record("ATLiens", by: "OutKast")))
+        heard.add(plays(5, "ATLiens", "OutKast")) // The same tracks again change nothing.
+        #expect(!heard.isHeard(record("ATLiens", by: "OutKast")))
+        heard.add(plays(6, "ATLiens (Deluxe)", "Outkast feat. Raekwon"))
+        #expect(heard.isHeard(record("ATLiens", by: "OutKast")))
+        #expect(!heard.isHeard(record("ATLiens", by: "Someone Else")))
+        #expect(!heard.isHeard(record("ATLiens", by: "OutKast", tracks: nil)))
+    }
+
+    @Test func marksBeatCounting() throws {
+        var heard = HeardRecord()
+        let album = record("Aquemini", by: "OutKast")
+        heard.mark(album, heard: true)
+        #expect(heard.isHeard(album))
+        heard.add(plays(10, "Aquemini", "OutKast"))
+        heard.mark(album, heard: false)
+        #expect(!heard.isHeard(album))
+        #expect(try JSONDecoder().decode(HeardRecord.self, from: JSONEncoder().encode(heard)) == heard)
+    }
+
+    @Test func countsWhatPlayedWhileAsleep() {
+        let tracks = (0..<6).map { AlbumTrack(id: "\($0)", title: "T\($0)", disc: 1, number: $0 + 1, duration: 200) }
+        #expect(PlayMath.playedThrough(tracks, from: 0, to: 3, in: 620).map(\.id) == ["0", "1", "2"])
+        #expect(PlayMath.playedThrough(tracks, from: 0, to: 3, in: 20).isEmpty)
+        #expect(PlayMath.playedThrough(tracks, from: 0, to: 5, in: 100).isEmpty)
+        #expect(PlayMath.playedThrough(tracks, from: 3, to: 1, in: 900).isEmpty)
+    }
+}
+
+struct DigTrailTests {
+    private let crate = (0..<6).map { record("Crate \($0)", by: "A\($0)", 1994 + $0) }
+
+    @Test func ranksBySuggestionsAndSkipsRepeats() {
+        var trail = DigTrail()
+        trail.add(crate)
+        #expect(trail.nextSeeds().count == 4 && trail.nextSeeds().count == 2 && trail.nextSeeds().isEmpty)
+        var heard = HeardRecord()
+        let known = record("Known", by: "K", 1996), twice = record("Twice", by: "T", 1997), once = record("Once", by: "O", 1995)
+        heard.mark(known, heard: true)
+        let copy = record("Crate 1 (Deluxe Edition)", by: "A1", 1995)
+        let picks = trail.pick(from: [pool([known, once, twice, copy]), pool([known, twice])], heard: heard)
+        #expect(picks.map(\.title) == ["Twice", "Once", "Known"])
+        #expect(trail.pick(from: [pool([twice, once])], heard: heard).isEmpty)
+        #expect(trail.nextSeeds().map(\.title) == ["Twice", "Once", "Known"])
+    }
+
+    @Test func staysNearTheYearsAndLimitsArtists() {
+        var trail = DigTrail()
+        trail.add(crate) // 1994 to 1999
+        let far = record("Far", by: "F", 1970)
+        #expect(trail.pick(from: [pool([far, record("Near", by: "N", 1998)])], heard: HeardRecord()).map(\.title) == ["Near"])
+        // A thin round loosens the years a little.
+        #expect(trail.pick(from: [pool([record("Just outside", by: "J", 2002)])], heard: HeardRecord()).count == 1)
+        let many = (0..<9).map { record("M\($0)", by: "Prolific", 1996) }
+        #expect(trail.pick(from: [pool(many)], heard: HeardRecord()).count == DigTrail.perArtist)
+    }
+}
+
+@MainActor
+struct DiggerTests {
+    @Test func digsOnAndOnWithoutRepeats() async {
+        let digger = Digger(source: SampleSource())
+        let crate = (0..<5).map { record("C\($0)", by: "A\($0)") }
+        for _ in 0..<3 { await digger.dig(from: crate, heard: HeardRecord()) }
+        #expect(digger.found.count >= 40 && !digger.reachedEnd)
+        #expect(Set(digger.found.map(\.id)).count == digger.found.count)
+    }
+
+    @Test func aBadConnectionIsNotTheEnd() async {
+        let digger = Digger(source: PatchySource())
+        await digger.dig(from: [record("C", by: "A")], heard: HeardRecord())
+        #expect(digger.couldNotReach && !digger.reachedEnd && !digger.isDigging)
+    }
+}
+
+@MainActor
+struct PlayerTests {
+    @Test func movesThroughAnAlbum() async {
+        let player = Player(source: SampleSource())
+        await player.play(record("C", by: "A"))
+        #expect(player.trackIndex == 0 && player.isPlaying && player.tracks.count == 12)
+        await player.next()
+        #expect(player.trackIndex == 1)
+        player.seek(to: 60)
+        #expect(player.elapsed >= 60)
+        await player.previous() // Past three seconds, back means the start of the track.
+        #expect(player.trackIndex == 1 && player.elapsed < 3)
+        await player.previous()
+        #expect(player.trackIndex == 0)
     }
 }

@@ -1,0 +1,29 @@
+{
+  "id": "west-coast-rap",
+  "order": 3,
+  "section": "Scenes",
+  "name": "West Coast Rap",
+  "detail": "1988–1996",
+  "albums": [
+    {"artist": "N.W.A", "title": "Straight Outta Compton", "year": 1988},
+    {"artist": "Too $hort", "title": "Life Is... Too $hort", "year": 1988},
+    {"artist": "Ice Cube", "title": "AmeriKKKa's Most Wanted", "year": 1990},
+    {"artist": "Ice Cube", "title": "Death Certificate", "year": 1991},
+    {"artist": "DJ Quik", "title": "Quik Is the Name", "year": 1991},
+    {"artist": "Cypress Hill", "title": "Cypress Hill", "year": 1991},
+    {"artist": "Del the Funky Homosapien", "title": "I Wish My Brother George Was Here", "year": 1991},
+    {"artist": "Dr. Dre", "title": "The Chronic", "year": 1992},
+    {"artist": "The Pharcyde", "title": "Bizarre Ride II the Pharcyde", "year": 1992},
+    {"artist": "Snoop Dogg", "title": "Doggystyle", "year": 1993},
+    {"artist": "Souls of Mischief", "title": "93 'til Infinity", "year": 1993},
+    {"artist": "Too $hort", "title": "Get In Where You Fit In", "year": 1993},
+    {"artist": "MC Eiht", "title": "We Come Strapped", "year": 1994},
+    {"artist": "Warren G", "title": "Regulate...G Funk Era", "year": 1994},
+    {"artist": "E-40", "title": "In a Major Way", "year": 1995},
+    {"artist": "Tha Dogg Pound", "title": "Dogg Food", "year": 1995},
+    {"artist": "DJ Quik", "title": "Safe + Sound", "year": 1995},
+    {"artist": "2Pac", "title": "Me Against the World", "year": 1995},
+    {"artist": "Luniz", "title": "Operation Stackola", "year": 1995},
+    {"artist": "2Pac", "title": "All Eyez on Me", "year": 1996}
+  ]
+}

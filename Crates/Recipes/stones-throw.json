@@ -1,0 +1,33 @@
+{
+  "id": "stones-throw",
+  "order": 45,
+  "section": "Labels",
+  "name": "Beats and Oddities",
+  "detail": "Stones Throw and friends",
+  "albums": [
+    {"artist": "Lootpack", "title": "Soundpieces: Da Antidote!", "year": 1999},
+    {"artist": "MF DOOM", "title": "Operation: Doomsday", "year": 1999, "aliases": ["Metal Face Doom"]},
+    {"artist": "Quasimoto", "title": "The Unseen", "year": 2000},
+    {"artist": "Yesterdays New Quintet", "title": "Angles Without Edges", "year": 2001},
+    {"artist": "Madlib", "title": "Shades of Blue", "year": 2003},
+    {"artist": "Jaylib", "title": "Champion Sound", "year": 2003},
+    {"artist": "Viktor Vaughn", "title": "Vaudeville Villain", "year": 2003, "aliases": ["MF DOOM"]},
+    {"artist": "Madvillain", "title": "Madvillainy", "year": 2004},
+    {"artist": "MF DOOM", "title": "MM..FOOD", "year": 2004, "aliases": ["Metal Face Doom"]},
+    {"artist": "Quasimoto", "title": "The Further Adventures of Lord Quas", "year": 2005},
+    {"artist": "Edan", "title": "Beauty and the Beat", "year": 2005},
+    {"artist": "J Dilla", "title": "Donuts", "year": 2006},
+    {"artist": "Percee P", "title": "Perseverance", "year": 2007},
+    {"artist": "Oh No", "title": "Dr. No's Oxperiment", "year": 2007},
+    {"artist": "Guilty Simpson", "title": "Ode to the Ghetto", "year": 2008},
+    {"artist": "Mayer Hawthorne", "title": "A Strange Arrangement", "year": 2009},
+    {"artist": "Dâm-Funk", "title": "Toeachizown", "year": 2009},
+    {"artist": "Aloe Blacc", "title": "Good Things", "year": 2010},
+    {"artist": "Freddie Gibbs & Madlib", "title": "Piñata", "year": 2014},
+    {"artist": "Mndsgn", "title": "Yawn Zen", "year": 2014},
+    {"artist": "Knxwledge", "title": "Hud Dreems", "year": 2015},
+    {"artist": "NxWorries", "title": "Yes Lawd!", "year": 2016},
+    {"artist": "Georgia Anne Muldrow", "title": "Overload", "year": 2018},
+    {"artist": "Freddie Gibbs & Madlib", "title": "Bandana", "year": 2019}
+  ]
+}

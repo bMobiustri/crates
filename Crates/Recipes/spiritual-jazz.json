@@ -1,0 +1,30 @@
+{
+  "id": "spiritual-jazz",
+  "order": 20,
+  "section": "Eras",
+  "name": "Spiritual Jazz",
+  "detail": "1964–1977",
+  "albums": [
+    {"artist": "Mary Lou Williams", "title": "Black Christ of the Andes", "year": 1964},
+    {"artist": "John Coltrane", "title": "A Love Supreme", "year": 1965},
+    {"artist": "Albert Ayler", "title": "Spiritual Unity", "year": 1965},
+    {"artist": "John Coltrane", "title": "Ascension", "year": 1966},
+    {"artist": "Pharoah Sanders", "title": "Karma", "year": 1969},
+    {"artist": "Alice Coltrane", "title": "Ptah, the El Daoud", "year": 1970},
+    {"artist": "Bobby Hutcherson", "title": "Now!", "year": 1970},
+    {"artist": "Art Ensemble of Chicago", "title": "Les Stances à Sophie", "year": 1970},
+    {"artist": "Alice Coltrane", "title": "Journey in Satchidananda", "year": 1971},
+    {"artist": "Alice Coltrane", "title": "Universal Consciousness", "year": 1971},
+    {"artist": "Pharoah Sanders", "title": "Thembi", "year": 1971},
+    {"artist": "Pharoah Sanders", "title": "Black Unity", "year": 1971},
+    {"artist": "Gary Bartz NTU Troop", "title": "Harlem Bush Music", "year": 1971, "aliases": ["Gary Bartz"]},
+    {"artist": "Doug Carn", "title": "Infant Eyes", "year": 1971},
+    {"artist": "Archie Shepp", "title": "Attica Blues", "year": 1972},
+    {"artist": "McCoy Tyner", "title": "Sahara", "year": 1972},
+    {"artist": "Don Cherry", "title": "Organic Music Society", "year": 1973},
+    {"artist": "Sun Ra", "title": "Space Is the Place", "year": 1973},
+    {"artist": "Joe Henderson", "title": "The Elements", "year": 1974},
+    {"artist": "Don Cherry", "title": "Brown Rice", "year": 1975},
+    {"artist": "Lonnie Liston Smith", "title": "Expansions", "year": 1975}
+  ]
+}

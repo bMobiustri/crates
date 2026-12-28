@@ -31,6 +31,14 @@ struct AlbumView: View {
         .background(Theme.wall)
         .foregroundStyle(Theme.ink)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                let isHeard = model.heard.record.isHeard(album)
+                Button(isHeard ? "Mark as unheard" : "Mark as heard", systemImage: isHeard ? "checkmark.circle.fill" : "checkmark.circle") {
+                    model.heard.mark(album, heard: !isHeard)
+                }
+            }
+        }
         .task(id: album.id) { await loadTracks() }
     }
 

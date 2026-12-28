@@ -1,0 +1,29 @@
+{
+  "id": "latin-ny",
+  "order": 51,
+  "section": "Scenes",
+  "name": "Salsa and the Nuyorican Sound",
+  "detail": "1967–1980",
+  "albums": [
+    {"artist": "Willie Colón", "title": "El Malo", "year": 1967},
+    {"artist": "Joe Cuba", "title": "Wanted Dead or Alive (Bang! Bang! Push, Push, Push)", "year": 1967, "aliases": ["Joe Cuba Sextette"]},
+    {"artist": "Ray Barretto", "title": "Acid", "year": 1968},
+    {"artist": "Joe Bataan", "title": "Riot!", "year": 1968},
+    {"artist": "Willie Colón", "title": "Cosa Nuestra", "year": 1969},
+    {"artist": "Roberto Roena", "title": "Roberto Roena y Su Apollo Sound", "year": 1970},
+    {"artist": "Eddie Palmieri", "title": "Vámonos Pa'l Monte", "year": 1971},
+    {"artist": "Cheo Feliciano", "title": "Cheo", "year": 1971},
+    {"artist": "Ricardo Ray & Bobby Cruz", "title": "El Bestial Sonido de Ricardo Ray y Bobby Cruz", "year": 1971, "aliases": ["Richie Ray", "Ricardo Ray"]},
+    {"artist": "Ray Barretto", "title": "Que Viva La Música", "year": 1972},
+    {"artist": "Fania All-Stars", "title": "Live at the Cheetah, Vol. 1", "year": 1972},
+    {"artist": "Willie Colón & Héctor Lavoe", "title": "Lo Mato", "year": 1973, "aliases": ["Willie Colón"]},
+    {"artist": "Celia Cruz & Johnny Pacheco", "title": "Celia & Johnny", "year": 1974, "aliases": ["Celia Cruz"]},
+    {"artist": "Eddie Palmieri", "title": "The Sun of Latin Music", "year": 1974},
+    {"artist": "Larry Harlow", "title": "Salsa", "year": 1974},
+    {"artist": "Ismael Rivera", "title": "Traigo de Todo", "year": 1974},
+    {"artist": "Héctor Lavoe", "title": "La Voz", "year": 1975},
+    {"artist": "Willie Colón & Rubén Blades", "title": "Siembra", "year": 1978, "aliases": ["Willie Colón", "Rubén Blades"]},
+    {"artist": "Héctor Lavoe", "title": "Comedia", "year": 1978},
+    {"artist": "Ray Barretto", "title": "Rican/Struction", "year": 1979}
+  ]
+}

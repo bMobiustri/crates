@@ -4,7 +4,7 @@ import Foundation
 struct SampleSource: AlbumSource {
     func album(for recipe: RecipeAlbum) async throws -> CrateAlbum? {
         CrateAlbum(id: recipe.key, title: recipe.title, artist: recipe.artist, year: recipe.year,
-                   artwork: nil, color: nil)
+                   artwork: nil, color: nil, tracks: 12)
     }
 
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack] {
@@ -14,12 +14,30 @@ struct SampleSource: AlbumSource {
         }
     }
 
+    func related(to album: CrateAlbum) async throws -> [PoolAlbum] {
+        try await Task.sleep(for: .milliseconds(300))
+        return (1...6).map { i in
+            PoolAlbum(album: CrateAlbum(id: "\(album.id)>\(i)", title: "Goes with \(album.title.prefix(20)) \(i)",
+                                        artist: "\(album.artist) friend \(i)", year: album.year, artwork: nil, color: nil, tracks: 12),
+                      released: "\(album.year)-01-01")
+        }
+    }
+
+    /// Two Atlanta albums count as heard, so Unheard only has something to hide.
+    func recentPlays() async -> [Play] {
+        ["Soul Food|Goodie Mob", "ATLiens|OutKast"].map { $0.components(separatedBy: "|") }.flatMap { names in
+            (1...9).map { Play(track: "Sample track \($0)", album: names[0], artist: names[1]) }
+        }
+    }
+
+    func libraryPlays() async -> [Play] { [] }
+
     func pools(partial: @Sendable (Pools) async -> Void) async -> Pools {
         func made(_ kind: String, _ count: Int, _ years: ClosedRange<Int>) -> [PoolAlbum] {
             (0..<count).map { i in
                 let year = years.lowerBound + (i * 7) % years.count
                 return PoolAlbum(album: CrateAlbum(id: "\(kind)-\(i)", title: "\(kind) sample \(i + 1)",
-                                                   artist: "Sample artist \(i % 23 + 1)", year: year, artwork: nil, color: nil),
+                                                   artist: "Sample artist \(i % 23 + 1)", year: year, artwork: nil, color: nil, tracks: 12),
                                  released: "\(year)-01-01")
             }
         }

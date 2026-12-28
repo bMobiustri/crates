@@ -1,0 +1,27 @@
+{
+  "id": "paris-house",
+  "order": 18,
+  "section": "Scenes",
+  "name": "French Touch",
+  "detail": "1996–2007",
+  "albums": [
+    {"artist": "Étienne de Crécy", "title": "Super Discount", "year": 1996},
+    {"artist": "Motorbass", "title": "Pansoul", "year": 1996},
+    {"artist": "Dimitri from Paris", "title": "Sacrebleu", "year": 1996},
+    {"artist": "Daft Punk", "title": "Homework", "year": 1997},
+    {"artist": "Laurent Garnier", "title": "30", "year": 1997},
+    {"artist": "Air", "title": "Moon Safari", "year": 1998},
+    {"artist": "Bob Sinclar", "title": "Paradise", "year": 1998},
+    {"artist": "Cassius", "title": "1999", "year": 1999},
+    {"artist": "Alex Gopher", "title": "You, My Baby & I", "year": 1999},
+    {"artist": "Mr. Oizo", "title": "Analog Worms Attack", "year": 1999},
+    {"artist": "St Germain", "title": "Tourist", "year": 2000},
+    {"artist": "Laurent Garnier", "title": "Unreasonable Behaviour", "year": 2000},
+    {"artist": "Phoenix", "title": "United", "year": 2000},
+    {"artist": "Daft Punk", "title": "Discovery", "year": 2001},
+    {"artist": "Air", "title": "Talkie Walkie", "year": 2004},
+    {"artist": "Sébastien Tellier", "title": "Politics", "year": 2004},
+    {"artist": "Vitalic", "title": "OK Cowboy", "year": 2005},
+    {"artist": "Justice", "title": "Cross", "year": 2007}
+  ]
+}

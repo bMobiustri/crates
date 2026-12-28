@@ -1,0 +1,31 @@
+{
+  "id": "hyperpop-club",
+  "order": 31,
+  "section": "Eras",
+  "name": "Pop, Bent Out of Shape",
+  "detail": "2013–2024",
+  "albums": [
+    {"artist": "Grimes", "title": "Art Angels", "year": 2015},
+    {"artist": "Arca", "title": "Arca", "year": 2017},
+    {"artist": "SOPHIE", "title": "OIL OF EVERY PEARL'S UN-INSIDES", "year": 2018},
+    {"artist": "Yves Tumor", "title": "Safe in the Hands of Love", "year": 2018},
+    {"artist": "100 gecs", "title": "1000 gecs", "year": 2019},
+    {"artist": "Caroline Polachek", "title": "Pang", "year": 2019},
+    {"artist": "Hannah Diamond", "title": "Reflections", "year": 2019},
+    {"artist": "Dorian Electra", "title": "Flamboyant", "year": 2019},
+    {"artist": "Kim Petras", "title": "Clarity", "year": 2019},
+    {"artist": "Charli xcx", "title": "how i'm feeling now", "year": 2020, "aliases": ["Charli XCX"]},
+    {"artist": "A. G. Cook", "title": "Apple", "year": 2020},
+    {"artist": "Arca", "title": "KiCk i", "year": 2020},
+    {"artist": "Rina Sawayama", "title": "SAWAYAMA", "year": 2020},
+    {"artist": "Eartheater", "title": "Phoenix: Flames Are Dew Upon My Skin", "year": 2020},
+    {"artist": "Danny L Harle", "title": "Harlecore", "year": 2021},
+    {"artist": "Slayyyter", "title": "Troubled Paradise", "year": 2021},
+    {"artist": "Shygirl", "title": "Nymph", "year": 2022},
+    {"artist": "100 gecs", "title": "10,000 gecs", "year": 2023},
+    {"artist": "Caroline Polachek", "title": "Desire, I Want to Turn Into You", "year": 2023},
+    {"artist": "underscores", "title": "Wallsocket", "year": 2023},
+    {"artist": "Jane Remover", "title": "Census Designated", "year": 2023},
+    {"artist": "Charli xcx", "title": "BRAT", "year": 2024, "aliases": ["Charli XCX"]}
+  ]
+}

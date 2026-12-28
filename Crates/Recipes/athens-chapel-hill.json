@@ -1,0 +1,26 @@
+{
+  "id": "athens-chapel-hill",
+  "order": 10,
+  "section": "Scenes",
+  "name": "College Towns",
+  "detail": "1979–1997",
+  "albums": [
+    {"artist": "The B-52's", "title": "The B-52's", "year": 1979},
+    {"artist": "Pylon", "title": "Gyrate", "year": 1980},
+    {"artist": "The dB's", "title": "Stands for Decibels", "year": 1981},
+    {"artist": "Love Tractor", "title": "Love Tractor", "year": 1982},
+    {"artist": "R.E.M.", "title": "Murmur", "year": 1983},
+    {"artist": "R.E.M.", "title": "Reckoning", "year": 1984},
+    {"artist": "Let's Active", "title": "Cypress", "year": 1984},
+    {"artist": "R.E.M.", "title": "Lifes Rich Pageant", "year": 1986},
+    {"artist": "Superchunk", "title": "No Pocky for Kitty", "year": 1991},
+    {"artist": "Vic Chesnutt", "title": "West of Rome", "year": 1991},
+    {"artist": "Archers of Loaf", "title": "Icky Mettle", "year": 1993},
+    {"artist": "Polvo", "title": "Today's Active Lifestyles", "year": 1993},
+    {"artist": "Widespread Panic", "title": "Everyday", "year": 1993},
+    {"artist": "Superchunk", "title": "Foolish", "year": 1994},
+    {"artist": "Archers of Loaf", "title": "Vee Vee", "year": 1995},
+    {"artist": "The Olivia Tremor Control", "title": "Music from the Unrealized Film Script: Dusk at Cubist Castle", "year": 1996},
+    {"artist": "Ben Folds Five", "title": "Whatever and Ever Amen", "year": 1997}
+  ]
+}

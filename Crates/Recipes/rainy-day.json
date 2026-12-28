@@ -1,0 +1,33 @@
+{
+  "id": "rainy-day",
+  "order": 33,
+  "section": "Moods",
+  "name": "Rainy Sunday",
+  "detail": "Folk and hushed songs",
+  "albums": [
+    {"artist": "Bert Jansch", "title": "Bert Jansch", "year": 1965},
+    {"artist": "Nick Drake", "title": "Five Leaves Left", "year": 1969},
+    {"artist": "Vashti Bunyan", "title": "Just Another Diamond Day", "year": 1970},
+    {"artist": "Karen Dalton", "title": "In My Own Time", "year": 1971},
+    {"artist": "Nick Drake", "title": "Pink Moon", "year": 1972},
+    {"artist": "John Martyn", "title": "Solid Air", "year": 1973},
+    {"artist": "Red House Painters", "title": "Down Colorful Hill", "year": 1992},
+    {"artist": "Elliott Smith", "title": "Either/Or", "year": 1997},
+    {"artist": "Elliott Smith", "title": "XO", "year": 1998},
+    {"artist": "Gillian Welch", "title": "Time (The Revelator)", "year": 2001},
+    {"artist": "Kings of Convenience", "title": "Quiet Is the New Loud", "year": 2001},
+    {"artist": "Mark Kozelek", "title": "What's Next to the Moon", "year": 2001},
+    {"artist": "José González", "title": "Veneer", "year": 2003},
+    {"artist": "Iron & Wine", "title": "Our Endless Numbered Days", "year": 2004},
+    {"artist": "Sibylle Baier", "title": "Colour Green", "year": 2006},
+    {"artist": "Joanna Newsom", "title": "Ys", "year": 2006},
+    {"artist": "Bon Iver", "title": "For Emma, Forever Ago", "year": 2007},
+    {"artist": "Damien Jurado", "title": "Maraqopa", "year": 2012},
+    {"artist": "Laura Marling", "title": "Once I Was an Eagle", "year": 2013},
+    {"artist": "Sufjan Stevens", "title": "Carrie & Lowell", "year": 2015},
+    {"artist": "Aldous Harding", "title": "Party", "year": 2017},
+    {"artist": "Phoebe Bridgers", "title": "Stranger in the Alps", "year": 2017},
+    {"artist": "Big Thief", "title": "U.F.O.F.", "year": 2019},
+    {"artist": "Adrianne Lenker", "title": "songs", "year": 2020}
+  ]
+}

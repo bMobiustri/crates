@@ -1,0 +1,29 @@
+{
+  "id": "detroit-techno",
+  "order": 1,
+  "section": "Scenes",
+  "name": "Detroit Techno and After",
+  "detail": "1988–2008",
+  "albums": [
+    {"artist": "Inner City", "title": "Paradise", "year": 1989},
+    {"artist": "Jeff Mills", "title": "Waveform Transmission, Vol. 1", "year": 1992},
+    {"artist": "Plastikman", "title": "Sheet One", "year": 1993},
+    {"artist": "Kenny Larkin", "title": "Azimuth", "year": 1994},
+    {"artist": "Robert Hood", "title": "Internal Empire", "year": 1994},
+    {"artist": "Robert Hood", "title": "Minimal Nation", "year": 1994},
+    {"artist": "Model 500", "title": "Deep Space", "year": 1995},
+    {"artist": "Carl Craig", "title": "Landcruising", "year": 1995},
+    {"artist": "Kenny Larkin", "title": "Metaphor", "year": 1995},
+    {"artist": "Carl Craig", "title": "More Songs About Food and Revolutionary Art", "year": 1997},
+    {"artist": "Moodymann", "title": "Silentintroduction", "year": 1997},
+    {"artist": "Octave One", "title": "The Living Key to Images from Above", "year": 1997},
+    {"artist": "Theo Parrish", "title": "First Floor", "year": 1998},
+    {"artist": "Plastikman", "title": "Consumed", "year": 1998},
+    {"artist": "Drexciya", "title": "Neptune's Lair", "year": 1999},
+    {"artist": "Innerzone Orchestra", "title": "Programmed", "year": 1999},
+    {"artist": "Stacey Pullen", "title": "Todayisthetomorrowyouwerepromisedyesterday", "year": 2001},
+    {"artist": "Drexciya", "title": "Harnessed the Storm", "year": 2002},
+    {"artist": "Robert Hood", "title": "Wire to Wire", "year": 2003},
+    {"artist": "Moodymann", "title": "Black Mahogani", "year": 2004}
+  ]
+}

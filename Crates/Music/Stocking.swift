@@ -148,7 +148,8 @@ enum Stocking {
         // Some old albums carry only a year.
         let padded = released.count == 4 ? released + "-01-01" : released.count == 7 ? released + "-01" : released
         return PoolAlbum(album: CrateAlbum(id: item.id, title: a.name, artist: a.artistName, year: year,
-                                           artwork: a.artwork?.url, color: a.artwork?.bgColor),
+                                           artwork: a.artwork?.url, color: a.artwork?.bgColor,
+                                           tracks: a.trackCount),
                          released: padded, isCompilation: a.isCompilation ?? false)
     }
 

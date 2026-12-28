@@ -1,0 +1,31 @@
+{
+  "id": "laurel-canyon",
+  "order": 11,
+  "section": "Scenes",
+  "name": "Laurel Canyon",
+  "detail": "1966–1976",
+  "albums": [
+    {"artist": "The Byrds", "title": "Fifth Dimension", "year": 1966},
+    {"artist": "The Mamas & The Papas", "title": "If You Can Believe Your Eyes and Ears", "year": 1966},
+    {"artist": "Buffalo Springfield", "title": "Buffalo Springfield Again", "year": 1967},
+    {"artist": "Love", "title": "Forever Changes", "year": 1967},
+    {"artist": "The Byrds", "title": "The Notorious Byrd Brothers", "year": 1968},
+    {"artist": "Crosby, Stills & Nash", "title": "Crosby, Stills & Nash", "year": 1969},
+    {"artist": "Joni Mitchell", "title": "Ladies of the Canyon", "year": 1970},
+    {"artist": "Crosby, Stills, Nash & Young", "title": "Déjà Vu", "year": 1970},
+    {"artist": "Neil Young", "title": "After the Gold Rush", "year": 1970},
+    {"artist": "James Taylor", "title": "Sweet Baby James", "year": 1970},
+    {"artist": "Joni Mitchell", "title": "Blue", "year": 1971},
+    {"artist": "David Crosby", "title": "If I Could Only Remember My Name", "year": 1971},
+    {"artist": "Carole King", "title": "Tapestry", "year": 1971},
+    {"artist": "Judee Sill", "title": "Judee Sill", "year": 1971},
+    {"artist": "Judee Sill", "title": "Heart Food", "year": 1973},
+    {"artist": "Jackson Browne", "title": "For Everyman", "year": 1973},
+    {"artist": "Eagles", "title": "Desperado", "year": 1973},
+    {"artist": "Joni Mitchell", "title": "Court and Spark", "year": 1974},
+    {"artist": "Neil Young", "title": "On the Beach", "year": 1974},
+    {"artist": "Jackson Browne", "title": "Late for the Sky", "year": 1974},
+    {"artist": "Gene Clark", "title": "No Other", "year": 1974},
+    {"artist": "Linda Ronstadt", "title": "Heart Like a Wheel", "year": 1974}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bebop-hardbop",
+  "order": 19,
+  "section": "Eras",
+  "name": "Hard Bop",
+  "detail": "1954–1965",
+  "albums": [
+    {"artist": "Clifford Brown & Max Roach", "title": "Clifford Brown & Max Roach", "year": 1954, "aliases": ["Clifford Brown"]},
+    {"artist": "Sonny Rollins", "title": "Saxophone Colossus", "year": 1957},
+    {"artist": "Sonny Rollins", "title": "Way Out West", "year": 1957},
+    {"artist": "Miles Davis", "title": "'Round About Midnight", "year": 1957},
+    {"artist": "Thelonious Monk", "title": "Brilliant Corners", "year": 1957},
+    {"artist": "Cannonball Adderley", "title": "Somethin' Else", "year": 1958},
+    {"artist": "John Coltrane", "title": "Blue Train", "year": 1958},
+    {"artist": "Sonny Clark", "title": "Cool Struttin'", "year": 1958},
+    {"artist": "Art Blakey & The Jazz Messengers", "title": "Moanin'", "year": 1959},
+    {"artist": "Horace Silver", "title": "Blowin' the Blues Away", "year": 1959},
+    {"artist": "Hank Mobley", "title": "Soul Station", "year": 1960},
+    {"artist": "John Coltrane", "title": "Giant Steps", "year": 1960},
+    {"artist": "Wes Montgomery", "title": "The Incredible Jazz Guitar of Wes Montgomery", "year": 1960},
+    {"artist": "Miles Davis", "title": "Workin' with the Miles Davis Quintet", "year": 1960},
+    {"artist": "Charles Mingus", "title": "Blues & Roots", "year": 1960},
+    {"artist": "Oliver Nelson", "title": "The Blues and the Abstract Truth", "year": 1961},
+    {"artist": "Dexter Gordon", "title": "Go", "year": 1962},
+    {"artist": "Freddie Hubbard", "title": "Ready for Freddie", "year": 1962},
+    {"artist": "Kenny Burrell", "title": "Midnight Blue", "year": 1963},
+    {"artist": "Jimmy Smith", "title": "Back at the Chicken Shack", "year": 1963},
+    {"artist": "Donald Byrd", "title": "A New Perspective", "year": 1963},
+    {"artist": "Lee Morgan", "title": "The Sidewinder", "year": 1964},
+    {"artist": "Lee Morgan", "title": "Search for the New Land", "year": 1964},
+    {"artist": "Horace Silver", "title": "Song for My Father", "year": 1965}
+  ]
+}

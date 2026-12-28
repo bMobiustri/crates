@@ -1,0 +1,33 @@
+{
+  "id": "blue-note-60s",
+  "order": 40,
+  "section": "Labels",
+  "name": "Blue Note, the Adventurous Side",
+  "detail": "1963–1969",
+  "albums": [
+    {"artist": "Joe Henderson", "title": "Page One", "year": 1963},
+    {"artist": "Eric Dolphy", "title": "Out to Lunch!", "year": 1964},
+    {"artist": "Andrew Hill", "title": "Black Fire", "year": 1964},
+    {"artist": "Herbie Hancock", "title": "Empyrean Isles", "year": 1964},
+    {"artist": "Wayne Shorter", "title": "Night Dreamer", "year": 1964},
+    {"artist": "Grachan Moncur III", "title": "Evolution", "year": 1964},
+    {"artist": "Jackie McLean", "title": "Destination... Out!", "year": 1964},
+    {"artist": "Jackie McLean", "title": "One Step Beyond", "year": 1964},
+    {"artist": "Tony Williams", "title": "Life Time", "year": 1964, "aliases": ["Anthony Williams"]},
+    {"artist": "Andrew Hill", "title": "Point of Departure", "year": 1965},
+    {"artist": "Herbie Hancock", "title": "Maiden Voyage", "year": 1965},
+    {"artist": "Wayne Shorter", "title": "JuJu", "year": 1965},
+    {"artist": "Bobby Hutcherson", "title": "Dialogue", "year": 1965},
+    {"artist": "Sam Rivers", "title": "Fuchsia Swing Song", "year": 1965},
+    {"artist": "Grant Green", "title": "Idle Moments", "year": 1965},
+    {"artist": "Wayne Shorter", "title": "Speak No Evil", "year": 1966},
+    {"artist": "Bobby Hutcherson", "title": "Components", "year": 1966},
+    {"artist": "Joe Henderson", "title": "Inner Urge", "year": 1966},
+    {"artist": "Larry Young", "title": "Unity", "year": 1966},
+    {"artist": "Don Cherry", "title": "Complete Communion", "year": 1966},
+    {"artist": "Cecil Taylor", "title": "Unit Structures", "year": 1966},
+    {"artist": "Ornette Coleman", "title": "At the \"Golden Circle\" Stockholm, Vol. 1", "year": 1966},
+    {"artist": "McCoy Tyner", "title": "The Real McCoy", "year": 1967},
+    {"artist": "Herbie Hancock", "title": "Speak Like a Child", "year": 1968}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "jamaica",
+  "order": 15,
+  "section": "Scenes",
+  "name": "Kingston, Jamaica",
+  "detail": "1969–1982",
+  "albums": [
+    {"artist": "The Upsetters", "title": "Return of Django", "year": 1969, "aliases": ["Lee Scratch Perry"]},
+    {"artist": "Horace Andy", "title": "Skylarking", "year": 1972},
+    {"artist": "Toots & The Maytals", "title": "Funky Kingston", "year": 1973},
+    {"artist": "The Wailers", "title": "Catch a Fire", "year": 1973, "aliases": ["Bob Marley"]},
+    {"artist": "The Wailers", "title": "Burnin'", "year": 1973, "aliases": ["Bob Marley"]},
+    {"artist": "Bob Marley & The Wailers", "title": "Natty Dread", "year": 1974},
+    {"artist": "Burning Spear", "title": "Marcus Garvey", "year": 1975},
+    {"artist": "Burning Spear", "title": "Man in the Hills", "year": 1976},
+    {"artist": "Augustus Pablo", "title": "King Tubbys Meets Rockers Uptown", "year": 1976},
+    {"artist": "Lee \"Scratch\" Perry", "title": "Super Ape", "year": 1976, "aliases": ["The Upsetters"]},
+    {"artist": "Max Romeo", "title": "War ina Babylon", "year": 1976},
+    {"artist": "The Abyssinians", "title": "Satta Massagana", "year": 1976},
+    {"artist": "Peter Tosh", "title": "Legalize It", "year": 1976},
+    {"artist": "Prince Far I", "title": "Under Heavy Manners", "year": 1976},
+    {"artist": "Bob Marley & The Wailers", "title": "Exodus", "year": 1977},
+    {"artist": "Augustus Pablo", "title": "East of the River Nile", "year": 1977},
+    {"artist": "The Congos", "title": "Heart of the Congos", "year": 1977},
+    {"artist": "Junior Murvin", "title": "Police and Thieves", "year": 1977},
+    {"artist": "Culture", "title": "Two Sevens Clash", "year": 1977},
+    {"artist": "The Heptones", "title": "Party Time", "year": 1977},
+    {"artist": "Dennis Brown", "title": "Wolf & Leopards", "year": 1977},
+    {"artist": "Black Uhuru", "title": "Red", "year": 1981},
+    {"artist": "Gregory Isaacs", "title": "Night Nurse", "year": 1982}
+  ]
+}

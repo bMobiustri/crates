@@ -74,6 +74,23 @@ struct PrimaryLabelStyle: ButtonStyle {
     }
 }
 
+/// A quieter button, like a paper divider card.
+struct PaperLabelStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(Theme.font(16, .headline))
+            .foregroundStyle(Theme.ink)
+            .padding(.horizontal, 14)
+            .frame(minHeight: 50)
+            .background(Theme.paper, in: .rect(cornerRadius: 3))
+            .opacity(configuration.isPressed ? 0.8 : 1)
+    }
+}
+
+extension ButtonStyle where Self == PaperLabelStyle {
+    static var paperLabel: PaperLabelStyle { PaperLabelStyle() }
+}
+
 extension ButtonStyle where Self == PrimaryLabelStyle {
     static var primaryLabel: PrimaryLabelStyle { PrimaryLabelStyle() }
 }

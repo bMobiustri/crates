@@ -1,0 +1,28 @@
+{
+  "id": "nashville-outlaws",
+  "order": 17,
+  "section": "Scenes",
+  "name": "Outlaw Country",
+  "detail": "1970–1979",
+  "albums": [
+    {"artist": "Kris Kristofferson", "title": "Kristofferson", "year": 1970},
+    {"artist": "Townes Van Zandt", "title": "The Late Great Townes Van Zandt", "year": 1972},
+    {"artist": "Waylon Jennings", "title": "Honky Tonk Heroes", "year": 1973},
+    {"artist": "Waylon Jennings", "title": "Lonesome, On'ry and Mean", "year": 1973},
+    {"artist": "Willie Nelson", "title": "Shotgun Willie", "year": 1973},
+    {"artist": "Billy Joe Shaver", "title": "Old Five and Dimers Like Me", "year": 1973},
+    {"artist": "Jerry Jeff Walker", "title": "Viva Terlingua", "year": 1973},
+    {"artist": "Willie Nelson", "title": "Phases and Stages", "year": 1974},
+    {"artist": "David Allan Coe", "title": "The Mysterious Rhinestone Cowboy", "year": 1974},
+    {"artist": "Waylon Jennings", "title": "Dreaming My Dreams", "year": 1975},
+    {"artist": "Willie Nelson", "title": "Red Headed Stranger", "year": 1975},
+    {"artist": "Guy Clark", "title": "Old No. 1", "year": 1975},
+    {"artist": "Jessi Colter", "title": "I'm Jessi Colter", "year": 1975},
+    {"artist": "Emmylou Harris", "title": "Pieces of the Sky", "year": 1975},
+    {"artist": "Tompall Glaser", "title": "The Great Tompall and His Outlaw Band", "year": 1976},
+    {"artist": "Johnny Paycheck", "title": "Take This Job and Shove It", "year": 1977},
+    {"artist": "Willie Nelson", "title": "Stardust", "year": 1978},
+    {"artist": "Merle Haggard", "title": "Serving 190 Proof", "year": 1979},
+    {"artist": "Terry Allen", "title": "Lubbock (On Everything)", "year": 1979}
+  ]
+}

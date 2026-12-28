@@ -25,7 +25,7 @@ for album in recipe["albums"]:
         results = json.load(reply)["results"]
     names = [norm(n) for n in [album["artist"], *album.get("aliases", [])]]
     hits = [r for r in results if base(r["collectionName"]) == base(album["title"])
-            and any(n in norm(r["artistName"]) or norm(r["artistName"]) in n for n in names) and r["trackCount"] >= 6]
+            and any(n in norm(r["artistName"]) or norm(r["artistName"]) in n for n in names) and r["trackCount"] >= 2]
     if not hits:
         missing += 1
         near = "; ".join(f"{r['artistName']} - {r['collectionName']} ({r['trackCount']})" for r in results[:4])

@@ -148,7 +148,8 @@ enum FlipMath {
     /// Records that exist on screen, including just-flipped ones still falling.
     static func window(around index: Int, count: Int) -> [Int] {
         guard count > 0 else { return [] }
-        return Array(max(0, index - maxSkip)...min(count - 1, max(index, 0) + visibleBehind + maxSkip))
+        let index = min(max(index, 0), count - 1)
+        return Array(max(0, index - maxSkip)...min(count - 1, index + visibleBehind + maxSkip))
     }
 
     static func progress(_ t: CGSize, side: CGFloat) -> Double {

@@ -1,0 +1,33 @@
+{
+  "id": "jazz-fusion",
+  "order": 21,
+  "section": "Eras",
+  "name": "Electric Jazz",
+  "detail": "1969–1979",
+  "albums": [
+    {"artist": "Miles Davis", "title": "In a Silent Way", "year": 1969},
+    {"artist": "Miles Davis", "title": "Bitches Brew", "year": 1970},
+    {"artist": "Mahavishnu Orchestra", "title": "The Inner Mounting Flame", "year": 1971},
+    {"artist": "Miles Davis", "title": "On the Corner", "year": 1972},
+    {"artist": "Weather Report", "title": "I Sing the Body Electric", "year": 1972},
+    {"artist": "Herbie Hancock", "title": "Head Hunters", "year": 1973},
+    {"artist": "Herbie Hancock", "title": "Sextant", "year": 1973},
+    {"artist": "Mahavishnu Orchestra", "title": "Birds of Fire", "year": 1973},
+    {"artist": "Return to Forever", "title": "Light as a Feather", "year": 1973},
+    {"artist": "Donald Byrd", "title": "Black Byrd", "year": 1973},
+    {"artist": "Bobbi Humphrey", "title": "Blacks and Blues", "year": 1973},
+    {"artist": "Eddie Henderson", "title": "Realization", "year": 1973},
+    {"artist": "Billy Cobham", "title": "Spectrum", "year": 1973},
+    {"artist": "Larry Young", "title": "Lawrence of Newark", "year": 1973},
+    {"artist": "Herbie Hancock", "title": "Thrust", "year": 1974},
+    {"artist": "George Duke", "title": "Faces in Reflection", "year": 1974},
+    {"artist": "Donald Byrd", "title": "Places and Spaces", "year": 1975},
+    {"artist": "The Headhunters", "title": "Survival of the Fittest", "year": 1975},
+    {"artist": "Return to Forever", "title": "Romantic Warrior", "year": 1976},
+    {"artist": "Roy Ayers", "title": "Everybody Loves the Sunshine", "year": 1976},
+    {"artist": "Jaco Pastorius", "title": "Jaco Pastorius", "year": 1976},
+    {"artist": "Pat Metheny", "title": "Bright Size Life", "year": 1976},
+    {"artist": "Stanley Clarke", "title": "School Days", "year": 1976},
+    {"artist": "Weather Report", "title": "Heavy Weather", "year": 1977}
+  ]
+}

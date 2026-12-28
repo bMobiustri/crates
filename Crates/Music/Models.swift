@@ -11,6 +11,8 @@ struct CrateAlbum: Identifiable, Hashable, Codable, Sendable {
     let artwork: String?
     /// The cover's main color as hex. Shown until the cover itself arrives.
     let color: String?
+    /// How many tracks it has, for telling whether you've heard it.
+    var tracks: Int? = nil
 }
 
 struct AlbumTrack: Identifiable, Hashable, Sendable {
@@ -24,19 +26,20 @@ struct AlbumTrack: Identifiable, Hashable, Sendable {
 /// A crate written ahead of time: names only, matched to Apple Music on the phone.
 struct CrateRecipe: Decodable, Sendable {
     let id: String
+    let order: Int
+    /// Groups crates on the Themes page.
+    let section: String
     let name: String
     let detail: String
     let albums: [RecipeAlbum]
 
-    static let atlantaHipHop = bundled("atlanta-hip-hop")
-
-    static func bundled(_ name: String) -> CrateRecipe {
-        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let recipe = try? JSONDecoder().decode(CrateRecipe.self, from: data)
-        else { fatalError("Missing or unreadable crate recipe: \(name)") }
-        return recipe
-    }
+    /// Every recipe that ships with the app, in shelf order.
+    static let all: [CrateRecipe] = (Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: nil) ?? [])
+        .compactMap { url in
+            guard let data = try? Data(contentsOf: url) else { return nil }
+            return try? JSONDecoder().decode(CrateRecipe.self, from: data)
+        }
+        .sorted { $0.order < $1.order }
 }
 
 struct RecipeAlbum: Decodable, Hashable, Sendable {
@@ -56,4 +59,17 @@ protocol AlbumSource: Sendable {
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack]
     /// Everything the Floor's crates are sorted from. `partial` hears about what has arrived so far.
     func pools(partial: @Sendable (Pools) async -> Void) async -> Pools
+    /// Albums that go with this one, closest first.
+    func related(to album: CrateAlbum) async throws -> [PoolAlbum]
+    /// The last tracks played in Apple Music, on any device.
+    func recentPlays() async -> [Play]
+    /// Every track in the phone's library that has been played.
+    func libraryPlays() async -> [Play]
+}
+
+/// One track that has been played at some point.
+struct Play: Hashable, Sendable {
+    var track: String
+    var album: String
+    var artist: String
 }

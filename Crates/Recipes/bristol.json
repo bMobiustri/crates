@@ -1,0 +1,25 @@
+{
+  "id": "bristol",
+  "order": 9,
+  "section": "Scenes",
+  "name": "Bristol After Dark",
+  "detail": "1991–2010",
+  "albums": [
+    {"artist": "Massive Attack", "title": "Blue Lines", "year": 1991},
+    {"artist": "Flying Saucer Attack", "title": "Flying Saucer Attack", "year": 1993},
+    {"artist": "Massive Attack", "title": "Protection", "year": 1994},
+    {"artist": "Portishead", "title": "Dummy", "year": 1994},
+    {"artist": "Tricky", "title": "Maxinquaye", "year": 1995},
+    {"artist": "Smith & Mighty", "title": "Bass Is Maternal", "year": 1995},
+    {"artist": "Flying Saucer Attack", "title": "Further", "year": 1995},
+    {"artist": "Tricky", "title": "Pre-Millennium Tension", "year": 1996},
+    {"artist": "Portishead", "title": "Portishead", "year": 1997},
+    {"artist": "Roni Size", "title": "New Forms", "year": 1997, "aliases": ["Roni Size & Reprazent"]},
+    {"artist": "Massive Attack", "title": "Mezzanine", "year": 1998},
+    {"artist": "Beth Gibbons & Rustin Man", "title": "Out of Season", "year": 2002, "aliases": ["Beth Gibbons"]},
+    {"artist": "Movietone", "title": "The Sand and the Stars", "year": 2003},
+    {"artist": "Pinch", "title": "Underwater Dancehall", "year": 2007},
+    {"artist": "Portishead", "title": "Third", "year": 2008},
+    {"artist": "Fuck Buttons", "title": "Tarot Sport", "year": 2009}
+  ]
+}

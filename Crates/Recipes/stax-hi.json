@@ -1,0 +1,32 @@
+{
+  "id": "stax-hi",
+  "order": 42,
+  "section": "Labels",
+  "name": "Memphis Soul on Stax",
+  "detail": "1962–1974",
+  "albums": [
+    {"artist": "Booker T. & the M.G.'s", "title": "Green Onions", "year": 1962},
+    {"artist": "Otis Redding", "title": "Otis Blue", "year": 1965},
+    {"artist": "Otis Redding", "title": "Complete & Unbelievable: The Otis Redding Dictionary of Soul", "year": 1966},
+    {"artist": "Sam & Dave", "title": "Hold On, I'm Comin'", "year": 1966},
+    {"artist": "Carla Thomas", "title": "Carla", "year": 1966},
+    {"artist": "Sam & Dave", "title": "Soul Men", "year": 1967},
+    {"artist": "Otis Redding & Carla Thomas", "title": "King & Queen", "year": 1967},
+    {"artist": "Eddie Floyd", "title": "Knock on Wood", "year": 1967},
+    {"artist": "Albert King", "title": "Born Under a Bad Sign", "year": 1967},
+    {"artist": "William Bell", "title": "The Soul of a Bell", "year": 1967},
+    {"artist": "Otis Redding", "title": "The Dock of the Bay", "year": 1968},
+    {"artist": "Johnnie Taylor", "title": "Who's Making Love...", "year": 1968},
+    {"artist": "The Emotions", "title": "So I Can Love You", "year": 1969},
+    {"artist": "Mavis Staples", "title": "Mavis Staples", "year": 1969},
+    {"artist": "Booker T. & the M.G.'s", "title": "McLemore Avenue", "year": 1970},
+    {"artist": "Isaac Hayes", "title": "...To Be Continued", "year": 1970},
+    {"artist": "Rufus Thomas", "title": "Do the Funky Chicken", "year": 1970},
+    {"artist": "Booker T. & the M.G.'s", "title": "Melting Pot", "year": 1971},
+    {"artist": "Isaac Hayes", "title": "Shaft", "year": 1971},
+    {"artist": "Isaac Hayes", "title": "Black Moses", "year": 1971},
+    {"artist": "The Dramatics", "title": "Whatcha See Is Whatcha Get", "year": 1971},
+    {"artist": "The Staple Singers", "title": "Be Altitude: Respect Yourself", "year": 1972},
+    {"artist": "The Soul Children", "title": "Genesis", "year": 1972}
+  ]
+}

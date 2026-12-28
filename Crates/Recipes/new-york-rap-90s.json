@@ -1,0 +1,31 @@
+{
+  "id": "new-york-rap-90s",
+  "order": 2,
+  "section": "Scenes",
+  "name": "New York Rap",
+  "detail": "1991–1999",
+  "albums": [
+    {"artist": "A Tribe Called Quest", "title": "The Low End Theory", "year": 1991},
+    {"artist": "Main Source", "title": "Breaking Atoms", "year": 1991},
+    {"artist": "Gang Starr", "title": "Daily Operation", "year": 1992},
+    {"artist": "Pete Rock & C.L. Smooth", "title": "Mecca and the Soul Brother", "year": 1992, "aliases": ["Pete Rock"]},
+    {"artist": "Wu-Tang Clan", "title": "Enter the Wu-Tang (36 Chambers)", "year": 1993},
+    {"artist": "Black Moon", "title": "Enta da Stage", "year": 1993},
+    {"artist": "A Tribe Called Quest", "title": "Midnight Marauders", "year": 1993},
+    {"artist": "Nas", "title": "Illmatic", "year": 1994},
+    {"artist": "The Notorious B.I.G.", "title": "Ready to Die", "year": 1994},
+    {"artist": "Jeru the Damaja", "title": "The Sun Rises in the East", "year": 1994},
+    {"artist": "Gang Starr", "title": "Hard to Earn", "year": 1994},
+    {"artist": "O.C.", "title": "Word...Life", "year": 1994},
+    {"artist": "Mobb Deep", "title": "The Infamous", "year": 1995},
+    {"artist": "Raekwon", "title": "Only Built 4 Cuban Linx...", "year": 1995},
+    {"artist": "GZA", "title": "Liquid Swords", "year": 1995},
+    {"artist": "Smif-N-Wessun", "title": "Dah Shinin'", "year": 1995},
+    {"artist": "Big L", "title": "Lifestylez ov da Poor & Dangerous", "year": 1995},
+    {"artist": "JAY-Z", "title": "Reasonable Doubt", "year": 1996, "aliases": ["Jay Z"]},
+    {"artist": "Ghostface Killah", "title": "Ironman", "year": 1996},
+    {"artist": "Company Flow", "title": "Funcrusher Plus", "year": 1997},
+    {"artist": "Black Star", "title": "Mos Def & Talib Kweli Are Black Star", "year": 1998},
+    {"artist": "Mos Def", "title": "Black on Both Sides", "year": 1999, "aliases": ["Yasiin Bey"]}
+  ]
+}

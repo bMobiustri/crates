@@ -1,0 +1,33 @@
+{
+  "id": "late-night",
+  "order": 32,
+  "section": "Moods",
+  "name": "After Midnight",
+  "detail": "Quiet, slow and close",
+  "albums": [
+    {"artist": "Chet Baker", "title": "Chet Baker Sings", "year": 1954},
+    {"artist": "Frank Sinatra", "title": "In the Wee Small Hours", "year": 1955},
+    {"artist": "Julie London", "title": "Julie Is Her Name", "year": 1955},
+    {"artist": "Billie Holiday", "title": "Lady in Satin", "year": 1958},
+    {"artist": "Miles Davis", "title": "Kind of Blue", "year": 1959},
+    {"artist": "Bill Evans Trio", "title": "Waltz for Debby", "year": 1962, "aliases": ["Bill Evans"]},
+    {"artist": "Johnny Hartman & John Coltrane", "title": "John Coltrane and Johnny Hartman", "year": 1963, "aliases": ["John Coltrane"]},
+    {"artist": "Leonard Cohen", "title": "Songs of Love and Hate", "year": 1971},
+    {"artist": "Tom Waits", "title": "Closing Time", "year": 1973},
+    {"artist": "Cowboy Junkies", "title": "The Trinity Session", "year": 1988},
+    {"artist": "Talk Talk", "title": "Spirit of Eden", "year": 1988},
+    {"artist": "The Blue Nile", "title": "Hats", "year": 1989},
+    {"artist": "Sade", "title": "Love Deluxe", "year": 1992},
+    {"artist": "Tindersticks", "title": "Tindersticks", "year": 1993},
+    {"artist": "Low", "title": "I Could Live in Hope", "year": 1994},
+    {"artist": "Bark Psychosis", "title": "Hex", "year": 1994},
+    {"artist": "Mazzy Star", "title": "Among My Swan", "year": 1996},
+    {"artist": "Cat Power", "title": "Moon Pix", "year": 1998},
+    {"artist": "Bohren & der Club of Gore", "title": "Sunset Mission", "year": 2000},
+    {"artist": "The xx", "title": "xx", "year": 2009},
+    {"artist": "Grouper", "title": "Ruins", "year": 2014},
+    {"artist": "Cigarettes After Sex", "title": "Cigarettes After Sex", "year": 2017},
+    {"artist": "King Krule", "title": "The Ooz", "year": 2017},
+    {"artist": "Arooj Aftab", "title": "Vulture Prince", "year": 2021}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "new-orleans",
+  "order": 5,
+  "section": "Scenes",
+  "name": "New Orleans",
+  "detail": "1959–2010",
+  "albums": [
+    {"artist": "Dr. John", "title": "Gris-Gris", "year": 1968},
+    {"artist": "The Meters", "title": "The Meters", "year": 1969},
+    {"artist": "The Meters", "title": "Look-Ka Py Py", "year": 1969},
+    {"artist": "Lee Dorsey", "title": "Yes We Can", "year": 1970},
+    {"artist": "Dr. John", "title": "Dr. John's Gumbo", "year": 1972},
+    {"artist": "Dr. John", "title": "In the Right Place", "year": 1973},
+    {"artist": "The Meters", "title": "Rejuvenation", "year": 1974},
+    {"artist": "Professor Longhair", "title": "Rock 'n' Roll Gumbo", "year": 1974},
+    {"artist": "Allen Toussaint", "title": "Southern Nights", "year": 1975},
+    {"artist": "The Wild Tchoupitoulas", "title": "The Wild Tchoupitoulas", "year": 1976},
+    {"artist": "James Booker", "title": "Junco Partner", "year": 1976},
+    {"artist": "Professor Longhair", "title": "Crawfish Fiesta", "year": 1980},
+    {"artist": "Dirty Dozen Brass Band", "title": "My Feet Can't Fail Me Now", "year": 1984},
+    {"artist": "The Neville Brothers", "title": "Yellow Moon", "year": 1989, "aliases": ["Neville Brothers"]},
+    {"artist": "Juvenile", "title": "400 Degreez", "year": 1998},
+    {"artist": "Lil Wayne", "title": "Tha Carter II", "year": 2005},
+    {"artist": "Irma Thomas", "title": "After the Rain", "year": 2006},
+    {"artist": "Allen Toussaint", "title": "The Bright Mississippi", "year": 2009},
+    {"artist": "Trombone Shorty", "title": "Backatown", "year": 2010}
+  ]
+}

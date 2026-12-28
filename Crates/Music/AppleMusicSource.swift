@@ -16,7 +16,7 @@ actor AppleMusicSource: AlbumSource {
         guard let match else { return nil }
         // The recipe's year is the original release; Apple's can be a reissue's.
         return CrateAlbum(id: match.id, title: match.title, artist: match.artist, year: recipe.year,
-                          artwork: match.artwork, color: match.color)
+                          artwork: match.artwork, color: match.color, tracks: match.trackCount)
     }
 
     func tracks(of album: CrateAlbum) async throws -> [AlbumTrack] {

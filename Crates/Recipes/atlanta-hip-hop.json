@@ -1,5 +1,7 @@
 {
   "id": "atlanta-hip-hop",
+  "order": 0,
+  "section": "Scenes",
   "name": "Atlanta Hip-Hop",
   "detail": "1994–2006",
   "albums": [

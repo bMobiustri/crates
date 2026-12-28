@@ -1,0 +1,30 @@
+{
+  "id": "neo-soul",
+  "order": 26,
+  "section": "Eras",
+  "name": "Neo-Soul",
+  "detail": "1995–2005",
+  "albums": [
+    {"artist": "D'Angelo", "title": "Brown Sugar", "year": 1995},
+    {"artist": "Maxwell", "title": "Maxwell's Urban Hang Suite", "year": 1996},
+    {"artist": "Erykah Badu", "title": "Baduizm", "year": 1997},
+    {"artist": "Maxwell", "title": "Embrya", "year": 1998},
+    {"artist": "Lauryn Hill", "title": "The Miseducation of Lauryn Hill", "year": 1998},
+    {"artist": "Angie Stone", "title": "Black Diamond", "year": 1999},
+    {"artist": "Meshell Ndegeocello", "title": "Bitter", "year": 1999},
+    {"artist": "D'Angelo", "title": "Voodoo", "year": 2000},
+    {"artist": "Erykah Badu", "title": "Mama's Gun", "year": 2000},
+    {"artist": "Jill Scott", "title": "Who Is Jill Scott? Words and Sounds Vol. 1", "year": 2000},
+    {"artist": "Musiq Soulchild", "title": "Aijuswanaseing", "year": 2000},
+    {"artist": "Lucy Pearl", "title": "Lucy Pearl", "year": 2000},
+    {"artist": "Common", "title": "Like Water for Chocolate", "year": 2000},
+    {"artist": "Amel Larrieux", "title": "Infinite Possibilities", "year": 2000},
+    {"artist": "Slum Village", "title": "Fantastic, Vol. 2", "year": 2000},
+    {"artist": "Bilal", "title": "1st Born Second", "year": 2001},
+    {"artist": "India.Arie", "title": "Acoustic Soul", "year": 2001},
+    {"artist": "Raphael Saadiq", "title": "Instant Vintage", "year": 2002},
+    {"artist": "Dwele", "title": "Subject", "year": 2003},
+    {"artist": "Anthony Hamilton", "title": "Comin' from Where I'm From", "year": 2003},
+    {"artist": "Van Hunt", "title": "Van Hunt", "year": 2004}
+  ]
+}

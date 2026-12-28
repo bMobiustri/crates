@@ -1,0 +1,33 @@
+{
+  "id": "krautrock",
+  "order": 12,
+  "section": "Scenes",
+  "name": "West Germany, Wide Open",
+  "detail": "1969–1979",
+  "albums": [
+    {"artist": "Amon Düül II", "title": "Yeti", "year": 1970},
+    {"artist": "Can", "title": "Tago Mago", "year": 1971},
+    {"artist": "Popol Vuh", "title": "In den Gärten Pharaos", "year": 1971},
+    {"artist": "Ash Ra Tempel", "title": "Ash Ra Tempel", "year": 1971},
+    {"artist": "Amon Düül II", "title": "Tanz der Lemminge", "year": 1971},
+    {"artist": "Can", "title": "Ege Bamyasi", "year": 1972},
+    {"artist": "NEU!", "title": "NEU!", "year": 1972, "aliases": ["Neu"]},
+    {"artist": "Faust", "title": "Faust So Far", "year": 1972},
+    {"artist": "Popol Vuh", "title": "Hosianna Mantra", "year": 1972},
+    {"artist": "Can", "title": "Future Days", "year": 1973},
+    {"artist": "Faust", "title": "Faust IV", "year": 1973},
+    {"artist": "Kraftwerk", "title": "Autobahn", "year": 1974},
+    {"artist": "Cluster", "title": "Zuckerzeit", "year": 1974},
+    {"artist": "Harmonia", "title": "Musik von Harmonia", "year": 1974},
+    {"artist": "Tangerine Dream", "title": "Phaedra", "year": 1974},
+    {"artist": "NEU!", "title": "NEU! 75", "year": 1975, "aliases": ["Neu"]},
+    {"artist": "Harmonia", "title": "Deluxe", "year": 1975},
+    {"artist": "Tangerine Dream", "title": "Rubycon", "year": 1975},
+    {"artist": "Klaus Schulze", "title": "Timewind", "year": 1975},
+    {"artist": "Cluster", "title": "Sowiesoso", "year": 1976},
+    {"artist": "Kraftwerk", "title": "Trans-Europe Express", "year": 1977},
+    {"artist": "Michael Rother", "title": "Flammende Herzen", "year": 1977},
+    {"artist": "Kraftwerk", "title": "The Man-Machine", "year": 1978},
+    {"artist": "La Düsseldorf", "title": "Viva", "year": 1978}
+  ]
+}

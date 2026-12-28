@@ -1,0 +1,30 @@
+{
+  "id": "seattle",
+  "order": 6,
+  "section": "Scenes",
+  "name": "Seattle and the Northwest",
+  "detail": "1987–1996",
+  "albums": [
+    {"artist": "Green River", "title": "Rehab Doll", "year": 1988},
+    {"artist": "Soundgarden", "title": "Louder Than Love", "year": 1989},
+    {"artist": "Nirvana", "title": "Bleach", "year": 1989},
+    {"artist": "Mudhoney", "title": "Mudhoney", "year": 1989},
+    {"artist": "Mother Love Bone", "title": "Apple", "year": 1990},
+    {"artist": "Soundgarden", "title": "Badmotorfinger", "year": 1991},
+    {"artist": "Nirvana", "title": "Nevermind", "year": 1991},
+    {"artist": "Mudhoney", "title": "Every Good Boy Deserves Fudge", "year": 1991},
+    {"artist": "Temple of the Dog", "title": "Temple of the Dog", "year": 1991},
+    {"artist": "Pearl Jam", "title": "Ten", "year": 1991},
+    {"artist": "Alice in Chains", "title": "Dirt", "year": 1992},
+    {"artist": "Screaming Trees", "title": "Sweet Oblivion", "year": 1992},
+    {"artist": "Beat Happening", "title": "You Turn Me On", "year": 1992},
+    {"artist": "The Gits", "title": "Frenching the Bully", "year": 1992},
+    {"artist": "Nirvana", "title": "In Utero", "year": 1993},
+    {"artist": "Pearl Jam", "title": "Vs.", "year": 1993},
+    {"artist": "Melvins", "title": "Houdini", "year": 1993},
+    {"artist": "Soundgarden", "title": "Superunknown", "year": 1994},
+    {"artist": "Mark Lanegan", "title": "Whiskey for the Holy Ghost", "year": 1994},
+    {"artist": "Sunny Day Real Estate", "title": "Diary", "year": 1994},
+    {"artist": "Mad Season", "title": "Above", "year": 1995}
+  ]
+}

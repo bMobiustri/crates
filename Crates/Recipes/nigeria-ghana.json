@@ -1,0 +1,28 @@
+{
+  "id": "nigeria-ghana",
+  "order": 13,
+  "section": "Scenes",
+  "name": "Lagos to Accra",
+  "detail": "1970–1985",
+  "albums": [
+    {"artist": "Osibisa", "title": "Osibisa", "year": 1971},
+    {"artist": "Osibisa", "title": "Woyaya", "year": 1971},
+    {"artist": "Fela Kuti", "title": "Shakara", "year": 1972, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Fela Kuti", "title": "Roforofo Fight", "year": 1972, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Fela Kuti", "title": "Gentleman", "year": 1973, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Blo", "title": "Chapter One", "year": 1973},
+    {"artist": "Hugh Masekela", "title": "Introducing Hedzoleh Soundz", "year": 1973},
+    {"artist": "Fela Kuti", "title": "Expensive Shit", "year": 1975, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Fela Kuti", "title": "Confusion", "year": 1975, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Tony Allen", "title": "Jealousy", "year": 1975, "aliases": ["Tony Allen"]},
+    {"artist": "Gyedu-Blay Ambolley", "title": "Simigwa", "year": 1975},
+    {"artist": "Fela Kuti", "title": "Zombie", "year": 1976, "aliases": ["Fela", "Fela Ransome Kuti"]},
+    {"artist": "Pat Thomas", "title": "Pat Thomas Introduces Marijata", "year": 1976},
+    {"artist": "Ebo Taylor", "title": "Ebo Taylor", "year": 1977},
+    {"artist": "Tony Allen", "title": "No Accommodation for Lagos", "year": 1979, "aliases": ["Tony Allen"]},
+    {"artist": "William Onyeabor", "title": "Body and Soul", "year": 1980},
+    {"artist": "King Sunny Adé", "title": "Juju Music", "year": 1982},
+    {"artist": "King Sunny Adé", "title": "Synchro System", "year": 1983},
+    {"artist": "William Onyeabor", "title": "Good Name", "year": 1983}
+  ]
+}

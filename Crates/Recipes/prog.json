@@ -1,0 +1,33 @@
+{
+  "id": "prog",
+  "order": 29,
+  "section": "Eras",
+  "name": "Side-Long Songs",
+  "detail": "1969–1977",
+  "albums": [
+    {"artist": "King Crimson", "title": "In the Court of the Crimson King", "year": 1969},
+    {"artist": "Soft Machine", "title": "Third", "year": 1970},
+    {"artist": "Yes", "title": "Fragile", "year": 1971},
+    {"artist": "Pink Floyd", "title": "Meddle", "year": 1971},
+    {"artist": "Emerson, Lake & Palmer", "title": "Tarkus", "year": 1971},
+    {"artist": "Van der Graaf Generator", "title": "Pawn Hearts", "year": 1971},
+    {"artist": "Caravan", "title": "In the Land of Grey and Pink", "year": 1971},
+    {"artist": "Focus", "title": "Moving Waves", "year": 1971},
+    {"artist": "Yes", "title": "Close to the Edge", "year": 1972},
+    {"artist": "Genesis", "title": "Foxtrot", "year": 1972},
+    {"artist": "Jethro Tull", "title": "Thick as a Brick", "year": 1972},
+    {"artist": "Gentle Giant", "title": "Octopus", "year": 1972},
+    {"artist": "Premiata Forneria Marconi", "title": "Per un amico", "year": 1972},
+    {"artist": "Banco del Mutuo Soccorso", "title": "Darwin!", "year": 1972},
+    {"artist": "King Crimson", "title": "Larks' Tongues in Aspic", "year": 1973},
+    {"artist": "Genesis", "title": "Selling England by the Pound", "year": 1973},
+    {"artist": "Magma", "title": "Mëkanïk Dëstruktïẁ Kömmandöh", "year": 1973},
+    {"artist": "Mike Oldfield", "title": "Tubular Bells", "year": 1973},
+    {"artist": "Renaissance", "title": "Ashes Are Burning", "year": 1973},
+    {"artist": "King Crimson", "title": "Red", "year": 1974},
+    {"artist": "Camel", "title": "Mirage", "year": 1974},
+    {"artist": "Gong", "title": "You", "year": 1974},
+    {"artist": "Pink Floyd", "title": "Wish You Were Here", "year": 1975},
+    {"artist": "Rush", "title": "2112", "year": 1976}
+  ]
+}

@@ -6,7 +6,8 @@ struct FloorView: View {
     private var floor: FloorStore { model.floor }
 
     var body: some View {
-        ScrollView {
+        let today = model.shelf.today()
+        return ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 Text("The Floor").font(Theme.font(38, .largeTitle))
                     .accessibilityAddTraits(.isHeader)
@@ -14,9 +15,11 @@ struct FloorView: View {
 
                 ScrollView(.horizontal) {
                     LazyHStack(alignment: .top, spacing: 16) {
-                        ForEach(floor.featured.prefix(1)) { bin($0) }
-                        recipeBin
-                        ForEach(floor.featured.dropFirst()) { bin($0) }
+                        // Apple's lists and the handwritten crates take turns.
+                        ForEach(0..<max(floor.featured.count, today.count), id: \.self) { i in
+                            if i < floor.featured.count { bin(floor.featured[i]) }
+                            if i < today.count { recipeBin(today[i]) }
+                        }
                     }
                     .scrollTargetLayout()
                     .padding(.vertical, 6)
@@ -54,17 +57,18 @@ struct FloorView: View {
         .buttonStyle(.plain)
     }
 
-    private var recipeBin: some View {
-        NavigationLink(value: Route.recipe) {
-            BinView(name: model.crate.recipe.name, detail: model.crate.recipe.detail, albums: model.crate.albums)
+    private func recipeBin(_ store: CrateStore) -> some View {
+        NavigationLink(value: Route.recipe(store.recipe.id)) {
+            BinView(name: store.recipe.name, detail: store.recipe.detail, albums: store.albums)
                 .frame(width: 286)
         }
         .buttonStyle(.plain)
     }
 
     private func aisleRow(_ aisle: Aisle) -> some View {
-        let first = aisle == .themes ? model.crate.albums.first : floor.crates(in: aisle).first?.albums.first
-        let count = aisle == .themes ? 1 : floor.crates(in: aisle).count
+        let shelf = model.shelf.stores
+        let first = aisle == .themes ? shelf.lazy.compactMap(\.albums.first).first : floor.crates(in: aisle).first?.albums.first
+        let count = aisle == .themes ? shelf.count : floor.crates(in: aisle).count
         return NavigationLink(value: Route.aisle(aisle)) {
             HStack(spacing: 14) {
                 Group {
@@ -118,13 +122,17 @@ struct AisleView: View {
                     .accessibilityAddTraits(.isHeader)
                     .padding(.bottom, 10)
                 if aisle == .themes {
-                    grid { link(.recipe, model.crate.recipe.name, model.crate.recipe.detail, model.crate.albums) }
+                    ForEach(shelves) { shelf in
+                        heading(shelf.id)
+                        grid {
+                            ForEach(shelf.stores, id: \.recipe.id) { store in
+                                link(.recipe(store.recipe.id), store.recipe.name, store.recipe.detail, store.albums)
+                            }
+                        }
+                    }
                 }
                 ForEach(groups) { group in
-                    if !group.id.isEmpty {
-                        Text(group.id).font(Theme.font(22, .title2)).accessibilityAddTraits(.isHeader)
-                            .padding(.top, 18).padding(.bottom, 4)
-                    }
+                    if !group.id.isEmpty { heading(group.id) }
                     grid { ForEach(group.crates) { link(.crate($0), $0.name, $0.detail, $0.albums) } }
                 }
             }
@@ -134,6 +142,25 @@ struct AisleView: View {
         .background(Theme.wall)
         .foregroundStyle(Theme.ink)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private struct Shelf: Identifiable { let id: String; var stores: [CrateStore] }
+
+    private var shelves: [Shelf] {
+        var shelves: [Shelf] = []
+        for store in model.shelf.stores {
+            if let i = shelves.firstIndex(where: { $0.id == store.recipe.section }) {
+                shelves[i].stores.append(store)
+            } else {
+                shelves.append(Shelf(id: store.recipe.section, stores: [store]))
+            }
+        }
+        return shelves
+    }
+
+    private func heading(_ text: String) -> some View {
+        Text(text).font(Theme.font(22, .title2)).accessibilityAddTraits(.isHeader)
+            .padding(.top, 18).padding(.bottom, 4)
     }
 
     private func grid(@ViewBuilder _ content: () -> some View) -> some View {

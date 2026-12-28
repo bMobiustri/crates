@@ -1,0 +1,29 @@
+{
+  "id": "london-electronic",
+  "order": 16,
+  "section": "Scenes",
+  "name": "London Bass",
+  "detail": "1994–2012",
+  "albums": [
+    {"artist": "4hero", "title": "Parallel Universe", "year": 1994},
+    {"artist": "Goldie", "title": "Timeless", "year": 1995},
+    {"artist": "A Guy Called Gerald", "title": "Black Secret Technology", "year": 1995},
+    {"artist": "Photek", "title": "Modus Operandi", "year": 1997},
+    {"artist": "4hero", "title": "Two Pages", "year": 1998},
+    {"artist": "Source Direct", "title": "Exorcise the Demons", "year": 1999},
+    {"artist": "MJ Cole", "title": "Sincere", "year": 2000},
+    {"artist": "So Solid Crew", "title": "They Don't Know", "year": 2001},
+    {"artist": "Roots Manuva", "title": "Run Come Save Me", "year": 2001},
+    {"artist": "Dizzee Rascal", "title": "Boy in da Corner", "year": 2003},
+    {"artist": "Wiley", "title": "Treddin' on Thin Ice", "year": 2004},
+    {"artist": "Kano", "title": "Home Sweet Home", "year": 2005},
+    {"artist": "Burial", "title": "Burial", "year": 2006},
+    {"artist": "Skream", "title": "Skream!", "year": 2006},
+    {"artist": "Kode9 & The Spaceape", "title": "Memories of the Future", "year": 2006, "aliases": ["Kode9"]},
+    {"artist": "Burial", "title": "Untrue", "year": 2007},
+    {"artist": "Benga", "title": "Diary of an Afro Warrior", "year": 2008},
+    {"artist": "The Bug", "title": "London Zoo", "year": 2008},
+    {"artist": "Zomby", "title": "Where Were U in '92?", "year": 2008},
+    {"artist": "SBTRKT", "title": "SBTRKT", "year": 2011}
+  ]
+}

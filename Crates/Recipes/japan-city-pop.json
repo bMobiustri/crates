@@ -1,0 +1,33 @@
+{
+  "id": "japan-city-pop",
+  "order": 50,
+  "section": "Scenes",
+  "name": "Tokyo, City Pop and Beyond",
+  "detail": "1971–1986",
+  "albums": [
+    {"artist": "Happy End", "title": "Kazemachi Roman", "year": 1971},
+    {"artist": "Haruomi Hosono", "title": "Hosono House", "year": 1973},
+    {"artist": "Akiko Yano", "title": "Japanese Girl", "year": 1976},
+    {"artist": "Masayoshi Takanaka", "title": "Seychelles", "year": 1976},
+    {"artist": "Taeko Ohnuki", "title": "Sunshower", "year": 1977},
+    {"artist": "Taeko Ohnuki", "title": "Mignonne", "year": 1978},
+    {"artist": "Haruomi Hosono", "title": "Paraiso", "year": 1978},
+    {"artist": "Yellow Magic Orchestra", "title": "Yellow Magic Orchestra", "year": 1978},
+    {"artist": "Ryuichi Sakamoto", "title": "Thousand Knives", "year": 1978},
+    {"artist": "Tatsuro Yamashita", "title": "Ride on Time", "year": 1980},
+    {"artist": "Minako Yoshida", "title": "Monochrome", "year": 1980},
+    {"artist": "Ryuichi Sakamoto", "title": "B-2 Unit", "year": 1980},
+    {"artist": "Miki Matsubara", "title": "Pocket Park", "year": 1980},
+    {"artist": "Eiichi Ohtaki", "title": "A Long Vacation", "year": 1981},
+    {"artist": "Yellow Magic Orchestra", "title": "BGM", "year": 1981},
+    {"artist": "Tatsuro Yamashita", "title": "For You", "year": 1982},
+    {"artist": "Haruomi Hosono", "title": "Philharmony", "year": 1982},
+    {"artist": "Yasuaki Shimizu", "title": "Kakashi", "year": 1982},
+    {"artist": "Hiroshi Sato", "title": "Awakening", "year": 1982},
+    {"artist": "Anri", "title": "Timely!!", "year": 1983},
+    {"artist": "Mariah", "title": "Utakata no Hibi", "year": 1983},
+    {"artist": "Tomoko Aran", "title": "Fuyü-Kukan", "year": 1983},
+    {"artist": "Mariya Takeuchi", "title": "Variety", "year": 1984},
+    {"artist": "Junko Ohashi", "title": "Magical", "year": 1984}
+  ]
+}

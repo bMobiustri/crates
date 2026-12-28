@@ -31,7 +31,8 @@ enum AlbumMatcher {
     }
 
     static func score(_ candidate: CatalogCandidate, for recipe: RecipeAlbum) -> Int? {
-        guard !candidate.isSingle, candidate.trackCount >= 6 else { return nil }
+        // Two tracks is enough when the name matches: many Fela Kuti albums are one song a side.
+        guard !candidate.isSingle, candidate.trackCount >= 2 else { return nil }
 
         let artist = normalize(candidate.artist)
         let names = ([recipe.artist] + (recipe.aliases ?? [])).map(normalize)
@@ -51,6 +52,7 @@ enum AlbumMatcher {
         } else {
             return nil
         }
+        if candidate.trackCount < 6 { score -= 15 }
         if candidate.isExplicit { score += 5 }
         if candidate.isClean || withoutCleanSuffix(candidate.title) != candidate.title { score -= 30 }
         if let year = candidate.year, abs(year - recipe.year) <= 1 { score += 10 }
@@ -80,7 +82,7 @@ enum AlbumMatcher {
         return stripped.isEmpty ? text : stripped
     }
 
-    private static func containsWords(_ text: String, _ words: String) -> Bool {
+    static func containsWords(_ text: String, _ words: String) -> Bool {
         !words.isEmpty && " \(text) ".contains(" \(words) ")
     }
 }

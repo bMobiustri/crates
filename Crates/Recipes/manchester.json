@@ -1,0 +1,30 @@
+{
+  "id": "manchester",
+  "order": 8,
+  "section": "Scenes",
+  "name": "Manchester",
+  "detail": "1978–1994",
+  "albums": [
+    {"artist": "Buzzcocks", "title": "Another Music in a Different Kitchen", "year": 1978},
+    {"artist": "Buzzcocks", "title": "Love Bites", "year": 1978},
+    {"artist": "Magazine", "title": "Real Life", "year": 1978},
+    {"artist": "Joy Division", "title": "Unknown Pleasures", "year": 1979},
+    {"artist": "Joy Division", "title": "Closer", "year": 1980},
+    {"artist": "The Durutti Column", "title": "LC", "year": 1981},
+    {"artist": "The Fall", "title": "Hex Enduction Hour", "year": 1982},
+    {"artist": "A Certain Ratio", "title": "Sextet", "year": 1982},
+    {"artist": "New Order", "title": "Power, Corruption & Lies", "year": 1983},
+    {"artist": "The Smiths", "title": "The Smiths", "year": 1984},
+    {"artist": "New Order", "title": "Low-Life", "year": 1985},
+    {"artist": "The Fall", "title": "This Nation's Saving Grace", "year": 1985},
+    {"artist": "The Smiths", "title": "The Queen Is Dead", "year": 1986},
+    {"artist": "Happy Mondays", "title": "Bummed", "year": 1988},
+    {"artist": "New Order", "title": "Technique", "year": 1989},
+    {"artist": "The Stone Roses", "title": "The Stone Roses", "year": 1989},
+    {"artist": "808 State", "title": "90", "year": 1989},
+    {"artist": "Happy Mondays", "title": "Pills 'n' Thrills and Bellyaches", "year": 1990},
+    {"artist": "Inspiral Carpets", "title": "Life", "year": 1990},
+    {"artist": "James", "title": "Laid", "year": 1993},
+    {"artist": "Oasis", "title": "Definitely Maybe", "year": 1994}
+  ]
+}

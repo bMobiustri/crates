@@ -16,7 +16,8 @@ struct CrateMemory: Codable, Equatable {
     }
 
     func needsLookup(_ album: RecipeAlbum, now: Date = .now) -> Bool {
-        if matches[album.key] != nil { return false }
+        // Matches saved by the first version don't say how many tracks there are, so they're looked up again.
+        if matches[album.key]?.tracks != nil { return false }
         guard let checked = misses[album.key] else { return true }
         return now.timeIntervalSince(checked) > Self.retryMissesAfter
     }
@@ -30,6 +31,8 @@ final class CrateStore {
     private(set) var albums: [CrateAlbum] = []
     private(set) var isFilling = false
     private(set) var problem: String?
+    /// True when the last fill couldn't reach Apple Music for some albums.
+    private(set) var hadFailures = false
 
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
@@ -52,7 +55,10 @@ final class CrateStore {
         }
     }
 
-    func fill() async {
+    var needsFilling: Bool { recipe.albums.contains { memory.needsLookup($0) } }
+
+    /// `lookups` is how many albums to ask about at once.
+    func fill(lookups: Int = 6) async {
         guard !isFilling else { return }
         let wanted = recipe.albums.filter { memory.needsLookup($0) }
         guard !wanted.isEmpty else { return }
@@ -73,7 +79,7 @@ final class CrateStore {
                 guard let album = queue.next() else { return }
                 group.addTask { (album, await Self.lookUp(album, in: source)) }
             }
-            for _ in 0..<6 { startNext() }
+            for _ in 0..<lookups { startNext() }
 
             while let (album, result) = await group.next() {
                 if Task.isCancelled { group.cancelAll(); break }
@@ -96,7 +102,9 @@ final class CrateStore {
                 startNext()
             }
         }
-        if growsOnScreen { albums = memory.albums(in: recipe.albums) }
+        let filled = memory.albums(in: recipe.albums)
+        if growsOnScreen || filled.map(\.id) == albums.map(\.id) { albums = filled }
+        hadFailures = firstFailure != nil
         if albums.isEmpty { problem = firstFailure ?? "Apple Music didn't have any of these albums." }
         save()
     }
@@ -119,5 +127,41 @@ final class CrateStore {
         guard let file, let data = try? JSONEncoder().encode(memory) else { return }
         try? FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
         try? data.write(to: file, options: .atomic)
+    }
+}
+
+/// All the crates written ahead of time. They fill one after another in the background.
+@MainActor
+final class RecipeShelf {
+    let stores: [CrateStore]
+    private var isWorking = false
+
+    init(recipes: [CrateRecipe] = CrateRecipe.all, source: any AlbumSource, remembers: Bool) {
+        stores = recipes.map { CrateStore(recipe: $0, source: source, remembers: remembers) }
+    }
+
+    func store(_ id: String) -> CrateStore? { stores.first { $0.recipe.id == id } }
+
+    /// Three crates for the Floor, different every day.
+    func today(_ now: Date = .now) -> [CrateStore] {
+        var shuffle = SeededRandom(seed: UInt64(max(0, now.timeIntervalSince1970 / 86_400)))
+        return Array(stores.shuffled(using: &shuffle).prefix(3))
+    }
+
+    /// Fills the Floor's crates first. Stops after three crates in a row with failures: the connection is
+    /// probably down, or Apple wants a rest. The next time the app opens, it carries on.
+    func fillAll() async {
+        guard !isWorking else { return }
+        isWorking = true
+        defer { isWorking = false }
+        let first = today()
+        let rest = stores.filter { store in !first.contains { $0 === store } }
+        var failures = 0
+        for store in first + rest where store.needsFilling {
+            await store.fill(lookups: 4)
+            failures = store.hadFailures ? failures + 1 : 0
+            if failures == 3 { return }
+            if store.hadFailures { try? await Task.sleep(for: .seconds(20)) }
+        }
     }
 }

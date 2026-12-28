@@ -15,15 +15,16 @@ final class FloorStore {
     @ObservationIgnored private var stocked: Date?
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
-    private static let version = 1
+    private static let version = 2
     private static let refreshAfter: TimeInterval = 12 * 60 * 60
 
     init(source: any AlbumSource, remembers: Bool) {
         self.source = source
         file = remembers ? URL.applicationSupportDirectory.appending(path: "Crates/floor.json") : nil
         if let file, let data = try? Data(contentsOf: file),
-           let saved = try? JSONDecoder().decode(Saved.self, from: data), saved.version == Self.version {
-            stocked = saved.stocked
+           let saved = try? JSONDecoder().decode(Saved.self, from: data), saved.version <= Self.version {
+            // An older copy is still good to look at while it's replaced.
+            if saved.version == Self.version { stocked = saved.stocked }
             show(saved.crates)
         }
     }

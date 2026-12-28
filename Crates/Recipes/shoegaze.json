@@ -1,0 +1,33 @@
+{
+  "id": "shoegaze",
+  "order": 24,
+  "section": "Eras",
+  "name": "Shoegaze and Dream Pop",
+  "detail": "1984–1995",
+  "albums": [
+    {"artist": "Cocteau Twins", "title": "Treasure", "year": 1984},
+    {"artist": "The Jesus and Mary Chain", "title": "Psychocandy", "year": 1985},
+    {"artist": "A.R. Kane", "title": "69", "year": 1988},
+    {"artist": "My Bloody Valentine", "title": "Isn't Anything", "year": 1988},
+    {"artist": "Galaxie 500", "title": "On Fire", "year": 1989},
+    {"artist": "Spacemen 3", "title": "Playing with Fire", "year": 1989},
+    {"artist": "Cocteau Twins", "title": "Heaven or Las Vegas", "year": 1990},
+    {"artist": "Ride", "title": "Nowhere", "year": 1990},
+    {"artist": "Pale Saints", "title": "The Comforts of Madness", "year": 1990},
+    {"artist": "My Bloody Valentine", "title": "Loveless", "year": 1991},
+    {"artist": "Slowdive", "title": "Just for a Day", "year": 1991},
+    {"artist": "Chapterhouse", "title": "Whirlpool", "year": 1991},
+    {"artist": "Swervedriver", "title": "Raise", "year": 1991},
+    {"artist": "Ride", "title": "Going Blank Again", "year": 1992},
+    {"artist": "Lush", "title": "Spooky", "year": 1992},
+    {"artist": "Catherine Wheel", "title": "Ferment", "year": 1992},
+    {"artist": "Drop Nineteens", "title": "Delaware", "year": 1992},
+    {"artist": "Medicine", "title": "Shot Forth Self Living", "year": 1992},
+    {"artist": "Curve", "title": "Doppelgänger", "year": 1992},
+    {"artist": "Slowdive", "title": "Souvlaki", "year": 1993},
+    {"artist": "Swervedriver", "title": "Mezcal Head", "year": 1993},
+    {"artist": "Mazzy Star", "title": "So Tonight That I Might See", "year": 1993},
+    {"artist": "The Verve", "title": "A Storm in Heaven", "year": 1993},
+    {"artist": "Lush", "title": "Split", "year": 1994}
+  ]
+}

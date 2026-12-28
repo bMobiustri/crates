@@ -1,0 +1,29 @@
+{
+  "id": "houston-memphis",
+  "order": 4,
+  "section": "Scenes",
+  "name": "Houston and Memphis Rap",
+  "detail": "1991–2006",
+  "albums": [
+    {"artist": "Geto Boys", "title": "We Can't Be Stopped", "year": 1991},
+    {"artist": "8Ball & MJG", "title": "Comin' Out Hard", "year": 1993},
+    {"artist": "Scarface", "title": "The Diary", "year": 1994},
+    {"artist": "UGK", "title": "Super Tight", "year": 1994},
+    {"artist": "8Ball & MJG", "title": "On Top of the World", "year": 1995},
+    {"artist": "Three 6 Mafia", "title": "Mystic Stylez", "year": 1995},
+    {"artist": "UGK", "title": "Ridin' Dirty", "year": 1996},
+    {"artist": "Lil' Keke", "title": "Don't Mess wit Texas", "year": 1997},
+    {"artist": "Devin the Dude", "title": "The Dude", "year": 1998},
+    {"artist": "Three 6 Mafia", "title": "When the Smoke Clears: Sixty 6, Sixty 1", "year": 2000},
+    {"artist": "Project Pat", "title": "Mista Don't Play: Everythangs Workin", "year": 2001},
+    {"artist": "Scarface", "title": "The Fix", "year": 2002},
+    {"artist": "Devin the Dude", "title": "Just Tryin' ta Live", "year": 2002},
+    {"artist": "Z-Ro", "title": "The Life of Joseph W. McVey", "year": 2004},
+    {"artist": "Mike Jones", "title": "Who Is Mike Jones?", "year": 2005},
+    {"artist": "Paul Wall", "title": "The Peoples Champ", "year": 2005},
+    {"artist": "Slim Thug", "title": "Already Platinum", "year": 2005},
+    {"artist": "Chamillionaire", "title": "The Sound of Revenge", "year": 2005},
+    {"artist": "Three 6 Mafia", "title": "Most Known Unknown", "year": 2005},
+    {"artist": "Bun B", "title": "Trill", "year": 2005}
+  ]
+}
