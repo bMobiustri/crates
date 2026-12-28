@@ -46,12 +46,19 @@ actor CreditsStore {
         var best: Credits?
         // Editions differ in how carefully they were filled in, so try a few and keep the fullest.
         for release in found.candidates(for: album).prefix(3) {
-            let full: MBRelease = try await get("release/\(release.id)", [
-                "inc": "recordings+artist-rels+recording-level-rels+work-rels+work-level-rels",
-            ])
+            let full: MBRelease
+            do {
+                full = try await get("release/\(release.id)", [
+                    "inc": "recordings+artist-rels+recording-level-rels+work-rels+work-level-rels",
+                ])
+            } catch {
+                // What one edition had is better than nothing.
+                if best == nil { throw error }
+                break
+            }
             let credits = full.credits
             if credits.count > (best?.count ?? 0) { best = credits }
-            if credits.sections.count >= 3 { break }
+            if credits.sections.count >= 3 || credits.count >= 8 { break }
         }
         guard let best else { return nil }
         known[album.id] = best
@@ -60,7 +67,7 @@ actor CreditsStore {
         return best
     }
 
-    /// MusicBrainz allows one request a second.
+    /// MusicBrainz allows one request a second. It's often too busy and says to try again in a second, so this does.
     private func get<T: Decodable>(_ path: String, _ query: [String: String]) async throws -> T {
         var components = URLComponents(string: "https://musicbrainz.org/ws/2/" + path)!
         components.queryItems = query.sorted { $0.key < $1.key }.map(URLQueryItem.init) + [URLQueryItem(name: "fmt", value: "json")]
@@ -70,15 +77,14 @@ actor CreditsStore {
         }
         var request = URLRequest(url: components.url!)
         request.setValue("Crates/1.0 (iOS app)", forHTTPHeaderField: "User-Agent")
-        for attempt in 0..<3 {
+        for attempt in 0..<12 {
             let slot = max(nextSlot, .now)
             nextSlot = slot + 1.1
             try await Task.sleep(for: .seconds(max(0, slot.timeIntervalSinceNow)))
             let (data, response) = try await URLSession.shared.data(for: request)
             let status = (response as? HTTPURLResponse)?.statusCode ?? 0
             if status == 200 { return try JSONDecoder().decode(T.self, from: data) }
-            guard status == 503, attempt < 2 else { break }
-            nextSlot = .now + 2
+            guard status == 503, attempt < 11 else { break }
         }
         throw URLError(.badServerResponse)
     }
@@ -88,6 +94,10 @@ actor CreditsStore {
 
 struct MBSearch: Decodable, Sendable {
     struct Artist: Decodable, Sendable { var name: String }
+    struct Group: Decodable, Sendable {
+        var type: String?
+        enum CodingKeys: String, CodingKey { case type = "primary-type" }
+    }
     struct Release: Decodable, Sendable {
         var id: String
         var title: String
@@ -95,8 +105,10 @@ struct MBSearch: Decodable, Sendable {
         var date: String?
         var trackCount: Int?
         var artists: [Artist]?
+        var disambiguation: String?
+        var group: Group?
         enum CodingKeys: String, CodingKey {
-            case id, title, status, date, trackCount = "track-count", artists = "artist-credit"
+            case id, title, status, date, disambiguation, group = "release-group", trackCount = "track-count", artists = "artist-credit"
         }
     }
     var releases: [Release]
@@ -108,7 +120,8 @@ struct MBSearch: Decodable, Sendable {
             let names = (release.artists ?? []).map { AlbumMatcher.normalize($0.name) }
             return AlbumMatcher.normalize(AlbumMatcher.withoutBrackets(release.title)) == title
                 && names.contains { AlbumMatcher.containsWords($0, artist) || AlbumMatcher.containsWords(artist, $0) }
-                && release.status != "Bootleg"
+                && release.status != "Bootleg" && (release.group?.type ?? "Album") == "Album"
+                && !(release.disambiguation ?? "").localizedCaseInsensitiveContains("instrumental")
         }
         .sorted { a, b in
             func distance(_ r: Release) -> Int { abs((r.trackCount ?? 0) - (album.tracks ?? r.trackCount ?? 0)) }

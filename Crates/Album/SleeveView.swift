@@ -4,6 +4,12 @@ import SwiftUI
 struct SleeveView: View {
     let album: CrateAlbum
     @State private var angle = 0.0
+    @State private var notes: SleeveNotes?
+    @State private var credits: Credits?
+    @State private var isLoading = true
+    @State private var couldNotReach = false
+    @State private var attempt = 0
+    @Environment(AppModel.self) private var model
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
@@ -17,12 +23,27 @@ struct SleeveView: View {
                         .padding(10)
                 }
         } back: {
-            SleeveBack(album: album)
+            SleeveBack(notes: notes, credits: credits, isLoading: isLoading, couldNotReach: couldNotReach) { attempt += 1 }
         }
         .contentShape(.rect)
         .onTapGesture { turn() }
         .accessibilityElement(children: .contain)
+        // The lookup can take a while, so it starts before anyone turns the cover. Just passing by doesn't count.
+        .task(id: attempt) {
+            try? await Task.sleep(for: .seconds(1))
+            if !Task.isCancelled { await load() }
+        }
         .accessibilityAction(named: angle == 0 ? "Show credits" : "Show cover") { turn() }
+    }
+
+    private func load() async {
+        isLoading = true
+        couldNotReach = false
+        if notes == nil { notes = await model.source.sleeveNotes(of: album) }
+        do { credits = try await CreditsStore.shared.credits(for: album) } catch {
+            couldNotReach = !Task.isCancelled
+        }
+        if !Task.isCancelled { isLoading = false }
     }
 
     private func turn() {
@@ -54,13 +75,11 @@ private struct TurningCard<Front: View, Back: View>: View, Animatable {
 }
 
 private struct SleeveBack: View {
-    let album: CrateAlbum
-    @Environment(AppModel.self) private var model
-    @State private var notes: SleeveNotes?
-    @State private var credits: Credits?
-    @State private var isLoading = true
-    @State private var couldNotReach = false
-    @State private var attempt = 0
+    let notes: SleeveNotes?
+    let credits: Credits?
+    let isLoading: Bool
+    let couldNotReach: Bool
+    let retry: () -> Void
 
     var body: some View {
         Color.clear
@@ -73,7 +92,7 @@ private struct SleeveBack: View {
                             ProgressView("Looking up the credits").frame(maxWidth: .infinity).padding(.vertical, 20)
                         } else if couldNotReach {
                             Text("Couldn't load the full credits.").foregroundStyle(Theme.muted)
-                            Button("Try again") { attempt += 1 }.buttonStyle(.primaryLabel)
+                            Button("Try again", action: retry).buttonStyle(.primaryLabel)
                         } else if credits == nil {
                             Text("Nobody has written down the full credits for this one yet.").foregroundStyle(Theme.muted)
                         }
@@ -87,7 +106,6 @@ private struct SleeveBack: View {
             .background(Theme.paper)
             .foregroundStyle(Theme.ink)
             .clipped()
-            .task(id: attempt) { await load() }
     }
 
     /// MusicBrainz's sections, plus Apple's songwriters where MusicBrainz has none.
@@ -123,16 +141,5 @@ private struct SleeveBack: View {
             .font(Theme.font(13, .caption)).foregroundStyle(Theme.muted)
             .padding(.top, 6)
         }
-    }
-
-    private func load() async {
-        isLoading = true
-        couldNotReach = false
-        async let apple = model.source.sleeveNotes(of: album)
-        do { credits = try await CreditsStore.shared.credits(for: album) } catch {
-            couldNotReach = !Task.isCancelled
-        }
-        notes = await apple
-        if !Task.isCancelled { isLoading = false }
     }
 }

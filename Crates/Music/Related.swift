@@ -135,9 +135,12 @@ struct ReplayPayload: Decodable, Sendable {
 
     /// Catalog IDs are all digits. Library ones aren't, and can't be looked up in the catalog.
     var albumIDs: [String] {
-        data.flatMap { $0.views?["top-albums"]?.data ?? [] }
-            .flatMap { ($0.relationships?["album"] ?? $0.relationships?["albums"])?.data ?? [] }
-            .map(\.id).filter { $0.allSatisfy(\.isNumber) }
+        let entries: [Entry] = data.flatMap { $0.views?["top-albums"]?.data ?? [] }
+        let ids: [String] = entries.flatMap { entry -> [String] in
+            let albums = entry.relationships?["album"] ?? entry.relationships?["albums"]
+            return (albums?.data ?? []).map(\.id)
+        }
+        return ids.filter { $0.allSatisfy(\.isNumber) }
     }
 }
 

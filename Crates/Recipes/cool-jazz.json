@@ -3,7 +3,7 @@
   "order": 130,
   "genre": "Jazz",
   "name": "Cool Jazz",
-  "detail": "1950s California and beyond",
+  "detail": "California, 1950s on",
   "albums": [
     {"artist": "Dave Brubeck", "title": "Jazz at Oberlin", "year": 1953, "aliases": ["The Dave Brubeck Quartet"]},
     {"artist": "Chet Baker", "title": "Chet Baker Sings", "year": 1954},

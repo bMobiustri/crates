@@ -71,7 +71,10 @@ struct FlipView: View {
             HStack(spacing: 0) {
                 Button { opened = current } label: {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(current.title).font(Theme.font(21, .title3)).lineLimit(2)
+                        Text(current.title).font(Theme.font(21, .title3))
+                            // A one-word title shrinks to fit instead of breaking mid-word.
+                            .lineLimit(current.title.contains(" ") ? 2 : 1)
+                            .minimumScaleFactor(0.6)
                         Text("\(current.artist), \(String(current.year))")
                             .font(Theme.font(16, .callout)).foregroundStyle(Theme.muted).lineLimit(1)
                     }

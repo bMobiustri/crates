@@ -3,7 +3,7 @@
   "order": 141,
   "genre": "Pop",
   "name": "Baroque Pop",
-  "detail": "Strings, harpsichords, heartbreak",
+  "detail": "Strings, heartbreak",
   "albums": [
     {"artist": "The Beach Boys", "title": "Pet Sounds", "year": 1966},
     {"artist": "The Left Banke", "title": "Walk Away Renée/Pretty Ballerina", "year": 1967},

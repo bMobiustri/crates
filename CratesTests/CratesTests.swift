@@ -358,6 +358,8 @@ struct CreditsTests {
         let json = """
         {"releases":[{"id":"far","title":"ATLiens","track-count":30,"artist-credit":[{"name":"OutKast"}]},
          {"id":"wrong","title":"ATLiens Remixed","track-count":10,"artist-credit":[{"name":"OutKast"}]},
+         {"id":"beats","title":"ATLiens","track-count":10,"disambiguation":"instrumentals","artist-credit":[{"name":"OutKast"}]},
+         {"id":"song","title":"ATLiens","track-count":10,"release-group":{"primary-type":"Single"},"artist-credit":[{"name":"OutKast"}]},
          {"id":"late","title":"ATLiens","date":"2010","track-count":10,"artist-credit":[{"name":"OutKast"}]},
          {"id":"first","title":"ATLiens","date":"1996-08-27","track-count":10,"artist-credit":[{"name":"OutKast"}]}]}
         """

@@ -3,7 +3,7 @@
   "order": 139,
   "genre": "Blues",
   "name": "Chicago Blues",
-  "detail": "Amplified on the South Side",
+  "detail": "South Side",
   "albums": [
     {"artist": "Jimmy Reed", "title": "I'm Jimmy Reed", "year": 1958},
     {"artist": "Howlin' Wolf", "title": "Moanin' in the Moonlight", "year": 1959},
