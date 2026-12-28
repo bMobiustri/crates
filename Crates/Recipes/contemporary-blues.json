@@ -1,0 +1,32 @@
+{
+  "id": "contemporary-blues",
+  "order": 152,
+  "genre": "Blues",
+  "name": "Contemporary Blues",
+  "detail": "2011 on",
+  "albums": [
+    {"artist": "Tedeschi Trucks Band", "title": "Revelator", "year": 2011},
+    {"artist": "Gary Clark Jr.", "title": "Blak and Blu", "year": 2012},
+    {"artist": "Fantastic Negrito", "title": "The Last Days of Oakland", "year": 2016},
+    {"artist": "Tedeschi Trucks Band", "title": "Signs", "year": 2019},
+    {"artist": "Gary Clark Jr.", "title": "This Land", "year": 2019},
+    {"artist": "Christone \"Kingfish\" Ingram", "title": "Kingfish", "year": 2019, "aliases": ["Christone Ingram"]},
+    {"artist": "North Mississippi Allstars", "title": "Up and Rolling", "year": 2019},
+    {"artist": "Shemekia Copeland", "title": "Uncivil War", "year": 2020},
+    {"artist": "Marcus King", "title": "El Dorado", "year": 2020},
+    {"artist": "Bobby Rush", "title": "Rawer Than Raw", "year": 2020},
+    {"artist": "Christone \"Kingfish\" Ingram", "title": "662", "year": 2021, "aliases": ["Christone Ingram"]},
+    {"artist": "Cedric Burnside", "title": "I Be Trying", "year": 2021},
+    {"artist": "Adia Victoria", "title": "A Southern Gothic", "year": 2021},
+    {"artist": "The Black Keys", "title": "Delta Kream", "year": 2021},
+    {"artist": "Samantha Fish", "title": "Faster", "year": 2021},
+    {"artist": "Valerie June", "title": "The Moon and Stars: Prescriptions for Dreamers", "year": 2021},
+    {"artist": "Fantastic Negrito", "title": "White Jesus Black Problems", "year": 2022},
+    {"artist": "Larkin Poe", "title": "Blood Harmony", "year": 2022},
+    {"artist": "Buddy Guy", "title": "The Blues Don't Lie", "year": 2022},
+    {"artist": "Ruthie Foster", "title": "Healing Time", "year": 2022},
+    {"artist": "Robert Finley", "title": "Black Bayou", "year": 2023},
+    {"artist": "Gary Clark Jr.", "title": "JPEG RAW", "year": 2024},
+    {"artist": "Jontavious Willis", "title": "West Georgia Blues", "year": 2024}
+  ]
+}

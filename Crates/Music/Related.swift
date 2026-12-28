@@ -36,10 +36,7 @@ extension AppleMusicSource {
         var page = await api.tryGet("/v1/me/recent/played/tracks", ["types": "songs,library-songs", "limit": "30"], as: PlayedPayload.self)
         for turn in 0..<5 {
             guard let list = page else { break }
-            plays += list.data.compactMap { item in
-                guard let a = item.attributes, let album = a.albumName else { return nil }
-                return Play(track: a.name, album: album, artist: a.artistName)
-            }
+            plays += list.plays
             guard turn < 4, let next = list.next else { break }
             page = await api.tryGet(next, next.contains("types=") ? [:] : ["types": "songs,library-songs"], as: PlayedPayload.self)
         }
@@ -59,10 +56,10 @@ extension AppleMusicSource {
 }
 
 extension AppleMusicSource {
-    func favoriteAlbums() async -> [Play] {
+    func favorites() async -> [Favorites] {
         async let rotation = heavyRotation()
-        async let replay = replayAlbums()
-        return await rotation + replay
+        async let replays = replays()
+        return await [Favorites(name: "Heavy rotation", albums: rotation)] + replays
     }
 
     private func heavyRotation() async -> [Play] {
@@ -77,17 +74,39 @@ extension AppleMusicSource {
         return albums
     }
 
-    /// The most played albums of the latest Replay year.
-    private func replayAlbums() async -> [Play] {
-        let question = ["filter[year]": "latest", "views": "top-albums"]
-        var ids = await api.tryGet("/v1/me/music-summaries", question, as: ReplayPayload.self)?.albumIDs ?? []
-        if ids.isEmpty {
-            // Some lists only name their albums when asked to.
-            ids = await api.tryGet("/v1/me/music-summaries", question.merging(["include": "album"]) { $1 }, as: ReplayPayload.self)?.albumIDs ?? []
+    /// The most played albums and songs of every Replay year Apple will share. Its documentation only promises
+    /// the latest one. Older years are asked for by name, and it's fine if Apple has none.
+    private func replays() async -> [Favorites] {
+        let views = ["views": "top-albums,top-songs"]
+        let latest = await api.tryGet("/v1/me/music-summaries", views.merging(["filter[year]": "latest"]) { $1 }, as: ReplayPayload.self)
+        guard let latest, let id = latest.data.first?.id else { return [Favorites(name: "Replay")] }
+        guard let digits = id.range(of: "20[0-9]{2}", options: .regularExpression), let year = Int(id[digits]) else {
+            return [await favorites(named: "Replay", from: latest)]
         }
-        guard !ids.isEmpty else { return [] }
-        let page = await api.tryGet("/v1/catalog/{storefront}/albums", ["ids": ids.prefix(100).joined(separator: ",")], as: MixedPage.self)
-        return page?.albums ?? []
+        let api = api
+        let older = Array((2015..<max(year, 2016)).reversed())
+        let past = await concurrently(older, limit: 3) { past in
+            let name = id.replacingCharacters(in: digits, with: String(past))
+            return (past, try? await api.get("/v1/me/music-summaries/\(name)", views, as: ReplayPayload.self))
+        }
+        var lists = [await favorites(named: "Replay \(year)", from: latest)]
+        for (year, reply) in past {
+            guard let reply else { continue }
+            lists.append(await favorites(named: "Replay \(year)", from: reply))
+        }
+        return lists
+    }
+
+    private func favorites(named name: String, from replay: ReplayPayload) async -> Favorites {
+        var list = Favorites(name: name)
+        let albums = replay.ids(in: "top-albums", of: "album").prefix(100), songs = replay.ids(in: "top-songs", of: "song").prefix(300)
+        if !albums.isEmpty {
+            list.albums = await api.tryGet("/v1/catalog/{storefront}/albums", ["ids": albums.joined(separator: ",")], as: MixedPage.self)?.albums ?? []
+        }
+        if !songs.isEmpty {
+            list.songs = await api.tryGet("/v1/catalog/{storefront}/songs", ["ids": songs.joined(separator: ",")], as: PlayedPayload.self)?.plays ?? []
+        }
+        return list
     }
 
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes {
@@ -128,17 +147,17 @@ struct MixedPage: Decodable, Sendable {
 }
 
 struct ReplayPayload: Decodable, Sendable {
-    struct Summary: Decodable, Sendable { var views: [String: View]? }
+    struct Summary: Decodable, Sendable { var id: String?; var views: [String: View]? }
     struct View: Decodable, Sendable { var data: [Entry]? }
     struct Entry: Decodable, Sendable { var relationships: [String: CatalogItem.References]? }
     var data: [Summary]
 
     /// Catalog IDs are all digits. Library ones aren't, and can't be looked up in the catalog.
-    var albumIDs: [String] {
-        let entries: [Entry] = data.flatMap { $0.views?["top-albums"]?.data ?? [] }
+    func ids(in view: String, of kind: String) -> [String] {
+        let entries: [Entry] = data.flatMap { $0.views?[view]?.data ?? [] }
         let ids: [String] = entries.flatMap { entry -> [String] in
-            let albums = entry.relationships?["album"] ?? entry.relationships?["albums"]
-            return (albums?.data ?? []).map(\.id)
+            let items = entry.relationships?[kind] ?? entry.relationships?[kind + "s"]
+            return (items?.data ?? []).map(\.id)
         }
         return ids.filter { $0.allSatisfy(\.isNumber) }
     }
@@ -166,4 +185,11 @@ struct PlayedPayload: Decodable, Sendable {
     }
     var data: [Item]
     var next: String?
+
+    var plays: [Play] {
+        data.compactMap { item in
+            guard let a = item.attributes, let album = a.albumName else { return nil }
+            return Play(track: a.name, album: album, artist: a.artistName)
+        }
+    }
 }

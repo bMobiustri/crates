@@ -3,12 +3,20 @@ import SwiftUI
 /// A crate written ahead of time, which may still be filling.
 struct RecipeCrateView: View {
     let store: CrateStore
+    @Environment(AppModel.self) private var model
 
     var body: some View {
-        CrateView(id: "recipe-" + store.recipe.id, name: store.recipe.name, detail: store.recipe.detail, albums: store.albums,
-                  isFilling: store.isFilling, problem: store.problem) { Task { await store.fill() } }
+        CrateView(id: store.crateID, name: store.recipe.name, detail: store.recipe.detail, albums: store.albums,
+                  isFilling: store.isFilling, problem: store.problem) { fill() }
             // An opened crate doesn't wait its turn in the background.
-            .onAppear { Task { await store.fill() } }
+            .onAppear { fill() }
+    }
+
+    private func fill() {
+        Task {
+            await store.fill()
+            model.arrangeFronts()
+        }
     }
 }
 

@@ -12,10 +12,12 @@ final class FloorStore {
     private(set) var isStocking = false
     private(set) var couldNotStock = false
 
+    /// Told whenever the crates change.
+    @ObservationIgnored var onChange: () -> Void = {}
     @ObservationIgnored private var stocked: Date?
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
-    private static let version = 3
+    private static let version = 4
     private static let refreshAfter: TimeInterval = 12 * 60 * 60
 
     init(source: any AlbumSource, remembers: Bool) {
@@ -25,8 +27,8 @@ final class FloorStore {
            let saved = try? JSONDecoder().decode(Saved.self, from: data), saved.version <= Self.version {
             // An older copy is still good to look at while it's replaced.
             if saved.version == Self.version { stocked = saved.stocked }
-            // Genres used to be split into decades.
-            show(saved.version < 3 ? saved.crates.filter { $0.aisle != .genre || $0.name == $0.section } : saved.crates)
+            // Genres were split differently before.
+            show(saved.version < 4 ? saved.crates.filter { $0.aisle != .genre || $0.name == $0.section } : saved.crates)
         }
     }
 
@@ -60,6 +62,7 @@ final class FloorStore {
     private func show(_ crates: [Crate]) {
         self.crates = crates
         featured = Stocking.featured(from: crates)
+        onChange()
     }
 
     private func save() async {

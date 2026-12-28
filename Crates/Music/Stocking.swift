@@ -109,18 +109,14 @@ enum Stocking {
         }
 
         // By genre, then by any narrower genre Apple files enough of these albums under
-        let broad = Set(charts.map { AlbumMatcher.normalize($0.genre) } + ["music"])
-        var placed = Set<String>()
+        let homes = narrowGenres(in: charts)
         for chart in charts {
             let before = crates.count
             add("genre-\(chart.genre)", chart.genre, "Most played now", .genre, section: chart.genre, atLeast: 10, chart.albums)
             guard crates.count > before else { continue }
-            let narrow = Set(chart.albums.flatMap(\.genres)).filter { !broad.contains(AlbumMatcher.normalize($0)) }
-            for genre in narrow.sorted() where !placed.contains(genre) {
-                let albums = chart.albums.filter { $0.genres.contains(genre) }
-                guard albums.count >= 10 else { continue }
-                placed.insert(genre)
-                add("genre-\(chart.genre)-\(genre)", genre, "Most played now", .genre, section: chart.genre, atLeast: 10, albums)
+            for genre in homes.keys.sorted() where homes[genre] == chart.genre {
+                add("genre-\(chart.genre)-\(genre)", genre, "Most played now", .genre, section: chart.genre, atLeast: 10,
+                    chart.albums.filter { $0.genres.contains(genre) })
             }
         }
 
@@ -131,6 +127,27 @@ enum Stocking {
             ($0.album.artist.lowercased(), $0.released) < ($1.album.artist.lowercased(), $1.released)
         })
         return crates
+    }
+
+    /// Each narrow genre and the broad one it belongs under. An album on the Blues chart can also be tagged
+    /// Folk, so a narrow genre goes where most of its albums say it belongs, not to the first chart it's on.
+    static func narrowGenres(in charts: [Pools.Chart]) -> [String: String] {
+        let broad = Dictionary(charts.map { (AlbumMatcher.normalize($0.genre), $0.genre) }) { first, _ in first }
+        var seen = Set<String>()
+        var votes: [String: [String: Int]] = [:]
+        for album in charts.flatMap(\.albums) where seen.insert(album.album.id).inserted {
+            let homes = album.genres.compactMap { broad[AlbumMatcher.normalize($0)] }
+            for genre in album.genres where genre != "Music" && broad[AlbumMatcher.normalize(genre)] == nil {
+                for home in homes { votes[genre, default: [:]][home, default: 0] += 1 }
+            }
+        }
+        // Apple keeps folk beside singer-songwriters, but tags it with whatever chart it reaches.
+        let known = ["folk": "singer songwriter", "contemporary folk": "singer songwriter", "traditional folk": "singer songwriter",
+                     "alternative folk": "singer songwriter"]
+        return Dictionary(uniqueKeysWithValues: votes.compactMap { genre, homes in
+            if let home = known[AlbumMatcher.normalize(genre)] { return broad[home].map { (genre, $0) } }
+            return homes.max { ($0.value, $1.key) < ($1.value, $0.key) }.map { (genre, $0.key) }
+        })
     }
 
     /// Up to eight crates for the front of the Floor: the personal ones, then a daily rotation.

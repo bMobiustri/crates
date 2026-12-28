@@ -41,6 +41,13 @@ struct FloorView: View {
                     .accessibilityAddTraits(.isHeader)
                     .padding(.horizontal, 20).padding(.top, 22).padding(.bottom, 6)
                 ForEach(Aisle.allCases) { aisleRow($0) }
+                NavigationLink(value: Route.heard) {
+                    Text("How Crates knows what you've heard")
+                        .font(Theme.font(15, .footnote)).foregroundStyle(Theme.muted).underline()
+                        .frame(minHeight: 44).contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .padding(.horizontal, 20).padding(.top, 10)
             }
             .padding(.bottom, 24)
         }
@@ -51,7 +58,7 @@ struct FloorView: View {
 
     private func bin(_ crate: Crate) -> some View {
         NavigationLink(value: Route.crate(crate)) {
-            BinView(name: crate.name, detail: crate.detail, albums: crate.albums)
+            BinView(name: crate.name, detail: crate.detail, albums: model.fronts.preview(crate.id, crate.albums))
                 .frame(width: 286)
         }
         .buttonStyle(.plain)
@@ -59,7 +66,7 @@ struct FloorView: View {
 
     private func recipeBin(_ store: CrateStore) -> some View {
         NavigationLink(value: Route.recipe(store.recipe.id)) {
-            BinView(name: store.recipe.name, detail: store.recipe.detail, albums: store.albums)
+            BinView(name: store.recipe.name, detail: store.recipe.detail, albums: model.fronts.preview(store.crateID, store.albums))
                 .frame(width: 286)
         }
         .buttonStyle(.plain)
@@ -67,7 +74,9 @@ struct FloorView: View {
 
     private func aisleRow(_ aisle: Aisle) -> some View {
         let stores = model.shelf.stores(in: aisle)
-        let first = floor.crates(in: aisle).first?.albums.first ?? stores.lazy.compactMap(\.albums.first).first
+        // The same cover as the first bin inside.
+        let first = floor.crates(in: aisle).first.flatMap { model.fronts.preview($0.id, $0.albums).first }
+            ?? stores.first { !$0.albums.isEmpty }.flatMap { model.fronts.preview($0.crateID, $0.albums).first }
         let count = floor.crates(in: aisle).count + stores.count
         return NavigationLink(value: Route.aisle(aisle)) {
             HStack(spacing: 14) {
@@ -119,8 +128,8 @@ struct AisleView: View {
         }
         // Where both exist, the handwritten crate wins.
         return shelves.map { shelf in
-            let names = Set(shelf.stores.map(\.recipe.name))
-            return Shelf(id: shelf.id, crates: shelf.crates.filter { !names.contains($0.name) }, stores: shelf.stores)
+            let names = Set(shelf.stores.map { AlbumMatcher.normalize($0.recipe.name) })
+            return Shelf(id: shelf.id, crates: shelf.crates.filter { !names.contains(AlbumMatcher.normalize($0.name)) }, stores: shelf.stores)
         }
     }
 
@@ -133,9 +142,10 @@ struct AisleView: View {
                 ForEach(shelves) { shelf in
                     if !shelf.id.isEmpty { heading(shelf.id) }
                     grid {
-                        ForEach(shelf.crates) { link(.crate($0), $0.name, $0.detail, $0.albums) }
+                        ForEach(shelf.crates) { link(.crate($0), $0.name, $0.detail, model.fronts.preview($0.id, $0.albums)) }
                         ForEach(shelf.stores, id: \.recipe.id) { store in
-                            link(.recipe(store.recipe.id), store.recipe.name, store.recipe.detail, store.albums)
+                            link(.recipe(store.recipe.id), store.recipe.name, store.recipe.detail,
+                                 model.fronts.preview(store.crateID, store.albums))
                         }
                     }
                 }

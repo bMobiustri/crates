@@ -52,8 +52,8 @@ private let atlanta = CrateRecipe.all.first { $0.id == "atlanta-hip-hop" }!
 
 struct RecipeTests {
     @Test func everyRecipeIsWellFormed() {
-        #expect(CrateRecipe.all.count == 104)
-        #expect(Set(CrateRecipe.all.map(\.id)).count == 104 && Set(CrateRecipe.all.map(\.order)).count == 104)
+        #expect(CrateRecipe.all.count == 105)
+        #expect(Set(CrateRecipe.all.map(\.id)).count == 105 && Set(CrateRecipe.all.map(\.order)).count == 105)
         #expect(CrateRecipe.all.allSatisfy { $0.section != nil || $0.genre != nil })
         for recipe in CrateRecipe.all {
             #expect(recipe.albums.count >= 15, "\(recipe.id)")
@@ -100,7 +100,7 @@ private struct PatchySource: AlbumSource {
     func related(to album: CrateAlbum) async throws -> [PoolAlbum] { throw URLError(.notConnectedToInternet) }
     func recentPlays() async -> [Play] { [] }
     func libraryPlays() async -> [Play] { [] }
-    func favoriteAlbums() async -> [Play] { [] }
+    func favorites() async -> [Favorites] { [] }
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes { SleeveNotes() }
 }
 
@@ -191,6 +191,27 @@ struct StockingTests {
         #expect(Stocking.featured(from: crates, now: now).count <= 8)
     }
 
+    @Test func keepsFolkOutOfBlues() {
+        func tagged(_ name: String, _ count: Int, _ genres: [String]) -> [PoolAlbum] {
+            (0..<count).map { var one = album("\(name)\($0)", "2001-01-01"); one.genres = genres; return one }
+        }
+        let blues = tagged("B", 12, ["Blues", "Music"]) + tagged("F", 12, ["Folk", "Blues"]) + tagged("E", 3, ["Electric Blues", "Blues"])
+        let songs = tagged("S", 12, ["Singer/Songwriter"]) + tagged("G", 4, ["Folk", "Singer/Songwriter"])
+        let homes = Stocking.narrowGenres(in: [.init(genre: "Blues", albums: blues), .init(genre: "Singer/Songwriter", albums: songs)])
+        #expect(homes == ["Folk": "Singer/Songwriter", "Electric Blues": "Blues"])
+    }
+
+    @Test func givesEveryCrateItsOwnFront() {
+        let a = album("A", "2001-01-01").album, b = album("B", "2001-01-01").album, c = album("C", "2001-01-01").album
+        var fronts = FrontCovers()
+        fronts.assign([(id: "big", albums: [a, b, c]), (id: "small", albums: [a]), (id: "middle", albums: [a, b])])
+        #expect(fronts.leads == ["small": "AArtist", "middle": "BArtist", "big": "CArtist"])
+        #expect(fronts.preview("big", [a, b, c]).map(\.title) == ["C", "A", "B"])
+        // Fronts stay put when more crates arrive, and a repeat is better than none.
+        fronts.assign([(id: "new", albums: [a]), (id: "big", albums: [a, b, c]), (id: "small", albums: [a]), (id: "middle", albums: [a, b])])
+        #expect(fronts.leads == ["small": "AArtist", "middle": "BArtist", "big": "CArtist", "new": "AArtist"])
+    }
+
     @Test func countsEditionsAsOneAlbum() {
         let albums = [album("Aquemini", by: "OutKast", "1998-09-29"), album("Aquemini (Deluxe)", by: "Outkast", "2018-01-01")].map(\.album)
         #expect(Stocking.withoutRepeats(albums).count == 1)
@@ -257,7 +278,7 @@ struct HeardTests {
 
     @Test func readsReplayAndHeavyRotation() throws {
         let replay = #"{"data":[{"id":"y","views":{"top-albums":{"data":[{"id":"p","relationships":{"album":{"data":[{"id":"123","type":"albums"}]}}},{"id":"q","relationships":{"album":{"data":[{"id":"l.x"}]}}}]}}}]}"#
-        #expect(try JSONDecoder().decode(ReplayPayload.self, from: Data(replay.utf8)).albumIDs == ["123"])
+        #expect(try JSONDecoder().decode(ReplayPayload.self, from: Data(replay.utf8)).ids(in: "top-albums", of: "album") == ["123"])
         let mixed = #"{"data":[{"type":"library-albums","attributes":{"name":"A","artistName":"B"}},{"type":"stations","attributes":{"name":"C"}}]}"#
         #expect(try JSONDecoder().decode(MixedPage.self, from: Data(mixed.utf8)).albums.map(\.album) == ["A"])
     }

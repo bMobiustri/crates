@@ -31,7 +31,9 @@ struct SampleSource: AlbumSource {
     }
 
     func libraryPlays() async -> [Play] { [] }
-    func favoriteAlbums() async -> [Play] { [Play(track: "", album: "Aquemini", artist: "OutKast")] }
+    func favorites() async -> [Favorites] {
+        [Favorites(name: "Heavy rotation", albums: [Play(track: "", album: "Aquemini", artist: "OutKast")])]
+    }
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes { SleeveNotes(label: "Sample Records", released: String(album.year)) }
 
     func pools(partial: @Sendable (Pools) async -> Void) async -> Pools {

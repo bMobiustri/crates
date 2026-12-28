@@ -15,13 +15,6 @@ struct SleeveView: View {
     var body: some View {
         TurningCard(angle: angle) {
             CoverView(album: album, size: .hero)
-                .overlay(alignment: .bottomTrailing) {
-                    Label("Credits", systemImage: "arrow.trianglehead.2.clockwise.rotate.90")
-                        .font(Theme.font(13, .caption))
-                        .padding(.horizontal, 10).padding(.vertical, 6)
-                        .background(Theme.paper, in: .rect(cornerRadius: 2))
-                        .padding(10)
-                }
         } back: {
             SleeveBack(notes: notes, credits: credits, isLoading: isLoading, couldNotReach: couldNotReach) { attempt += 1 }
         }
@@ -33,6 +26,7 @@ struct SleeveView: View {
             try? await Task.sleep(for: .seconds(1))
             if !Task.isCancelled { await load() }
         }
+        .accessibilityHint(angle == 0 ? "Double tap to see the credits" : "")
         .accessibilityAction(named: angle == 0 ? "Show credits" : "Show cover") { turn() }
     }
 

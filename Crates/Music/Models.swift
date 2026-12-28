@@ -67,10 +67,17 @@ protocol AlbumSource: Sendable {
     func recentPlays() async -> [Play]
     /// Every track in the phone's library that has been played.
     func libraryPlays() async -> [Play]
-    /// Albums Apple says are played a lot: this year's Replay and heavy rotation.
-    func favoriteAlbums() async -> [Play]
+    /// What Apple says is played a lot: heavy rotation and each year's Replay.
+    func favorites() async -> [Favorites]
     /// Label, release date and songwriters.
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes
+}
+
+/// One of Apple's most-played lists.
+struct Favorites: Sendable {
+    var name: String
+    var albums: [Play] = []
+    var songs: [Play] = []
 }
 
 /// One track that has been played at some point.

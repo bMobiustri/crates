@@ -6,6 +6,8 @@ enum Route: Hashable {
     case crate(Crate)
     /// A crate written ahead of time, by its ID.
     case recipe(String)
+    /// How Crates knows what you've heard.
+    case heard
 }
 
 struct RootView: View {
@@ -22,6 +24,7 @@ struct RootView: View {
                         .navigationDestination(for: Route.self) { route in
                             switch route {
                             case .aisle(let aisle): AisleView(aisle: aisle)
+                            case .heard: HeardView()
                             case .recipe(let id):
                                 if let store = model.shelf.store(id) { RecipeCrateView(store: store) }
                             case .crate(let crate):

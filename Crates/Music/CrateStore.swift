@@ -28,6 +28,8 @@ struct CrateMemory: Codable, Equatable {
 @Observable
 final class CrateStore {
     let recipe: CrateRecipe
+    /// Kept apart from the IDs of Apple's lists.
+    var crateID: String { "recipe-" + recipe.id }
     private(set) var albums: [CrateAlbum] = []
     private(set) var isFilling = false
     private(set) var problem: String?
@@ -134,6 +136,8 @@ final class CrateStore {
 @MainActor
 final class RecipeShelf {
     let stores: [CrateStore]
+    /// Told whenever a crate has filled.
+    var onChange: () -> Void = {}
     private var isWorking = false
 
     init(recipes: [CrateRecipe] = CrateRecipe.all, source: any AlbumSource, remembers: Bool) {
@@ -168,6 +172,7 @@ final class RecipeShelf {
         var failures = 0
         for store in first + rest where store.needsFilling {
             await store.fill(lookups: 4)
+            onChange()
             failures = store.hadFailures ? failures + 1 : 0
             if failures == 3 { return }
             if store.hadFailures { try? await Task.sleep(for: .seconds(20)) }

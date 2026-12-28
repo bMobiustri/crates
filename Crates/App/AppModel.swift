@@ -14,6 +14,8 @@ final class AppModel {
     let shelf: RecipeShelf
     let floor: FloorStore
     let heard: HeardStore
+    private(set) var fronts: FrontCovers
+    @ObservationIgnored private let remembersFronts: Bool
     @ObservationIgnored private var diggers: [String: Digger] = [:]
 
     init(useSampleData: Bool = LaunchOptions.useSampleData) {
@@ -26,7 +28,22 @@ final class AppModel {
         let heard = HeardStore(source: source, remembers: !useSampleData)
         self.heard = heard
         player.onPlayed = { heard.add($0) }
+        fronts = FrontCovers(leads: useSampleData ? [:] : UserDefaults.standard.dictionary(forKey: "fronts") as? [String: String] ?? [:])
+        remembersFronts = !useSampleData
         access = useSampleData ? .ready : Self.access(for: MusicAuthorization.currentStatus)
+        floor.onChange = { [weak self] in self?.arrangeFronts() }
+        shelf.onChange = { [weak self] in self?.arrangeFronts() }
+    }
+
+    /// Gives every bin a front cover of its own.
+    func arrangeFronts() {
+        let crates = floor.crates.map { (id: $0.id, albums: $0.albums) }
+            + shelf.stores.map { (id: $0.crateID, albums: $0.albums) }
+        var next = fronts
+        next.assign(crates)
+        let isNew = next.leads != fronts.leads
+        fronts = next
+        if isNew, remembersFronts { UserDefaults.standard.set(next.leads, forKey: "fronts") }
     }
 
     func connect() async {
@@ -36,6 +53,7 @@ final class AppModel {
     /// Runs each time the app comes to the front.
     func freshen() async {
         player.catchUp()
+        arrangeFronts()
         async let plays: Void = heard.refresh()
         // The Floor comes first; the crates written ahead of time fill quietly after it.
         await floor.restockIfNeeded()

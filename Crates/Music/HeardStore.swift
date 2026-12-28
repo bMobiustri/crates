@@ -58,6 +58,9 @@ struct HeardRecord: Codable, Equatable, Sendable {
 @Observable
 final class HeardStore {
     private(set) var record = HeardRecord()
+    struct Source: Identifiable { var name: String; var count: String; var id: String { name } }
+    /// What each place knew the last time it was asked.
+    private(set) var sources: [Source] = []
 
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
@@ -78,15 +81,25 @@ final class HeardStore {
         guard !isRefreshing else { return }
         isRefreshing = true
         defer { isRefreshing = false }
-        add(await source.recentPlays())
+        let recent = await source.recentPlays()
+        add(recent)
         if Date.now.timeIntervalSince(libraryRead) > 6 * 60 * 60 {
             let plays = await source.libraryPlays()
             // A big library takes a while to compare, so that happens off the main thread.
             let fromLibrary = await Task.detached { var record = HeardRecord(); record.add(plays); return record }.value
             libraryRead = .now
             change { $0.merge(fromLibrary) }
-            let favorites = await source.favoriteAlbums()
-            change { $0.addFavorites(favorites) }
+            let favorites = await source.favorites()
+            change { record in
+                for list in favorites {
+                    record.addFavorites(list.albums)
+                    record.add(list.songs)
+                }
+            }
+            sources = [Source(name: "Recently played", count: "\(recent.count) tracks"),
+                       Source(name: "Played in your library", count: "\(plays.count) tracks")]
+                + favorites.map { Source(name: $0.name, count: "\($0.albums.count) albums, \($0.songs.count) songs") }
+                + [Source(name: "Marked by you", count: "\(record.marks.count) albums")]
         }
     }
 
