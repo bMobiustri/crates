@@ -8,7 +8,7 @@
     {"artist": "Simon & Garfunkel", "title": "Parsley, Sage, Rosemary and Thyme", "year": 1966},
     {"artist": "Pat Metheny Group", "title": "Still Life (Talking)", "year": 1987},
     {"artist": "Penguin Cafe Orchestra", "title": "Signs of Life", "year": 1987},
-    {"artist": "Steve Reich", "title": "Different Trains / Electric Counterpoint", "year": 1989},
+    {"artist": "Steve Reich", "title": "Steve Reich: Different Trains & Electric Counterpoint", "year": 1989, "aliases": ["Pat Metheny & Kronos Quartet"]},
     {"artist": "Stereolab", "title": "Dots and Loops", "year": 1997},
     {"artist": "The Sea and Cake", "title": "Oui", "year": 2000},
     {"artist": "Wilco", "title": "Yankee Hotel Foxtrot", "year": 2002},

@@ -5,11 +5,10 @@
   "name": "Deep Work",
   "detail": "Few words, long focus",
   "albums": [
-    {"artist": "Glenn Gould", "title": "Bach: The Goldberg Variations", "year": 1956},
+    {"artist": "Glenn Gould", "title": "Bach: The Goldberg Variations, BWV 988", "year": 1956},
     {"artist": "Ahmad Jamal", "title": "The Awakening", "year": 1970},
     {"artist": "Steve Reich", "title": "Music for 18 Musicians", "year": 1978},
     {"artist": "Philip Glass", "title": "Glassworks", "year": 1982},
-    {"artist": "Manuel Göttsching", "title": "E2-E4", "year": 1984},
     {"artist": "Aphex Twin", "title": "Selected Ambient Works 85-92", "year": 1992},
     {"artist": "Autechre", "title": "Amber", "year": 1994},
     {"artist": "Tortoise", "title": "TNT", "year": 1998},
@@ -24,7 +23,7 @@
     {"artist": "Kiasmos", "title": "Kiasmos", "year": 2014},
     {"artist": "Nils Frahm", "title": "All Melody", "year": 2018},
     {"artist": "Rival Consoles", "title": "Persona", "year": 2018},
-    {"artist": "Floating Points, Pharoah Sanders & The London Symphony Orchestra", "title": "Promises", "year": 2021},
+    {"artist": "Floating Points", "title": "Promises", "year": 2021},
     {"artist": "Khruangbin", "title": "A LA SALA", "year": 2024}
   ]
 }

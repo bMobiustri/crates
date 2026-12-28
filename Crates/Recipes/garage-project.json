@@ -17,7 +17,7 @@
     {"artist": "Tom Petty & The Heartbreakers", "title": "Damn the Torpedoes", "year": 1979},
     {"artist": "George Thorogood & The Destroyers", "title": "Bad to the Bone", "year": 1982},
     {"artist": "ZZ Top", "title": "Eliminator", "year": 1983},
-    {"artist": "John Mellencamp", "title": "Scarecrow", "year": 1985},
+    {"artist": "John Mellencamp", "title": "Scarecrow", "year": 1985, "aliases": ["John Cougar Mellencamp"]},
     {"artist": "The Black Crowes", "title": "Shake Your Money Maker", "year": 1990},
     {"artist": "Travis Tritt", "title": "It's All About to Change", "year": 1991},
     {"artist": "Soundgarden", "title": "Superunknown", "year": 1994},

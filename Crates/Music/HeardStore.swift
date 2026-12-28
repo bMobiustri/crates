@@ -96,10 +96,11 @@ final class HeardStore {
                     record.add(list.songs)
                 }
             }
-            sources = [Source(name: "Recently played", count: "\(recent.count) tracks"),
-                       Source(name: "Played in your library", count: "\(plays.count) tracks")]
-                + favorites.map { Source(name: $0.name, count: "\($0.albums.count) albums, \($0.songs.count) songs") }
-                + [Source(name: "Marked by you", count: "\(record.marks.count) albums")]
+            let count = { (n: Int, thing: String) in "\(n) \(thing)\(n == 1 ? "" : "s")" }
+            sources = [Source(name: "Recently played", count: count(recent.count, "track")),
+                       Source(name: "Played in your library", count: count(plays.count, "track"))]
+                + favorites.map { Source(name: $0.name, count: count($0.albums.count, "album") + ", " + count($0.songs.count, "song")) }
+                + [Source(name: "Marked by you", count: count(record.marks.count, "album"))]
         }
     }
 
