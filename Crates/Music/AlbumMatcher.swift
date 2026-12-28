@@ -49,6 +49,9 @@ enum AlbumMatcher {
             score = 100
         } else if normalize(withoutBrackets(withoutCleanSuffix(candidate.title))) == normalize(withoutBrackets(recipe.title)) {
             score = 80
+        } else if normalize(withoutBrackets(withoutEPSuffix(candidate.title))) == normalize(withoutBrackets(recipe.title)) {
+            // Apple files some two-track LPs, such as Fela Kuti's, as EPs. A recipe only names real albums.
+            score = 60
         } else {
             return nil
         }
@@ -64,6 +67,7 @@ enum AlbumMatcher {
         let plain = text
             .folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US"))
             .replacingOccurrences(of: "&", with: " and ")
+            .replacingOccurrences(of: "\\.{2,}|…", with: " ", options: .regularExpression)
             .replacingOccurrences(of: "['’‘`.]", with: "", options: .regularExpression)
         return plain
             .components(separatedBy: CharacterSet.alphanumerics.inverted)
@@ -74,6 +78,10 @@ enum AlbumMatcher {
     /// Some edited versions are titled "Name - Clean". They're a fallback when there's no original.
     private static func withoutCleanSuffix(_ text: String) -> String {
         text.replacingOccurrences(of: "\\s+-\\s+clean$", with: "", options: [.regularExpression, .caseInsensitive])
+    }
+
+    private static func withoutEPSuffix(_ text: String) -> String {
+        text.replacingOccurrences(of: "\\s+-\\s+EP$", with: "", options: .regularExpression)
     }
 
     static func withoutBrackets(_ text: String) -> String {

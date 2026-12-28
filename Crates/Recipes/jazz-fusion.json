@@ -13,7 +13,7 @@
     {"artist": "Herbie Hancock", "title": "Head Hunters", "year": 1973},
     {"artist": "Herbie Hancock", "title": "Sextant", "year": 1973},
     {"artist": "Mahavishnu Orchestra", "title": "Birds of Fire", "year": 1973},
-    {"artist": "Return to Forever", "title": "Light as a Feather", "year": 1973},
+    {"artist": "Return to Forever", "title": "Light as a Feather", "year": 1973, "aliases": ["Chick Corea"]},
     {"artist": "Donald Byrd", "title": "Black Byrd", "year": 1973},
     {"artist": "Bobbi Humphrey", "title": "Blacks and Blues", "year": 1973},
     {"artist": "Eddie Henderson", "title": "Realization", "year": 1973},

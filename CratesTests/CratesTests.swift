@@ -44,6 +44,7 @@ struct AlbumMatcherTests {
         let usa = RecipeAlbum(artist: "Ying Yang Twins", title: "U.S.A. (United State of Atlanta)", year: 2005)
         #expect(AlbumMatcher.best(for: usa, in: [candidate("U.S.A. Still United", "Ying Yang Twins")]) == nil)
         #expect(AlbumMatcher.normalize("Cee-Lo & T.I.") == "cee lo and ti")
+        #expect(AlbumMatcher.normalize("Destination...Out!") == AlbumMatcher.normalize("Destination... Out!"))
     }
 }
 
@@ -68,6 +69,7 @@ struct RecipeTests {
         let zombie = RecipeAlbum(artist: "Fela Kuti", title: "Zombie", year: 1976)
         #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", year: 1976, tracks: 2)]) != nil)
         #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", year: 1976, tracks: 1)]) == nil)
+        #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie - EP", "Fela Kuti", year: 1976, tracks: 2)]) != nil)
         #expect(AlbumMatcher.best(for: zombie, in: [candidate("Zombie", "Fela Kuti", tracks: 2), candidate("Zombie", "Fela Kuti", tracks: 7)])?.trackCount == 7)
     }
 
