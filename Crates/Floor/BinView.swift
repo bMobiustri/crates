@@ -18,7 +18,7 @@ struct BinView: View {
                 Text(detail).font(Theme.font(isSmall ? 12 : 14, .footnote)).foregroundStyle(Theme.muted).lineLimit(1)
             }
             .multilineTextAlignment(.leading)
-            .frame(maxWidth: .infinity, minHeight: isSmall ? 52 : 42, alignment: .leading)
+            .frame(maxWidth: .infinity, minHeight: isSmall ? 60 : 42, alignment: .leading)
             .padding(.horizontal, isSmall ? 10 : 12)
             .padding(.vertical, 6)
             .background(Theme.paper, in: .rect(cornerRadius: 2))

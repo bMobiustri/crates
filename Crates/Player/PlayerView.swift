@@ -6,8 +6,9 @@ struct PlayerView: View {
     let openAlbum: (CrateAlbum) -> Void
     @Environment(Player.self) private var player
     @Environment(\.dismiss) private var dismiss
-    /// Where the thumb is while scrubbing.
-    @State private var scrubbing: TimeInterval?
+    /// Where the thumb is. It follows the music, except while you hold it.
+    @State private var position: TimeInterval = 0
+    @State private var isScrubbing = false
 
     var body: some View {
         ScrollView {
@@ -57,25 +58,28 @@ struct PlayerView: View {
 
     private var scrubber: some View {
         let length = max(player.duration ?? 0, 1)
-        return TimelineView(.periodic(from: .now, by: 0.5)) { _ in
-            let time = min(scrubbing ?? player.elapsed, length)
-            VStack(spacing: 4) {
-                Slider(value: Binding(get: { time }, set: { scrubbing = $0 }), in: 0...length) { isEditing in
-                    if !isEditing, let target = scrubbing {
-                        player.seek(to: target)
-                        scrubbing = nil
-                    }
-                }
-                .tint(Theme.accent)
-                .accessibilityLabel("Position")
-                .accessibilityValue(clock(time))
-                HStack {
-                    Text(clock(time))
-                    Spacer()
-                    Text("-" + clock(length - time))
-                }
-                .font(Theme.font(14, .footnote)).monospacedDigit().foregroundStyle(Theme.muted)
-                .accessibilityHidden(true)
+        let time = min(position, length)
+        // Bound straight to state: with a computed binding, the slider never says a drag has ended.
+        return VStack(spacing: 4) {
+            Slider(value: $position, in: 0...length) { isEditing in
+                isScrubbing = isEditing
+                if !isEditing { player.seek(to: position) }
+            }
+            .tint(Theme.accent)
+            .accessibilityLabel("Position")
+            .accessibilityValue(clock(time))
+            HStack {
+                Text(clock(time))
+                Spacer()
+                Text("-" + clock(length - time))
+            }
+            .font(Theme.font(14, .footnote)).monospacedDigit().foregroundStyle(Theme.muted)
+            .accessibilityHidden(true)
+        }
+        .task(id: player.trackID) {
+            while !Task.isCancelled {
+                if !isScrubbing { position = player.elapsed }
+                try? await Task.sleep(for: .milliseconds(500))
             }
         }
         .disabled(player.duration == nil)

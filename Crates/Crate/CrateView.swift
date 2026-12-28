@@ -63,6 +63,10 @@ struct CrateView: View {
             }
         }
         .background { ContentSwipeBack(isOn: !isFlipping) }
+        // Switched on before your plays had arrived: use them now that they're here.
+        .onChange(of: model.heard.isUpToDate) {
+            if filter != nil { filter = HeardFilter(record: model.heard.record) }
+        }
         #if DEBUG
         // Set once: a constant binding would present again each time the crate grows.
         .onChange(of: albums.isEmpty, initial: true) { _, isEmpty in

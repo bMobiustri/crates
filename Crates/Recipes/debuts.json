@@ -3,7 +3,7 @@
   "order": 46,
   "section": "Ways in",
   "name": "Fully Formed",
-  "detail": "Debut albums that arrived complete",
+  "detail": "Debut albums",
   "albums": [
     {"artist": "The Jimi Hendrix Experience", "title": "Are You Experienced", "year": 1967},
     {"artist": "The Velvet Underground & Nico", "title": "The Velvet Underground & Nico", "year": 1967, "aliases": ["The Velvet Underground"]},

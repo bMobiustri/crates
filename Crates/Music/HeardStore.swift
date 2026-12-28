@@ -38,6 +38,8 @@ struct HeardRecord: Codable, Equatable, Sendable {
 @Observable
 final class HeardStore {
     private(set) var record = HeardRecord()
+    /// True once Apple Music's plays have been added since the app opened.
+    private(set) var isUpToDate = false
 
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
@@ -64,6 +66,7 @@ final class HeardStore {
             libraryRead = .now
             change { $0.merge(fromLibrary) }
         }
+        isUpToDate = true
     }
 
     func add(_ plays: [Play]) { change { $0.add(plays) } }
