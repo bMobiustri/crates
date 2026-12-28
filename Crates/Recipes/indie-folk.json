@@ -1,0 +1,30 @@
+{
+  "id": "indie-folk",
+  "order": 148,
+  "genre": "Singer/Songwriter",
+  "name": "Indie Folk",
+  "detail": "2000 on",
+  "albums": [
+    {"artist": "Iron & Wine", "title": "The Creek Drank the Cradle", "year": 2002},
+    {"artist": "M. Ward", "title": "Transfiguration of Vincent", "year": 2003},
+    {"artist": "Sufjan Stevens", "title": "Seven Swans", "year": 2004},
+    {"artist": "Devendra Banhart", "title": "Rejoicing in the Hands", "year": 2004},
+    {"artist": "Joanna Newsom", "title": "The Milk-Eyed Mender", "year": 2004},
+    {"artist": "Bon Iver", "title": "For Emma, Forever Ago", "year": 2007},
+    {"artist": "Sharon Van Etten", "title": "Epic", "year": 2010},
+    {"artist": "Laura Marling", "title": "I Speak Because I Can", "year": 2010},
+    {"artist": "Fleet Foxes", "title": "Helplessness Blues", "year": 2011},
+    {"artist": "Bill Callahan", "title": "Apocalypse", "year": 2011},
+    {"artist": "First Aid Kit", "title": "The Lion's Roar", "year": 2012},
+    {"artist": "Bill Callahan", "title": "Dream River", "year": 2013},
+    {"artist": "Angel Olsen", "title": "Burn Your Fire for No Witness", "year": 2014},
+    {"artist": "Kevin Morby", "title": "Singing Saw", "year": 2016},
+    {"artist": "Andy Shauf", "title": "The Party", "year": 2016},
+    {"artist": "Julie Byrne", "title": "Not Even Happiness", "year": 2017},
+    {"artist": "Mount Eerie", "title": "A Crow Looked at Me", "year": 2017},
+    {"artist": "Haley Heynderickx", "title": "I Need to Start a Garden", "year": 2018},
+    {"artist": "Hand Habits", "title": "placeholder", "year": 2019},
+    {"artist": "Big Thief", "title": "Dragon New Warm Mountain I Believe in You", "year": 2022},
+    {"artist": "Jessica Pratt", "title": "Here in the Pitch", "year": 2024}
+  ]
+}

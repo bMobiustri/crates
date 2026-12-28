@@ -1,0 +1,29 @@
+{
+  "id": "desert-blues",
+  "order": 150,
+  "genre": "African",
+  "name": "Desert Blues",
+  "detail": "Guitars from the Sahara",
+  "albums": [
+    {"artist": "Ali Farka Touré", "title": "The River", "year": 1990},
+    {"artist": "Boubacar Traoré", "title": "Mariama", "year": 1990},
+    {"artist": "Ali Farka Touré & Ry Cooder", "title": "Talking Timbuktu", "year": 1994, "aliases": ["Ali Farka Touré"]},
+    {"artist": "Ali Farka Touré", "title": "Niafunké", "year": 1999},
+    {"artist": "Tinariwen", "title": "The Radio Tisdas Sessions", "year": 2001},
+    {"artist": "Tinariwen", "title": "Amassakoul", "year": 2004},
+    {"artist": "Amadou & Mariam", "title": "Dimanche à Bamako", "year": 2004},
+    {"artist": "Ali Farka Touré", "title": "Savane", "year": 2006},
+    {"artist": "Tinariwen", "title": "Aman Iman", "year": 2007},
+    {"artist": "Vieux Farka Touré", "title": "Fondo", "year": 2009},
+    {"artist": "Bombino", "title": "Agadez", "year": 2011},
+    {"artist": "Tamikrest", "title": "Chatma", "year": 2013},
+    {"artist": "Bombino", "title": "Nomad", "year": 2013},
+    {"artist": "Tinariwen", "title": "Emmaar", "year": 2014},
+    {"artist": "Songhoy Blues", "title": "Music in Exile", "year": 2015},
+    {"artist": "Les Filles de Illighadad", "title": "Eghass Malan", "year": 2017},
+    {"artist": "Mdou Moctar", "title": "Ilana (The Creator)", "year": 2019},
+    {"artist": "Mdou Moctar", "title": "Afrique Victime", "year": 2021},
+    {"artist": "Vieux Farka Touré & Khruangbin", "title": "Ali", "year": 2022, "aliases": ["Vieux Farka Touré", "Khruangbin"]},
+    {"artist": "Etran de L'Aïr", "title": "Agadez", "year": 2022}
+  ]
+}

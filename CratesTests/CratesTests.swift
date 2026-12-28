@@ -52,8 +52,9 @@ private let atlanta = CrateRecipe.all.first { $0.id == "atlanta-hip-hop" }!
 
 struct RecipeTests {
     @Test func everyRecipeIsWellFormed() {
-        #expect(CrateRecipe.all.count == 52)
-        #expect(Set(CrateRecipe.all.map(\.id)).count == 52 && Set(CrateRecipe.all.map(\.order)).count == 52)
+        #expect(CrateRecipe.all.count == 104)
+        #expect(Set(CrateRecipe.all.map(\.id)).count == 104 && Set(CrateRecipe.all.map(\.order)).count == 104)
+        #expect(CrateRecipe.all.allSatisfy { $0.section != nil || $0.genre != nil })
         for recipe in CrateRecipe.all {
             #expect(recipe.albums.count >= 15, "\(recipe.id)")
             #expect(Set(recipe.albums.map(\.key)).count == recipe.albums.count, "\(recipe.id)")
@@ -99,6 +100,8 @@ private struct PatchySource: AlbumSource {
     func related(to album: CrateAlbum) async throws -> [PoolAlbum] { throw URLError(.notConnectedToInternet) }
     func recentPlays() async -> [Play] { [] }
     func libraryPlays() async -> [Play] { [] }
+    func favoriteAlbums() async -> [Play] { [] }
+    func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes { SleeveNotes() }
 }
 
 @MainActor
@@ -173,11 +176,16 @@ struct StockingTests {
         #expect(!crates.contains { $0.albums.contains { $0.title == "Not out yet" } })
     }
 
-    @Test func splitsGenresIntoDecades() throws {
-        let jazz = (0..<30).map { album("J\($0)", "\($0 < 12 ? 1959 : 1965)-01-01") }
+    @Test func splitsGenresIntoNarrowerOnes() throws {
+        let jazz = (0..<30).map { i in
+            var one = album("J\(i)", "\(i < 12 ? 1959 : 1965)-01-01")
+            one.genres = i < 12 ? ["Hard Bop", "Jazz", "Music"] : i < 15 ? ["Bebop", "Jazz"] : ["Jazz", "Music"]
+            return one
+        }
         let crates = Stocking.crates(from: Pools(charts: [.init(genre: "Jazz", albums: jazz)]), now: now)
         #expect(crates.first { $0.id == "genre-Jazz" }?.albums.count == 30)
-        #expect(crates.first { $0.id == "genre-Jazz-1960" }?.albums.count == 18)
+        #expect(crates.first { $0.id == "genre-Jazz-Hard Bop" }?.albums.count == 12)
+        #expect(crates.filter { $0.aisle == .genre }.count == 2) // Too few Bebop albums for a crate.
         #expect(crates.first { $0.id == "decade-1950" }?.albums.count == 12)
         #expect(Set(crates.map(\.id)).count == crates.count)
         #expect(Stocking.featured(from: crates, now: now).count <= 8)
@@ -234,6 +242,24 @@ struct HeardTests {
         heard.mark(album, heard: false)
         #expect(!heard.isHeard(album))
         #expect(try JSONDecoder().decode(HeardRecord.self, from: JSONEncoder().encode(heard)) == heard)
+    }
+
+    @Test func trustsFavoritesAndOldRecords() throws {
+        var heard = HeardRecord()
+        heard.addFavorites([Play(track: "", album: "Born to Die (Deluxe Version)", artist: "Lana Del Rey")])
+        #expect(heard.isHeard(record("Born To Die", by: "Lana Del Rey")))
+        heard.mark(record("Born to Die", by: "Lana Del Rey"), heard: false)
+        #expect(!heard.isHeard(record("Born to Die", by: "Lana Del Rey")))
+        // A record saved before favorites existed keeps its marks.
+        let old = #"{"plays":{},"marks":{"aquemini|outkast":true}}"#
+        #expect(try JSONDecoder().decode(HeardRecord.self, from: Data(old.utf8)).isHeard(record("Aquemini", by: "OutKast")))
+    }
+
+    @Test func readsReplayAndHeavyRotation() throws {
+        let replay = #"{"data":[{"id":"y","views":{"top-albums":{"data":[{"id":"p","relationships":{"album":{"data":[{"id":"123","type":"albums"}]}}},{"id":"q","relationships":{"album":{"data":[{"id":"l.x"}]}}}]}}}]}"#
+        #expect(try JSONDecoder().decode(ReplayPayload.self, from: Data(replay.utf8)).albumIDs == ["123"])
+        let mixed = #"{"data":[{"type":"library-albums","attributes":{"name":"A","artistName":"B"}},{"type":"stations","attributes":{"name":"C"}}]}"#
+        #expect(try JSONDecoder().decode(MixedPage.self, from: Data(mixed.utf8)).albums.map(\.album) == ["A"])
     }
 
     @Test func countsWhatPlayedWhileAsleep() {
@@ -305,5 +331,37 @@ struct PlayerTests {
         #expect(player.trackIndex == 1 && player.elapsed < 3)
         await player.previous()
         #expect(player.trackIndex == 0)
+    }
+}
+
+struct CreditsTests {
+    @Test func gathersPeopleByJob() throws {
+        let json = """
+        {"relations":[{"type":"producer","attributes":["executive"],"artist":{"name":"Boss"}},
+          {"type":"photography","artist":{"name":"Eye"}},{"type":"phonographic copyright","label":{"name":"X"}}],
+         "media":[{"tracks":[
+          {"position":1,"recording":{"relations":[{"type":"instrument","attributes":["guitar"],"artist":{"name":"Ann"}},
+            {"type":"producer","attributes":[],"artist":{"name":"Pat"}},
+            {"type":"performance","work":{"relations":[{"type":"composer","artist":{"name":"Cy"}}]}}]}},
+          {"position":2,"recording":{"relations":[{"type":"instrument","attributes":["guest","piano"],"artist":{"name":"Ann"}},
+            {"type":"vocal","attributes":["lead vocals"],"artist":{"name":"Bea"}},
+            {"type":"producer","attributes":[],"artist":{"name":"Pat"}}]}}]}]}
+        """
+        let credits = try JSONDecoder().decode(MBRelease.self, from: Data(json.utf8)).credits
+        #expect(credits.sections.map(\.title) == ["Produced by", "Performed by", "Written by", "Artwork"])
+        #expect(credits.sections[0].people == [.init(name: "Boss", roles: "executive producer", tracks: ""), .init(name: "Pat", roles: "", tracks: "")])
+        #expect(credits.sections[1].people == [.init(name: "Ann", roles: "guitar, piano", tracks: ""), .init(name: "Bea", roles: "lead vocals", tracks: "track 2")])
+        #expect(credits.sections[2].people == [.init(name: "Cy", roles: "", tracks: "track 1")])
+    }
+
+    @Test func picksTheRightRelease() throws {
+        let json = """
+        {"releases":[{"id":"far","title":"ATLiens","track-count":30,"artist-credit":[{"name":"OutKast"}]},
+         {"id":"wrong","title":"ATLiens Remixed","track-count":10,"artist-credit":[{"name":"OutKast"}]},
+         {"id":"late","title":"ATLiens","date":"2010","track-count":10,"artist-credit":[{"name":"OutKast"}]},
+         {"id":"first","title":"ATLiens","date":"1996-08-27","track-count":10,"artist-credit":[{"name":"OutKast"}]}]}
+        """
+        let found = try JSONDecoder().decode(MBSearch.self, from: Data(json.utf8))
+        #expect(found.candidates(for: record("ATLiens", by: "Outkast")).map(\.id) == ["first", "late", "far"])
     }
 }

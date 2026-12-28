@@ -1,0 +1,29 @@
+{
+  "id": "rocksteady-ska",
+  "order": 144,
+  "genre": "Reggae",
+  "name": "Ska and Rocksteady",
+  "detail": "Kingston, before reggae",
+  "albums": [
+    {"artist": "The Skatalites", "title": "Ska Authentic", "year": 1964},
+    {"artist": "Desmond Dekker", "title": "007 (Shanty Town)", "year": 1967},
+    {"artist": "Alton Ellis", "title": "Sings Rock and Soul", "year": 1967},
+    {"artist": "The Paragons", "title": "On the Beach", "year": 1967},
+    {"artist": "Prince Buster", "title": "Fabulous Greatest Hits", "year": 1967, "aliases": ["Prince Buster & The All Stars"]},
+    {"artist": "Jackie Mittoo", "title": "Evening Time", "year": 1968},
+    {"artist": "Lynn Taitt & The Jets", "title": "Rock Steady Greatest Hits", "year": 1968, "aliases": ["Lynn Taitt"]},
+    {"artist": "Desmond Dekker", "title": "Israelites", "year": 1969},
+    {"artist": "Toots & The Maytals", "title": "Sweet and Dandy", "year": 1969},
+    {"artist": "Derrick Morgan", "title": "Seven Letters", "year": 1969},
+    {"artist": "Jimmy Cliff", "title": "Jimmy Cliff", "year": 1969},
+    {"artist": "The Heptones", "title": "On Top", "year": 1970},
+    {"artist": "The Melodians", "title": "Rivers of Babylon", "year": 1970},
+    {"artist": "Jackie Mittoo", "title": "Macka Fat", "year": 1970},
+    {"artist": "Phyllis Dillon", "title": "One Life to Live", "year": 1972},
+    {"artist": "Alton Ellis", "title": "Mr. Soul of Jamaica", "year": 1974},
+    {"artist": "Ken Boothe", "title": "Everything I Own", "year": 1974},
+    {"artist": "The Specials", "title": "Specials", "year": 1979},
+    {"artist": "The Skatalites", "title": "Hi-Bop Ska", "year": 1994},
+    {"artist": "Hepcat", "title": "Right on Time", "year": 1998}
+  ]
+}

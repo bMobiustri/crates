@@ -1,0 +1,30 @@
+{
+  "id": "minimalism",
+  "order": 149,
+  "genre": "Classical",
+  "name": "Minimalism",
+  "detail": "Patterns that slowly shift",
+  "albums": [
+    {"artist": "Terry Riley", "title": "In C", "year": 1968},
+    {"artist": "Terry Riley", "title": "A Rainbow in Curved Air", "year": 1969},
+    {"artist": "Moondog", "title": "Moondog", "year": 1969},
+    {"artist": "Gavin Bryars", "title": "The Sinking of the Titanic", "year": 1975},
+    {"artist": "Steve Reich", "title": "Music for 18 Musicians", "year": 1978},
+    {"artist": "Terry Riley", "title": "Shri Camel", "year": 1980},
+    {"artist": "Philip Glass", "title": "Glassworks", "year": 1982},
+    {"artist": "Philip Glass", "title": "Koyaanisqatsi", "year": 1983},
+    {"artist": "John Adams", "title": "Shaker Loops", "year": 1983},
+    {"artist": "John Adams", "title": "Harmonielehre", "year": 1985},
+    {"artist": "Steve Reich", "title": "Drumming", "year": 1987},
+    {"artist": "Steve Reich", "title": "Different Trains / Electric Counterpoint", "year": 1989},
+    {"artist": "Philip Glass", "title": "Music in Twelve Parts", "year": 1989},
+    {"artist": "Philip Glass", "title": "Solo Piano", "year": 1989},
+    {"artist": "Michael Nyman", "title": "The Piano", "year": 1993},
+    {"artist": "Max Richter", "title": "The Blue Notebooks", "year": 2004},
+    {"artist": "Nils Frahm", "title": "Spaces", "year": 2013},
+    {"artist": "Max Richter", "title": "Sleep", "year": 2015},
+    {"artist": "Julius Eastman", "title": "Femenine", "year": 2016},
+    {"artist": "Ólafur Arnalds", "title": "re:member", "year": 2018},
+    {"artist": "Caroline Shaw", "title": "Orange", "year": 2019}
+  ]
+}

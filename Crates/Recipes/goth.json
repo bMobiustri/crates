@@ -1,0 +1,29 @@
+{
+  "id": "goth",
+  "order": 105,
+  "genre": "Alternative",
+  "name": "Goth",
+  "detail": "Black lace and drum machines",
+  "albums": [
+    {"artist": "Bauhaus", "title": "Mask", "year": 1981},
+    {"artist": "Siouxsie and the Banshees", "title": "Juju", "year": 1981},
+    {"artist": "The Cure", "title": "Faith", "year": 1981},
+    {"artist": "Siouxsie and the Banshees", "title": "A Kiss in the Dreamhouse", "year": 1982},
+    {"artist": "Christian Death", "title": "Only Theatre of Pain", "year": 1982},
+    {"artist": "Cocteau Twins", "title": "Garlands", "year": 1982},
+    {"artist": "Xmal Deutschland", "title": "Fetisch", "year": 1983},
+    {"artist": "The Chameleons", "title": "Script of the Bridge", "year": 1983},
+    {"artist": "Alien Sex Fiend", "title": "Acid Bath", "year": 1984},
+    {"artist": "The Sisters of Mercy", "title": "First and Last and Always", "year": 1985},
+    {"artist": "Clan of Xymox", "title": "Clan of Xymox", "year": 1985},
+    {"artist": "Dead Can Dance", "title": "Spleen and Ideal", "year": 1985},
+    {"artist": "The Mission", "title": "God's Own Medicine", "year": 1986, "aliases": ["The Mission UK"]},
+    {"artist": "The Sisters of Mercy", "title": "Floodland", "year": 1987},
+    {"artist": "Fields of the Nephilim", "title": "The Nephilim", "year": 1988},
+    {"artist": "The Cure", "title": "Disintegration", "year": 1989},
+    {"artist": "Type O Negative", "title": "October Rust", "year": 1996},
+    {"artist": "Chelsea Wolfe", "title": "Abyss", "year": 2015},
+    {"artist": "Drab Majesty", "title": "The Demonstration", "year": 2017},
+    {"artist": "Boy Harsher", "title": "Careful", "year": 2019}
+  ]
+}

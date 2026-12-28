@@ -51,7 +51,7 @@ struct FloorView: View {
 
     private func bin(_ crate: Crate) -> some View {
         NavigationLink(value: Route.crate(crate)) {
-            BinView(name: crate.fullName, detail: crate.fullDetail, albums: crate.albums)
+            BinView(name: crate.name, detail: crate.detail, albums: crate.albums)
                 .frame(width: 286)
         }
         .buttonStyle(.plain)
@@ -66,9 +66,9 @@ struct FloorView: View {
     }
 
     private func aisleRow(_ aisle: Aisle) -> some View {
-        let shelf = model.shelf.stores
-        let first = aisle == .themes ? shelf.lazy.compactMap(\.albums.first).first : floor.crates(in: aisle).first?.albums.first
-        let count = aisle == .themes ? shelf.count : floor.crates(in: aisle).count
+        let stores = model.shelf.stores(in: aisle)
+        let first = floor.crates(in: aisle).first?.albums.first ?? stores.lazy.compactMap(\.albums.first).first
+        let count = floor.crates(in: aisle).count + stores.count
         return NavigationLink(value: Route.aisle(aisle)) {
             HStack(spacing: 14) {
                 Group {
@@ -100,19 +100,28 @@ struct AisleView: View {
     let aisle: Aisle
     @Environment(AppModel.self) private var model
 
-    private struct Group: Identifiable { let id: String; var crates: [Crate] }
+    private struct Shelf: Identifiable { let id: String; var crates: [Crate] = []; var stores: [CrateStore] = [] }
 
-    /// Sections in the order they were stocked.
-    private var groups: [Group] {
-        var groups: [Group] = []
-        for crate in model.floor.crates(in: aisle) {
-            if groups.last?.id == crate.section ?? "" {
-                groups[groups.count - 1].crates.append(crate)
+    /// One shelf per heading: Apple's lists in the order they were stocked, then the handwritten crates.
+    private var shelves: [Shelf] {
+        var shelves: [Shelf] = []
+        func place(_ heading: String, _ add: (inout Shelf) -> Void) {
+            if let i = shelves.firstIndex(where: { $0.id == heading }) {
+                add(&shelves[i])
             } else {
-                groups.append(Group(id: crate.section ?? "", crates: [crate]))
+                shelves.append(Shelf(id: heading))
+                add(&shelves[shelves.count - 1])
             }
         }
-        return groups
+        for crate in model.floor.crates(in: aisle) { place(crate.section ?? "") { $0.crates.append(crate) } }
+        for store in model.shelf.stores(in: aisle) {
+            place((aisle == .genre ? store.recipe.genre : store.recipe.section) ?? "") { $0.stores.append(store) }
+        }
+        // Where both exist, the handwritten crate wins.
+        return shelves.map { shelf in
+            let names = Set(shelf.stores.map(\.recipe.name))
+            return Shelf(id: shelf.id, crates: shelf.crates.filter { !names.contains($0.name) }, stores: shelf.stores)
+        }
     }
 
     var body: some View {
@@ -121,19 +130,14 @@ struct AisleView: View {
                 Text(aisle.name).font(Theme.font(32, .largeTitle))
                     .accessibilityAddTraits(.isHeader)
                     .padding(.bottom, 10)
-                if aisle == .themes {
-                    ForEach(shelves) { shelf in
-                        heading(shelf.id)
-                        grid {
-                            ForEach(shelf.stores, id: \.recipe.id) { store in
-                                link(.recipe(store.recipe.id), store.recipe.name, store.recipe.detail, store.albums)
-                            }
+                ForEach(shelves) { shelf in
+                    if !shelf.id.isEmpty { heading(shelf.id) }
+                    grid {
+                        ForEach(shelf.crates) { link(.crate($0), $0.name, $0.detail, $0.albums) }
+                        ForEach(shelf.stores, id: \.recipe.id) { store in
+                            link(.recipe(store.recipe.id), store.recipe.name, store.recipe.detail, store.albums)
                         }
                     }
-                }
-                ForEach(groups) { group in
-                    if !group.id.isEmpty { heading(group.id) }
-                    grid { ForEach(group.crates) { link(.crate($0), $0.name, $0.detail, $0.albums) } }
                 }
             }
             .padding(.horizontal, 20)
@@ -142,20 +146,6 @@ struct AisleView: View {
         .background(Theme.wall)
         .foregroundStyle(Theme.ink)
         .navigationBarTitleDisplayMode(.inline)
-    }
-
-    private struct Shelf: Identifiable { let id: String; var stores: [CrateStore] }
-
-    private var shelves: [Shelf] {
-        var shelves: [Shelf] = []
-        for store in model.shelf.stores {
-            if let i = shelves.firstIndex(where: { $0.id == store.recipe.section }) {
-                shelves[i].stores.append(store)
-            } else {
-                shelves.append(Shelf(id: store.recipe.section, stores: [store]))
-            }
-        }
-        return shelves
     }
 
     private func heading(_ text: String) -> some View {

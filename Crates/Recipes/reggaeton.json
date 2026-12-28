@@ -1,0 +1,30 @@
+{
+  "id": "reggaeton",
+  "order": 145,
+  "genre": "Latin",
+  "name": "Reggaeton",
+  "detail": "2002 on",
+  "albums": [
+    {"artist": "Tego Calderón", "title": "El Abayarde", "year": 2002},
+    {"artist": "Ivy Queen", "title": "Diva", "year": 2003},
+    {"artist": "Don Omar", "title": "The Last Don", "year": 2003},
+    {"artist": "Daddy Yankee", "title": "Barrio Fino", "year": 2004},
+    {"artist": "Zion & Lennox", "title": "Motivando a la Yal", "year": 2004},
+    {"artist": "Wisin & Yandel", "title": "Pa'l Mundo", "year": 2005},
+    {"artist": "Don Omar", "title": "King of Kings", "year": 2006},
+    {"artist": "Tito El Bambino", "title": "Top of the Line", "year": 2006},
+    {"artist": "Calle 13", "title": "Residente o Visitante", "year": 2007},
+    {"artist": "Arcángel", "title": "Sentimiento, Elegancia y Maldad", "year": 2013},
+    {"artist": "Ozuna", "title": "Odisea", "year": 2017},
+    {"artist": "J Balvin", "title": "Vibras", "year": 2018},
+    {"artist": "Bad Bunny", "title": "X 100PRE", "year": 2018},
+    {"artist": "J Balvin", "title": "Colores", "year": 2020},
+    {"artist": "Bad Bunny", "title": "YHLQMDLG", "year": 2020},
+    {"artist": "Bad Bunny", "title": "Un Verano Sin Ti", "year": 2022},
+    {"artist": "Rauw Alejandro", "title": "SATURNO", "year": 2022},
+    {"artist": "KAROL G", "title": "MAÑANA SERÁ BONITO", "year": 2023},
+    {"artist": "Tokischa", "title": "POPOLA", "year": 2024},
+    {"artist": "Young Miko", "title": "att.", "year": 2024},
+    {"artist": "Bad Bunny", "title": "DeBÍ TiRAR MáS FOToS", "year": 2025}
+  ]
+}

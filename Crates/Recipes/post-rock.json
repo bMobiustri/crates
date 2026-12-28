@@ -1,0 +1,29 @@
+{
+  "id": "post-rock",
+  "order": 113,
+  "genre": "Rock",
+  "name": "Post-Rock",
+  "detail": "Mostly wordless, very big",
+  "albums": [
+    {"artist": "Slint", "title": "Spiderland", "year": 1991},
+    {"artist": "Talk Talk", "title": "Laughing Stock", "year": 1991},
+    {"artist": "Disco Inferno", "title": "D.I. Go Pop", "year": 1994},
+    {"artist": "Bark Psychosis", "title": "Hex", "year": 1994},
+    {"artist": "Tortoise", "title": "Millions Now Living Will Never Die", "year": 1996},
+    {"artist": "Mogwai", "title": "Young Team", "year": 1997},
+    {"artist": "Godspeed You! Black Emperor", "title": "F♯ A♯ ∞", "year": 1997},
+    {"artist": "Labradford", "title": "Mi Media Naranja", "year": 1997},
+    {"artist": "Tortoise", "title": "TNT", "year": 1998},
+    {"artist": "Mogwai", "title": "Come On Die Young", "year": 1999},
+    {"artist": "Sigur Rós", "title": "Ágætis byrjun", "year": 1999},
+    {"artist": "Godspeed You! Black Emperor", "title": "Lift Your Skinny Fists Like Antennas to Heaven", "year": 2000},
+    {"artist": "A Silver Mt. Zion", "title": "He Has Left Us Alone but Shafts of Light Sometimes Grace the Corner of Our Rooms...", "year": 2000},
+    {"artist": "Sigur Rós", "title": "( )", "year": 2002},
+    {"artist": "Do Make Say Think", "title": "& Yet & Yet", "year": 2002},
+    {"artist": "Explosions in the Sky", "title": "The Earth Is Not a Cold Dead Place", "year": 2003},
+    {"artist": "Do Make Say Think", "title": "Winter Hymn Country Hymn Secret Hymn", "year": 2003},
+    {"artist": "65daysofstatic", "title": "One Time for All Time", "year": 2005},
+    {"artist": "MONO", "title": "You Are There", "year": 2006},
+    {"artist": "This Will Destroy You", "title": "This Will Destroy You", "year": 2008}
+  ]
+}

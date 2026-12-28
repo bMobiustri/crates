@@ -1,0 +1,29 @@
+{
+  "id": "hardcore-punk",
+  "order": 112,
+  "genre": "Rock",
+  "name": "Hardcore Punk",
+  "detail": "Short, fast, loud",
+  "albums": [
+    {"artist": "Circle Jerks", "title": "Group Sex", "year": 1980},
+    {"artist": "Black Flag", "title": "Damaged", "year": 1981},
+    {"artist": "Adolescents", "title": "Adolescents", "year": 1981},
+    {"artist": "Descendents", "title": "Milo Goes to College", "year": 1982},
+    {"artist": "Discharge", "title": "Hear Nothing See Nothing Say Nothing", "year": 1982},
+    {"artist": "Bad Brains", "title": "Rock for Light", "year": 1983},
+    {"artist": "Minor Threat", "title": "Out of Step", "year": 1983},
+    {"artist": "Hüsker Dü", "title": "Zen Arcade", "year": 1984},
+    {"artist": "Minutemen", "title": "Double Nickels on the Dime", "year": 1984},
+    {"artist": "Agnostic Front", "title": "Victim in Pain", "year": 1984},
+    {"artist": "Hüsker Dü", "title": "New Day Rising", "year": 1985},
+    {"artist": "Bad Brains", "title": "I Against I", "year": 1986},
+    {"artist": "Cro-Mags", "title": "The Age of Quarrel", "year": 1986},
+    {"artist": "Gorilla Biscuits", "title": "Start Today", "year": 1989},
+    {"artist": "Fugazi", "title": "Repeater", "year": 1990},
+    {"artist": "Fugazi", "title": "Red Medicine", "year": 1995},
+    {"artist": "Refused", "title": "The Shape of Punk to Come", "year": 1998},
+    {"artist": "Converge", "title": "Jane Doe", "year": 2001},
+    {"artist": "Fucked Up", "title": "The Chemistry of Common Life", "year": 2008},
+    {"artist": "Turnstile", "title": "GLOW ON", "year": 2021}
+  ]
+}

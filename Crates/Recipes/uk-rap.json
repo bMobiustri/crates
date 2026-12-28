@@ -1,0 +1,29 @@
+{
+  "id": "uk-rap",
+  "order": 125,
+  "genre": "Hip-Hop/Rap",
+  "name": "UK Rap",
+  "detail": "From grime to now",
+  "albums": [
+    {"artist": "Roots Manuva", "title": "Brand New Second Hand", "year": 1999},
+    {"artist": "The Streets", "title": "Original Pirate Material", "year": 2002},
+    {"artist": "Dizzee Rascal", "title": "Boy in da Corner", "year": 2003},
+    {"artist": "Ty", "title": "Upwards", "year": 2003},
+    {"artist": "Klashnekoff", "title": "The Sagas Of...", "year": 2004},
+    {"artist": "Kano", "title": "Made in the Manor", "year": 2016},
+    {"artist": "Skepta", "title": "Konnichiwa", "year": 2016},
+    {"artist": "Giggs", "title": "Landlord", "year": 2016},
+    {"artist": "Stormzy", "title": "Gang Signs & Prayer", "year": 2017},
+    {"artist": "J Hus", "title": "Common Sense", "year": 2017},
+    {"artist": "Kano", "title": "Hoodies All Summer", "year": 2019},
+    {"artist": "Stormzy", "title": "Heavy Is the Head", "year": 2019},
+    {"artist": "Dave", "title": "PSYCHODRAMA", "year": 2019},
+    {"artist": "Little Simz", "title": "GREY Area", "year": 2019},
+    {"artist": "slowthai", "title": "Nothing Great About Britain", "year": 2019},
+    {"artist": "Dave", "title": "We're All Alone in This Together", "year": 2021},
+    {"artist": "Little Simz", "title": "Sometimes I Might Be Introvert", "year": 2021},
+    {"artist": "Ghetts", "title": "Conflict of Interest", "year": 2021},
+    {"artist": "Loyle Carner", "title": "hugo", "year": 2022},
+    {"artist": "Knucks", "title": "ALPHA PLACE", "year": 2022}
+  ]
+}

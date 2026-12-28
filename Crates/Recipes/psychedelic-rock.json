@@ -1,0 +1,29 @@
+{
+  "id": "psychedelic-rock",
+  "order": 108,
+  "genre": "Rock",
+  "name": "Psychedelic Rock",
+  "detail": "1966–1970",
+  "albums": [
+    {"artist": "The 13th Floor Elevators", "title": "The Psychedelic Sounds of the 13th Floor Elevators", "year": 1966},
+    {"artist": "Love", "title": "Da Capo", "year": 1966},
+    {"artist": "The Beatles", "title": "Sgt. Pepper's Lonely Hearts Club Band", "year": 1967},
+    {"artist": "Pink Floyd", "title": "The Piper at the Gates of Dawn", "year": 1967},
+    {"artist": "The Jimi Hendrix Experience", "title": "Axis: Bold as Love", "year": 1967},
+    {"artist": "Jefferson Airplane", "title": "Surrealistic Pillow", "year": 1967},
+    {"artist": "The Doors", "title": "Strange Days", "year": 1967},
+    {"artist": "Cream", "title": "Disraeli Gears", "year": 1967},
+    {"artist": "The Electric Prunes", "title": "Underground", "year": 1967},
+    {"artist": "Moby Grape", "title": "Moby Grape", "year": 1967},
+    {"artist": "The Jimi Hendrix Experience", "title": "Electric Ladyland", "year": 1968},
+    {"artist": "Tomorrow", "title": "Tomorrow", "year": 1968},
+    {"artist": "The Pretty Things", "title": "S.F. Sorrow", "year": 1968},
+    {"artist": "The Zombies", "title": "Odessey and Oracle", "year": 1968},
+    {"artist": "Silver Apples", "title": "Silver Apples", "year": 1968},
+    {"artist": "The Incredible String Band", "title": "The Hangman's Beautiful Daughter", "year": 1968},
+    {"artist": "Iron Butterfly", "title": "In-A-Gadda-Da-Vida", "year": 1968},
+    {"artist": "Grateful Dead", "title": "Aoxomoxoa", "year": 1969},
+    {"artist": "Quicksilver Messenger Service", "title": "Happy Trails", "year": 1969},
+    {"artist": "Spirit", "title": "Twelve Dreams of Dr. Sardonicus", "year": 1970}
+  ]
+}

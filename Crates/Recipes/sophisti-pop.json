@@ -1,0 +1,29 @@
+{
+  "id": "sophisti-pop",
+  "order": 142,
+  "genre": "Pop",
+  "name": "Sophisti-Pop",
+  "detail": "Silk shirts, major sevenths",
+  "albums": [
+    {"artist": "Steely Dan", "title": "Gaucho", "year": 1980},
+    {"artist": "Roxy Music", "title": "Avalon", "year": 1982},
+    {"artist": "ABC", "title": "The Lexicon of Love", "year": 1982},
+    {"artist": "Joe Jackson", "title": "Night and Day", "year": 1982},
+    {"artist": "Donald Fagen", "title": "The Nightfly", "year": 1982},
+    {"artist": "Everything but the Girl", "title": "Eden", "year": 1984},
+    {"artist": "The Style Council", "title": "Café Bleu", "year": 1984},
+    {"artist": "Prefab Sprout", "title": "Steve McQueen", "year": 1985},
+    {"artist": "Scritti Politti", "title": "Cupid & Psyche 85", "year": 1985},
+    {"artist": "Bryan Ferry", "title": "Boys and Girls", "year": 1985},
+    {"artist": "Aztec Camera", "title": "Love", "year": 1987},
+    {"artist": "Swing Out Sister", "title": "It's Better to Travel", "year": 1987},
+    {"artist": "Deacon Blue", "title": "Raintown", "year": 1987},
+    {"artist": "Danny Wilson", "title": "Meet Danny Wilson", "year": 1987},
+    {"artist": "David Sylvian", "title": "Secrets of the Beehive", "year": 1987},
+    {"artist": "Everything but the Girl", "title": "Idlewild", "year": 1988},
+    {"artist": "The Blue Nile", "title": "Hats", "year": 1989},
+    {"artist": "Prefab Sprout", "title": "Jordan: The Comeback", "year": 1990},
+    {"artist": "Destroyer", "title": "Kaputt", "year": 2011},
+    {"artist": "Rhye", "title": "Woman", "year": 2013}
+  ]
+}

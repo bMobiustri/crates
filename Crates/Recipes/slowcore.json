@@ -1,0 +1,27 @@
+{
+  "id": "slowcore",
+  "order": 102,
+  "genre": "Alternative",
+  "name": "Slowcore",
+  "detail": "Slow, sad and spare",
+  "albums": [
+    {"artist": "Galaxie 500", "title": "On Fire", "year": 1989},
+    {"artist": "Codeine", "title": "Frigid Stars", "year": 1990},
+    {"artist": "Red House Painters", "title": "Down Colorful Hill", "year": 1992},
+    {"artist": "Idaho", "title": "Year After Year", "year": 1993},
+    {"artist": "Acetone", "title": "Cindy", "year": 1993},
+    {"artist": "Seam", "title": "The Problem with Me", "year": 1993},
+    {"artist": "Codeine", "title": "The White Birch", "year": 1994},
+    {"artist": "Bedhead", "title": "WhatFunLifeWas", "year": 1994},
+    {"artist": "Low", "title": "Long Division", "year": 1995},
+    {"artist": "Spain", "title": "The Blue Moods of Spain", "year": 1995},
+    {"artist": "Rex", "title": "C", "year": 1996},
+    {"artist": "Bedhead", "title": "Transaction de Novo", "year": 1998},
+    {"artist": "Duster", "title": "Stratosphere", "year": 1998},
+    {"artist": "Duster", "title": "Contemporary Movement", "year": 2000},
+    {"artist": "Ida", "title": "Will You Find Me", "year": 2000},
+    {"artist": "Low", "title": "Things We Lost in the Fire", "year": 2001},
+    {"artist": "Carissa's Wierd", "title": "Songs About Leaving", "year": 2002},
+    {"artist": "Songs: Ohia", "title": "Didn't It Rain", "year": 2002, "aliases": ["Magnolia Electric Co."]}
+  ]
+}

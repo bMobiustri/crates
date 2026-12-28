@@ -1,0 +1,29 @@
+{
+  "id": "bluegrass",
+  "order": 136,
+  "genre": "Country",
+  "name": "Bluegrass",
+  "detail": "High and lonesome",
+  "albums": [
+    {"artist": "Flatt & Scruggs", "title": "Foggy Mountain Jamboree", "year": 1957},
+    {"artist": "The Stanley Brothers", "title": "The Stanley Brothers and the Clinch Mountain Boys", "year": 1959},
+    {"artist": "Flatt & Scruggs", "title": "Foggy Mountain Banjo", "year": 1961},
+    {"artist": "Old & In the Way", "title": "Old & In the Way", "year": 1975},
+    {"artist": "J.D. Crowe & The New South", "title": "J.D. Crowe & The New South", "year": 1975},
+    {"artist": "Norman Blake", "title": "Whiskey Before Breakfast", "year": 1976},
+    {"artist": "Tony Rice", "title": "Manzanita", "year": 1979},
+    {"artist": "Tony Rice", "title": "Church Street Blues", "year": 1983},
+    {"artist": "New Grass Revival", "title": "New Grass Revival", "year": 1986},
+    {"artist": "Hot Rize", "title": "Untold Stories", "year": 1987},
+    {"artist": "Del McCoury Band", "title": "The Cold Hard Facts", "year": 1996},
+    {"artist": "Ricky Skaggs", "title": "Bluegrass Rules!", "year": 1997},
+    {"artist": "Alison Krauss & Union Station", "title": "So Long So Wrong", "year": 1997, "aliases": ["Alison Krauss"]},
+    {"artist": "Dolly Parton", "title": "The Grass Is Blue", "year": 1999},
+    {"artist": "Steve Earle", "title": "The Mountain", "year": 1999},
+    {"artist": "Nickel Creek", "title": "Nickel Creek", "year": 2000},
+    {"artist": "Alison Krauss & Union Station", "title": "New Favorite", "year": 2001, "aliases": ["Alison Krauss"]},
+    {"artist": "Punch Brothers", "title": "The Phosphorescent Blues", "year": 2015},
+    {"artist": "Billy Strings", "title": "Home", "year": 2019},
+    {"artist": "Molly Tuttle & Golden Highway", "title": "Crooked Tree", "year": 2022}
+  ]
+}

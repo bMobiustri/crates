@@ -1,0 +1,29 @@
+{
+  "id": "jazz-rap",
+  "order": 122,
+  "genre": "Hip-Hop/Rap",
+  "name": "Jazz Rap",
+  "detail": "Horns in the sampler",
+  "albums": [
+    {"artist": "Jungle Brothers", "title": "Done by the Forces of Nature", "year": 1989},
+    {"artist": "A Tribe Called Quest", "title": "The Low End Theory", "year": 1991},
+    {"artist": "Dream Warriors", "title": "And Now the Legacy Begins", "year": 1991},
+    {"artist": "Digable Planets", "title": "Reachin' (A New Refutation of Time and Space)", "year": 1993},
+    {"artist": "De La Soul", "title": "Buhloone Mindstate", "year": 1993},
+    {"artist": "Guru", "title": "Jazzmatazz, Vol. 1", "year": 1993},
+    {"artist": "Us3", "title": "Hand on the Torch", "year": 1993},
+    {"artist": "Freestyle Fellowship", "title": "Innercity Griots", "year": 1993},
+    {"artist": "Digable Planets", "title": "Blowout Comb", "year": 1994},
+    {"artist": "Common", "title": "Resurrection", "year": 1994},
+    {"artist": "Buckshot LeFonque", "title": "Buckshot LeFonque", "year": 1994},
+    {"artist": "The Roots", "title": "Do You Want More?!!!??!", "year": 1995},
+    {"artist": "Camp Lo", "title": "Uptown Saturday Night", "year": 1997},
+    {"artist": "The Roots", "title": "Things Fall Apart", "year": 1999},
+    {"artist": "Madlib", "title": "Shades of Blue", "year": 2003},
+    {"artist": "Nujabes", "title": "Metaphorical Music", "year": 2003},
+    {"artist": "Nujabes", "title": "Modal Soul", "year": 2005},
+    {"artist": "Kendrick Lamar", "title": "To Pimp a Butterfly", "year": 2015},
+    {"artist": "Noname", "title": "Telefone", "year": 2016},
+    {"artist": "Loyle Carner", "title": "Not Waving, but Drowning", "year": 2019}
+  ]
+}

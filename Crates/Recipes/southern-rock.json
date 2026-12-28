@@ -1,0 +1,28 @@
+{
+  "id": "southern-rock",
+  "order": 115,
+  "genre": "Rock",
+  "name": "Southern Rock",
+  "detail": "1969–1978",
+  "albums": [
+    {"artist": "The Allman Brothers Band", "title": "The Allman Brothers Band", "year": 1969},
+    {"artist": "Delaney & Bonnie", "title": "Home", "year": 1969},
+    {"artist": "The Allman Brothers Band", "title": "Idlewild South", "year": 1970},
+    {"artist": "ZZ Top", "title": "Rio Grande Mud", "year": 1972},
+    {"artist": "The Allman Brothers Band", "title": "Brothers and Sisters", "year": 1973},
+    {"artist": "Lynyrd Skynyrd", "title": "(Pronounced 'Leh-'nerd 'Skin-'nerd)", "year": 1973},
+    {"artist": "The Marshall Tucker Band", "title": "The Marshall Tucker Band", "year": 1973},
+    {"artist": "Gregg Allman", "title": "Laid Back", "year": 1973},
+    {"artist": "Black Oak Arkansas", "title": "High on the Hog", "year": 1973},
+    {"artist": "Little Feat", "title": "Dixie Chicken", "year": 1973},
+    {"artist": "Lynyrd Skynyrd", "title": "Second Helping", "year": 1974},
+    {"artist": "The Charlie Daniels Band", "title": "Fire on the Mountain", "year": 1974},
+    {"artist": "Wet Willie", "title": "Keep On Smilin'", "year": 1974},
+    {"artist": "The Marshall Tucker Band", "title": "Searchin' for a Rainbow", "year": 1975},
+    {"artist": "ZZ Top", "title": "Fandango!", "year": 1975},
+    {"artist": "Outlaws", "title": "Outlaws", "year": 1975},
+    {"artist": "Atlanta Rhythm Section", "title": "A Rock and Roll Alternative", "year": 1976},
+    {"artist": "Lynyrd Skynyrd", "title": "Street Survivors", "year": 1977},
+    {"artist": "Molly Hatchet", "title": "Molly Hatchet", "year": 1978}
+  ]
+}

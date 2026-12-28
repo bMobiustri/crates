@@ -1,0 +1,30 @@
+{
+  "id": "death-metal",
+  "order": 119,
+  "genre": "Metal",
+  "name": "Death Metal",
+  "detail": "Florida, Stockholm and on",
+  "albums": [
+    {"artist": "Death", "title": "Scream Bloody Gore", "year": 1987},
+    {"artist": "Morbid Angel", "title": "Altars of Madness", "year": 1989},
+    {"artist": "Obituary", "title": "Cause of Death", "year": 1990},
+    {"artist": "Deicide", "title": "Deicide", "year": 1990},
+    {"artist": "Entombed", "title": "Left Hand Path", "year": 1990},
+    {"artist": "Death", "title": "Human", "year": 1991},
+    {"artist": "Dismember", "title": "Like an Ever Flowing Stream", "year": 1991},
+    {"artist": "Carcass", "title": "Necroticism - Descanting the Insalubrious", "year": 1991},
+    {"artist": "Atheist", "title": "Unquestionable Presence", "year": 1991},
+    {"artist": "Suffocation", "title": "Effigy of the Forgotten", "year": 1991},
+    {"artist": "Cannibal Corpse", "title": "Tomb of the Mutilated", "year": 1992},
+    {"artist": "Bolt Thrower", "title": "The IVth Crusade", "year": 1992},
+    {"artist": "Morbid Angel", "title": "Covenant", "year": 1993},
+    {"artist": "Carcass", "title": "Heartwork", "year": 1993},
+    {"artist": "Cynic", "title": "Focus", "year": 1993},
+    {"artist": "Death", "title": "Symbolic", "year": 1995},
+    {"artist": "At the Gates", "title": "Slaughter of the Soul", "year": 1995},
+    {"artist": "Gorguts", "title": "Obscura", "year": 1998},
+    {"artist": "Opeth", "title": "Blackwater Park", "year": 2001},
+    {"artist": "Blood Incantation", "title": "Hidden History of the Human Race", "year": 2019},
+    {"artist": "Tomb Mold", "title": "Planetary Clairvoyance", "year": 2019}
+  ]
+}

@@ -142,6 +142,15 @@ final class RecipeShelf {
 
     func store(_ id: String) -> CrateStore? { stores.first { $0.recipe.id == id } }
 
+    /// The crates that stand in an aisle. Some stand in both Themes and By genre.
+    func stores(in aisle: Aisle) -> [CrateStore] {
+        switch aisle {
+        case .themes: stores.filter { $0.recipe.section != nil }
+        case .genre: stores.filter { $0.recipe.genre != nil }
+        default: []
+        }
+    }
+
     /// Three crates for the Floor, different every day.
     func today(_ now: Date = .now) -> [CrateStore] {
         var shuffle = SeededRandom(seed: UInt64(max(0, now.timeIntervalSince1970 / 86_400)))

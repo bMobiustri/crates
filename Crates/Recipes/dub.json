@@ -1,0 +1,29 @@
+{
+  "id": "dub",
+  "order": 143,
+  "genre": "Reggae",
+  "name": "Dub",
+  "detail": "Echo as an instrument",
+  "albums": [
+    {"artist": "The Upsetters", "title": "Blackboard Jungle Dub", "year": 1973, "aliases": ["Lee Scratch Perry"]},
+    {"artist": "King Tubby", "title": "Dub from the Roots", "year": 1974, "aliases": ["King Tubby"]},
+    {"artist": "Keith Hudson", "title": "Pick a Dub", "year": 1974},
+    {"artist": "King Tubby", "title": "The Roots of Dub", "year": 1975, "aliases": ["King Tubby"]},
+    {"artist": "Augustus Pablo", "title": "King Tubbys Meets Rockers Uptown", "year": 1976},
+    {"artist": "The Upsetters", "title": "Super Ape", "year": 1976, "aliases": ["Lee Scratch Perry"]},
+    {"artist": "Burning Spear", "title": "Garvey's Ghost", "year": 1976},
+    {"artist": "Yabby You", "title": "King Tubby's Prophesy of Dub", "year": 1976, "aliases": ["King Tubby"]},
+    {"artist": "Joe Gibbs & The Professionals", "title": "African Dub All-Mighty Chapter 3", "year": 1978, "aliases": ["Joe Gibbs"]},
+    {"artist": "Linton Kwesi Johnson", "title": "LKJ in Dub", "year": 1980},
+    {"artist": "Creation Rebel", "title": "Starship Africa", "year": 1980},
+    {"artist": "Dennis Bovell", "title": "I Wah Dub", "year": 1980},
+    {"artist": "Scientist", "title": "Scientist Rids the World of the Evil Curse of the Vampires", "year": 1981},
+    {"artist": "Scientist", "title": "Scientist Meets the Space Invaders", "year": 1981},
+    {"artist": "Mad Professor", "title": "Dub Me Crazy", "year": 1982},
+    {"artist": "Jah Shaka", "title": "Commandments of Dub", "year": 1982},
+    {"artist": "Black Uhuru", "title": "The Dub Factor", "year": 1983},
+    {"artist": "African Head Charge", "title": "Songs of Praise", "year": 1990},
+    {"artist": "Dub Syndicate", "title": "Stoned Immaculate", "year": 1991},
+    {"artist": "Massive Attack & Mad Professor", "title": "No Protection", "year": 1995, "aliases": ["Massive Attack", "Mad Professor"]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "quiet-storm",
+  "order": 134,
+  "genre": "R&B/Soul",
+  "name": "Quiet Storm",
+  "detail": "Lights low",
+  "albums": [
+    {"artist": "Roberta Flack & Donny Hathaway", "title": "Roberta Flack & Donny Hathaway", "year": 1972, "aliases": ["Roberta Flack", "Donny Hathaway"]},
+    {"artist": "Smokey Robinson", "title": "A Quiet Storm", "year": 1975},
+    {"artist": "Deniece Williams", "title": "This Is Niecy", "year": 1976},
+    {"artist": "Norman Connors", "title": "You Are My Starship", "year": 1976},
+    {"artist": "Heatwave", "title": "Too Hot to Handle", "year": 1976},
+    {"artist": "Teddy Pendergrass", "title": "Life Is a Song Worth Singing", "year": 1978},
+    {"artist": "Bobby Caldwell", "title": "Bobby Caldwell", "year": 1978},
+    {"artist": "Maze", "title": "Golden Time of Day", "year": 1978, "aliases": ["Frankie Beverly"]},
+    {"artist": "Patrice Rushen", "title": "Pizzazz", "year": 1979},
+    {"artist": "Teddy Pendergrass", "title": "TP", "year": 1980},
+    {"artist": "Luther Vandross", "title": "Never Too Much", "year": 1981},
+    {"artist": "Al Jarreau", "title": "Breakin' Away", "year": 1981},
+    {"artist": "Anita Baker", "title": "The Songstress", "year": 1983},
+    {"artist": "Isley Brothers", "title": "Between the Sheets", "year": 1983, "aliases": ["The Isley Brothers"]},
+    {"artist": "Sade", "title": "Diamond Life", "year": 1984},
+    {"artist": "Sade", "title": "Promise", "year": 1985},
+    {"artist": "Freddie Jackson", "title": "Rock Me Tonight", "year": 1985},
+    {"artist": "Anita Baker", "title": "Rapture", "year": 1986},
+    {"artist": "Alexander O'Neal", "title": "Hearsay", "year": 1987},
+    {"artist": "Angela Winbush", "title": "Sharp", "year": 1987}
+  ]
+}

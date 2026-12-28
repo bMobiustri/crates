@@ -1,0 +1,29 @@
+{
+  "id": "punk-77",
+  "order": 111,
+  "genre": "Rock",
+  "name": "First Wave Punk",
+  "detail": "1976–1980",
+  "albums": [
+    {"artist": "Ramones", "title": "Leave Home", "year": 1977},
+    {"artist": "The Damned", "title": "Damned Damned Damned", "year": 1977},
+    {"artist": "The Clash", "title": "The Clash", "year": 1977},
+    {"artist": "Sex Pistols", "title": "Never Mind the Bollocks, Here's the Sex Pistols", "year": 1977},
+    {"artist": "Wire", "title": "Pink Flag", "year": 1977},
+    {"artist": "The Saints", "title": "(I'm) Stranded", "year": 1977},
+    {"artist": "Radio Birdman", "title": "Radios Appear", "year": 1977},
+    {"artist": "Buzzcocks", "title": "Another Music in a Different Kitchen", "year": 1978},
+    {"artist": "X-Ray Spex", "title": "Germfree Adolescents", "year": 1978},
+    {"artist": "The Jam", "title": "All Mod Cons", "year": 1978},
+    {"artist": "Generation X", "title": "Generation X", "year": 1978},
+    {"artist": "The Damned", "title": "Machine Gun Etiquette", "year": 1979},
+    {"artist": "The Clash", "title": "London Calling", "year": 1979},
+    {"artist": "Stiff Little Fingers", "title": "Inflammable Material", "year": 1979},
+    {"artist": "The Undertones", "title": "The Undertones", "year": 1979},
+    {"artist": "Germs", "title": "(GI)", "year": 1979},
+    {"artist": "The Ruts", "title": "The Crack", "year": 1979},
+    {"artist": "UK Subs", "title": "Another Kind of Blues", "year": 1979},
+    {"artist": "X", "title": "Los Angeles", "year": 1980},
+    {"artist": "Dead Kennedys", "title": "Fresh Fruit for Rotting Vegetables", "year": 1980}
+  ]
+}

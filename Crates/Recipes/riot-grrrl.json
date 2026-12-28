@@ -1,0 +1,27 @@
+{
+  "id": "riot-grrrl",
+  "order": 107,
+  "genre": "Alternative",
+  "name": "Riot Grrrl and Kin",
+  "detail": "Girls to the front",
+  "albums": [
+    {"artist": "The Raincoats", "title": "Odyshape", "year": 1981},
+    {"artist": "Babes in Toyland", "title": "Spanking Machine", "year": 1990},
+    {"artist": "Hole", "title": "Pretty on the Inside", "year": 1991},
+    {"artist": "Mecca Normal", "title": "Water Cuts My Hands", "year": 1991},
+    {"artist": "Bikini Kill", "title": "Pussy Whipped", "year": 1993},
+    {"artist": "Bratmobile", "title": "Pottymouth", "year": 1993},
+    {"artist": "Huggy Bear", "title": "Taking the Rough with the Smooch", "year": 1993},
+    {"artist": "Heavens to Betsy", "title": "Calculated", "year": 1994},
+    {"artist": "Team Dresch", "title": "Personal Best", "year": 1995},
+    {"artist": "Excuse 17", "title": "Such Friends Are Dangerous", "year": 1995},
+    {"artist": "Bikini Kill", "title": "Reject All American", "year": 1996},
+    {"artist": "Sleater-Kinney", "title": "Call the Doctor", "year": 1996},
+    {"artist": "Sleater-Kinney", "title": "Dig Me Out", "year": 1997},
+    {"artist": "Le Tigre", "title": "Le Tigre", "year": 1999},
+    {"artist": "Sleater-Kinney", "title": "The Woods", "year": 2005},
+    {"artist": "Priests", "title": "Nothing Feels Natural", "year": 2017},
+    {"artist": "Mannequin Pussy", "title": "Patience", "year": 2019},
+    {"artist": "The Linda Lindas", "title": "Growing Up", "year": 2022}
+  ]
+}

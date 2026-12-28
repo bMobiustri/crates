@@ -13,7 +13,7 @@ struct AlbumView: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 0) {
-                CoverView(album: album, size: .hero)
+                SleeveView(album: album)
                     .shadow(color: .black.opacity(0.25), radius: 10, y: 5)
                     .padding(.bottom, 20)
                 Text(album.title).font(Theme.font(28, .title))
@@ -23,7 +23,11 @@ struct AlbumView: View {
                 Text("\(album.artist), \(String(album.year))")
                     .font(Theme.font(18, .body)).foregroundStyle(Theme.muted)
                     .padding(.top, 2)
-                playButton.padding(.vertical, 18)
+                HStack(spacing: 10) {
+                    playButton
+                    HeardButton(album: album).buttonStyle(.paperLabel)
+                }
+                .padding(.vertical, 18)
                 trackList
             }
             .padding(20)
@@ -31,14 +35,6 @@ struct AlbumView: View {
         .background(Theme.wall)
         .foregroundStyle(Theme.ink)
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                let isHeard = model.heard.record.isHeard(album)
-                Button(isHeard ? "Mark as unheard" : "Mark as heard", systemImage: isHeard ? "checkmark.circle.fill" : "checkmark.circle") {
-                    model.heard.mark(album, heard: !isHeard)
-                }
-            }
-        }
         .task(id: album.id) { await loadTracks() }
     }
 

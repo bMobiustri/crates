@@ -1,0 +1,28 @@
+{
+  "id": "black-metal",
+  "order": 118,
+  "genre": "Metal",
+  "name": "Black Metal",
+  "detail": "Norway outward",
+  "albums": [
+    {"artist": "Venom", "title": "Black Metal", "year": 1982},
+    {"artist": "Bathory", "title": "Under the Sign of the Black Mark", "year": 1987},
+    {"artist": "Darkthrone", "title": "A Blaze in the Northern Sky", "year": 1992},
+    {"artist": "Rotting Christ", "title": "Thy Mighty Contract", "year": 1993},
+    {"artist": "Mayhem", "title": "De Mysteriis Dom Sathanas", "year": 1994},
+    {"artist": "Darkthrone", "title": "Transilvanian Hunger", "year": 1994},
+    {"artist": "Emperor", "title": "In the Nightside Eclipse", "year": 1994},
+    {"artist": "Enslaved", "title": "Frost", "year": 1994},
+    {"artist": "Ulver", "title": "Bergtatt", "year": 1995},
+    {"artist": "Dissection", "title": "Storm of the Light's Bane", "year": 1995},
+    {"artist": "Satyricon", "title": "Nemesis Divina", "year": 1996},
+    {"artist": "Emperor", "title": "Anthems to the Welkin at Dusk", "year": 1997},
+    {"artist": "Immortal", "title": "At the Heart of Winter", "year": 1999},
+    {"artist": "Agalloch", "title": "The Mantle", "year": 2002},
+    {"artist": "Agalloch", "title": "Ashes Against the Grain", "year": 2006},
+    {"artist": "Wolves in the Throne Room", "title": "Two Hunters", "year": 2007},
+    {"artist": "Alcest", "title": "Écailles de lune", "year": 2010},
+    {"artist": "Panopticon", "title": "Kentucky", "year": 2012},
+    {"artist": "Deafheaven", "title": "Sunbather", "year": 2013}
+  ]
+}

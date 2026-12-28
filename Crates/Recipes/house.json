@@ -1,0 +1,30 @@
+{
+  "id": "house",
+  "order": 126,
+  "genre": "Electronic",
+  "name": "House",
+  "detail": "Chicago, New York and on",
+  "albums": [
+    {"artist": "Blaze", "title": "25 Years Later", "year": 1990},
+    {"artist": "Mr. Fingers", "title": "Introduction", "year": 1992, "aliases": ["Larry Heard"]},
+    {"artist": "Larry Heard", "title": "Sceneries Not Songs, Volume One", "year": 1994},
+    {"artist": "Nuyorican Soul", "title": "Nuyorican Soul", "year": 1997},
+    {"artist": "Herbert", "title": "Around the House", "year": 1998},
+    {"artist": "Basement Jaxx", "title": "Remedy", "year": 1999},
+    {"artist": "Theo Parrish", "title": "Parallel Dimensions", "year": 2000},
+    {"artist": "Moodymann", "title": "Forevernevermore", "year": 2000},
+    {"artist": "Isolée", "title": "Rest", "year": 2000},
+    {"artist": "Basement Jaxx", "title": "Rooty", "year": 2001},
+    {"artist": "Herbert", "title": "Bodily Functions", "year": 2001},
+    {"artist": "Green Velvet", "title": "Whatever", "year": 2001},
+    {"artist": "Osunlade", "title": "Paradigm", "year": 2001},
+    {"artist": "Masters at Work", "title": "Our Time Is Coming", "year": 2002},
+    {"artist": "Isolée", "title": "We Are Monster", "year": 2005},
+    {"artist": "DJ Sprinkles", "title": "Midtown 120 Blues", "year": 2009},
+    {"artist": "Disclosure", "title": "Settle", "year": 2013},
+    {"artist": "Black Coffee", "title": "Subconsciously", "year": 2021},
+    {"artist": "Kerri Chandler", "title": "Spaces and Places", "year": 2022},
+    {"artist": "Axel Boman", "title": "LUZ", "year": 2022},
+    {"artist": "Channel Tres", "title": "Real Cultural Shit", "year": 2023}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "afro-cuban",
+  "order": 146,
+  "genre": "Latin",
+  "name": "Afro-Cuban",
+  "detail": "Son, mambo and jazz",
+  "albums": [
+    {"artist": "Machito", "title": "Kenya", "year": 1958},
+    {"artist": "Tito Puente", "title": "Top Percussion", "year": 1958},
+    {"artist": "Tito Puente", "title": "Dance Mania", "year": 1958},
+    {"artist": "Beny Moré", "title": "El Bárbaro del Ritmo", "year": 1958},
+    {"artist": "Celia Cruz", "title": "Son con Guaguancó", "year": 1966},
+    {"artist": "Mongo Santamaría", "title": "Sofrito", "year": 1976},
+    {"artist": "Irakere", "title": "Irakere", "year": 1979},
+    {"artist": "Los Van Van", "title": "Songo", "year": 1988},
+    {"artist": "Cachao", "title": "Master Sessions, Vol. 1", "year": 1994},
+    {"artist": "Buena Vista Social Club", "title": "Buena Vista Social Club", "year": 1997},
+    {"artist": "Rubén González", "title": "Introducing...", "year": 1997},
+    {"artist": "Afro-Cuban All Stars", "title": "A Toda Cuba le Gusta", "year": 1997},
+    {"artist": "Chucho Valdés", "title": "Bele Bele en La Habana", "year": 1998},
+    {"artist": "Ibrahim Ferrer", "title": "Buena Vista Social Club Presents Ibrahim Ferrer", "year": 1999},
+    {"artist": "Orishas", "title": "A Lo Cubano", "year": 1999},
+    {"artist": "Omara Portuondo", "title": "Buena Vista Social Club Presents Omara Portuondo", "year": 2000},
+    {"artist": "Bebo Valdés & Diego El Cigala", "title": "Lágrimas Negras", "year": 2003, "aliases": ["Bebo Valdés", "Diego El Cigala"]},
+    {"artist": "Ry Cooder & Manuel Galbán", "title": "Mambo Sinuendo", "year": 2003, "aliases": ["Ry Cooder", "Manuel Galbán"]},
+    {"artist": "Roberto Fonseca", "title": "Yo", "year": 2012},
+    {"artist": "Daymé Arocena", "title": "Cubafonía", "year": 2017},
+    {"artist": "Cimafunk", "title": "El Alimento", "year": 2021}
+  ]
+}

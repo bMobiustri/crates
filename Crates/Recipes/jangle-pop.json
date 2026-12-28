@@ -1,0 +1,29 @@
+{
+  "id": "jangle-pop",
+  "order": 104,
+  "genre": "Alternative",
+  "name": "Jangle Pop",
+  "detail": "Chiming guitars, 1981 on",
+  "albums": [
+    {"artist": "The dB's", "title": "Repercussion", "year": 1981},
+    {"artist": "Orange Juice", "title": "You Can't Hide Your Love Forever", "year": 1982},
+    {"artist": "R.E.M.", "title": "Murmur", "year": 1983},
+    {"artist": "The Go-Betweens", "title": "Before Hollywood", "year": 1983},
+    {"artist": "Aztec Camera", "title": "High Land, Hard Rain", "year": 1983},
+    {"artist": "Lloyd Cole and the Commotions", "title": "Rattlesnakes", "year": 1984},
+    {"artist": "Felt", "title": "Forever Breathes the Lonely Word", "year": 1986},
+    {"artist": "The Feelies", "title": "The Good Earth", "year": 1986},
+    {"artist": "The Pastels", "title": "Up for a Bit with the Pastels", "year": 1987},
+    {"artist": "The Bats", "title": "Daddy's Highway", "year": 1987},
+    {"artist": "The Go-Betweens", "title": "16 Lovers Lane", "year": 1988},
+    {"artist": "The Church", "title": "Starfish", "year": 1988},
+    {"artist": "The La's", "title": "The La's", "year": 1990},
+    {"artist": "The Sundays", "title": "Reading, Writing and Arithmetic", "year": 1990},
+    {"artist": "The Field Mice", "title": "For Keeps", "year": 1991},
+    {"artist": "Teenage Fanclub", "title": "Bandwagonesque", "year": 1991},
+    {"artist": "Teenage Fanclub", "title": "Grand Prix", "year": 1995},
+    {"artist": "The Pains of Being Pure at Heart", "title": "The Pains of Being Pure at Heart", "year": 2009},
+    {"artist": "Real Estate", "title": "Days", "year": 2011},
+    {"artist": "Alvvays", "title": "Alvvays", "year": 2014}
+  ]
+}

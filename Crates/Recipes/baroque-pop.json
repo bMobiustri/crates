@@ -1,0 +1,29 @@
+{
+  "id": "baroque-pop",
+  "order": 141,
+  "genre": "Pop",
+  "name": "Baroque Pop",
+  "detail": "Strings, harpsichords, heartbreak",
+  "albums": [
+    {"artist": "The Beach Boys", "title": "Pet Sounds", "year": 1966},
+    {"artist": "The Left Banke", "title": "Walk Away Renée/Pretty Ballerina", "year": 1967},
+    {"artist": "Burt Bacharach", "title": "Reach Out", "year": 1967},
+    {"artist": "Scott Walker", "title": "Scott 2", "year": 1968},
+    {"artist": "The Zombies", "title": "Odessey and Oracle", "year": 1968},
+    {"artist": "Harry Nilsson", "title": "Aerial Ballet", "year": 1968},
+    {"artist": "Van Dyke Parks", "title": "Song Cycle", "year": 1968},
+    {"artist": "Scott Walker", "title": "Scott 4", "year": 1969},
+    {"artist": "Dusty Springfield", "title": "Dusty in Memphis", "year": 1969},
+    {"artist": "Harry Nilsson", "title": "Nilsson Schmilsson", "year": 1971},
+    {"artist": "Colin Blunstone", "title": "One Year", "year": 1971},
+    {"artist": "The Divine Comedy", "title": "Casanova", "year": 1996},
+    {"artist": "Belle and Sebastian", "title": "If You're Feeling Sinister", "year": 1996},
+    {"artist": "Belle and Sebastian", "title": "Tigermilk", "year": 1996},
+    {"artist": "Rufus Wainwright", "title": "Want One", "year": 2003},
+    {"artist": "Regina Spektor", "title": "Begin to Hope", "year": 2006},
+    {"artist": "Owen Pallett", "title": "Heartland", "year": 2010},
+    {"artist": "Father John Misty", "title": "I Love You, Honeybear", "year": 2015},
+    {"artist": "Weyes Blood", "title": "Titanic Rising", "year": 2019},
+    {"artist": "The Lemon Twigs", "title": "Everything Harmony", "year": 2023}
+  ]
+}

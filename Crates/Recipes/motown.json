@@ -1,0 +1,29 @@
+{
+  "id": "motown",
+  "order": 133,
+  "genre": "R&B/Soul",
+  "name": "Motown",
+  "detail": "1963–1976",
+  "albums": [
+    {"artist": "The Supremes", "title": "Where Did Our Love Go", "year": 1964, "aliases": ["Diana Ross"]},
+    {"artist": "Smokey Robinson & The Miracles", "title": "Going to a Go-Go", "year": 1965, "aliases": ["The Miracles"]},
+    {"artist": "Martha Reeves & The Vandellas", "title": "Dance Party", "year": 1965},
+    {"artist": "Jr. Walker & The All Stars", "title": "Shotgun", "year": 1965},
+    {"artist": "The Supremes", "title": "The Supremes A' Go-Go", "year": 1966, "aliases": ["Diana Ross"]},
+    {"artist": "Four Tops", "title": "Reach Out", "year": 1967},
+    {"artist": "The Temptations", "title": "Cloud Nine", "year": 1969},
+    {"artist": "Jackson 5", "title": "Diana Ross Presents the Jackson 5", "year": 1969, "aliases": ["The Jackson 5"]},
+    {"artist": "Edwin Starr", "title": "War & Peace", "year": 1970},
+    {"artist": "Marvin Gaye", "title": "What's Going On", "year": 1971},
+    {"artist": "Undisputed Truth", "title": "The Undisputed Truth", "year": 1971, "aliases": ["The Undisputed Truth"]},
+    {"artist": "Stevie Wonder", "title": "Talking Book", "year": 1972},
+    {"artist": "Stevie Wonder", "title": "Music of My Mind", "year": 1972},
+    {"artist": "The Temptations", "title": "All Directions", "year": 1972},
+    {"artist": "Eddie Kendricks", "title": "People... Hold On", "year": 1972},
+    {"artist": "Marvin Gaye", "title": "Let's Get It On", "year": 1973},
+    {"artist": "Stevie Wonder", "title": "Innervisions", "year": 1973},
+    {"artist": "Gladys Knight & The Pips", "title": "Neither One of Us", "year": 1973, "aliases": ["Gladys Knight"]},
+    {"artist": "Stevie Wonder", "title": "Fulfillingness' First Finale", "year": 1974},
+    {"artist": "Stevie Wonder", "title": "Songs in the Key of Life", "year": 1976}
+  ]
+}

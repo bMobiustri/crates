@@ -25,8 +25,7 @@ struct CrateView: View {
     @State private var isFlipping = LaunchOptions.startsInFlip
     /// Where you are in the bin. Kept here so the wall doesn't lose your place.
     @State private var flipIndex = 0
-    /// On while only unheard albums show.
-    @State private var filter: HeardFilter?
+    @State private var hidesHeard = false
     #if DEBUG
     @State private var showsFirstAlbum = false
     #endif
@@ -56,23 +55,19 @@ struct CrateView: View {
         .toolbar {
             if isFlipping {
                 ToolbarItemGroup(placement: .topBarTrailing) {
-                    Button("Unheard only", systemImage: "line.3.horizontal.decrease.circle" + (filter == nil ? "" : ".fill")) { toggleFilter() }
-                        .accessibilityAddTraits(filter == nil ? [] : .isSelected)
+                    Button("Unheard only", systemImage: "line.3.horizontal.decrease.circle" + (hidesHeard ? ".fill" : "")) { toggleFilter() }
+                        .accessibilityAddTraits(hidesHeard ? .isSelected : [])
                     Button("Show the wall", systemImage: "square.grid.2x2") { isFlipping = false }
                 }
             }
         }
         .background { ContentSwipeBack(isOn: !isFlipping) }
-        // Switched on before your plays had arrived: use them now that they're here.
-        .onChange(of: model.heard.isUpToDate) {
-            if filter != nil { filter = HeardFilter(record: model.heard.record) }
-        }
         #if DEBUG
         // Set once: a constant binding would present again each time the crate grows.
         .onChange(of: albums.isEmpty, initial: true) { _, isEmpty in
             guard !isEmpty else { return }
             if LaunchOptions.opensAlbum { showsFirstAlbum = true }
-            if LaunchOptions.startsUnheard, filter == nil { toggleFilter() }
+            if LaunchOptions.startsUnheard, !hidesHeard { toggleFilter() }
         }
         .onChange(of: albums.count, initial: true) { _, count in
             if LaunchOptions.startsAtEnd, count > 0 { flipIndex = count - 1 }
@@ -86,13 +81,11 @@ struct CrateView: View {
     // MARK: Unheard only
 
     private func unheard(_ albums: [CrateAlbum]) -> [CrateAlbum] {
-        guard let filter else { return albums }
-        return albums.filter { !filter.isHeard($0) }
+        hidesHeard ? albums.filter { !model.heard.isHeard($0) } : albums
     }
 
-    /// The filter works from what was heard when it was switched on, so covers don't vanish mid-browse.
     private func toggleFilter() {
-        filter = filter == nil ? HeardFilter(record: model.heard.record) : nil
+        hidesHeard.toggle()
         flipIndex = 0
     }
 
@@ -136,10 +129,10 @@ struct CrateView: View {
                 HStack(spacing: 10) {
                     Button("Flip through") { isFlipping = true }.buttonStyle(.primaryLabel)
                     Button { toggleFilter() } label: {
-                        Label("Unheard only", systemImage: filter == nil ? "circle" : "checkmark.circle.fill")
+                        Label("Unheard only", systemImage: hidesHeard ? "checkmark.circle.fill" : "circle")
                     }
                     .buttonStyle(.paperLabel)
-                    .accessibilityAddTraits(filter == nil ? [] : .isSelected)
+                    .accessibilityAddTraits(hidesHeard ? .isSelected : [])
                 }
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
@@ -183,6 +176,10 @@ struct CrateView: View {
         ForEach(Array(list.enumerated()), id: \.element.id) { index, album in
             NavigationLink(value: album) { CoverView(album: album, size: .wall) }
                 .buttonStyle(.plain)
+                .overlay(alignment: .bottomTrailing) {
+                    if model.heard.isHeard(album) { HeardBadge() }
+                }
+                .contextMenu { HeardButton(album: album) }
                 .onAppear {
                     CoverStore.shared.prefetch(list.dropFirst(index + 1).prefix(10), size: .wall)
                     appeared(index)
@@ -227,22 +224,6 @@ private struct DigFooter: View {
         .font(Theme.font(16, .body))
         .foregroundStyle(Theme.muted)
         .frame(maxWidth: .infinity)
-    }
-}
-
-/// Remembers its answers, because comparing names is too slow to repeat on every redraw.
-@MainActor
-private final class HeardFilter {
-    private let record: HeardRecord
-    private var answers: [String: Bool] = [:]
-
-    init(record: HeardRecord) { self.record = record }
-
-    func isHeard(_ album: CrateAlbum) -> Bool {
-        if let answer = answers[album.id] { return answer }
-        let answer = record.isHeard(album)
-        answers[album.id] = answer
-        return answer
     }
 }
 

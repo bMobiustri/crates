@@ -1,0 +1,29 @@
+{
+  "id": "honky-tonk",
+  "order": 138,
+  "genre": "Country",
+  "name": "Honky-Tonk",
+  "detail": "Jukebox country",
+  "albums": [
+    {"artist": "Hank Williams", "title": "Moanin' the Blues", "year": 1952},
+    {"artist": "Lefty Frizzell", "title": "Listen to Lefty", "year": 1952},
+    {"artist": "Webb Pierce", "title": "Webb Pierce", "year": 1955},
+    {"artist": "Ray Price", "title": "Night Life", "year": 1963},
+    {"artist": "Buck Owens", "title": "I've Got a Tiger by the Tail", "year": 1965},
+    {"artist": "Buck Owens", "title": "Carnegie Hall Concert", "year": 1966},
+    {"artist": "Merle Haggard", "title": "Swinging Doors", "year": 1966},
+    {"artist": "Merle Haggard", "title": "I'm a Lonesome Fugitive", "year": 1967},
+    {"artist": "Loretta Lynn", "title": "Don't Come Home a Drinkin'", "year": 1967},
+    {"artist": "Merle Haggard", "title": "Mama Tried", "year": 1968},
+    {"artist": "Loretta Lynn", "title": "Coal Miner's Daughter", "year": 1970},
+    {"artist": "Johnny Bush", "title": "Whiskey River", "year": 1973},
+    {"artist": "George Jones", "title": "The Grand Tour", "year": 1974},
+    {"artist": "Gary Stewart", "title": "Out of Hand", "year": 1975},
+    {"artist": "George Jones", "title": "I Am What I Am", "year": 1980},
+    {"artist": "Dwight Yoakam", "title": "Guitars, Cadillacs, Etc., Etc.", "year": 1986},
+    {"artist": "Randy Travis", "title": "Storms of Life", "year": 1986},
+    {"artist": "Dwight Yoakam", "title": "Buenas Noches from a Lonely Room", "year": 1988},
+    {"artist": "Alan Jackson", "title": "A Lot About Livin' (And a Little 'bout Love)", "year": 1992},
+    {"artist": "Joshua Hedley", "title": "Mr. Jukebox", "year": 2018}
+  ]
+}

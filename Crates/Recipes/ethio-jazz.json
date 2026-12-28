@@ -1,0 +1,26 @@
+{
+  "id": "ethio-jazz",
+  "order": 151,
+  "genre": "African",
+  "name": "Ethiopian Grooves",
+  "detail": "Addis Ababa and its echoes",
+  "albums": [
+    {"artist": "Mulatu Astatke", "title": "Afro-Latin Soul", "year": 1966},
+    {"artist": "Mulatu Astatke", "title": "Mulatu of Ethiopia", "year": 1972},
+    {"artist": "Hailu Mergia & The Walias", "title": "Tche Belew", "year": 1977, "aliases": ["Hailu Mergia"]},
+    {"artist": "Hailu Mergia", "title": "Hailu Mergia & His Classical Instrument", "year": 1985},
+    {"artist": "Mahmoud Ahmed", "title": "Erè Mèla Mèla", "year": 1986},
+    {"artist": "Aster Aweke", "title": "Aster", "year": 1989},
+    {"artist": "Emahoy Tsegué-Maryam Guèbrou", "title": "Emahoy Tsegué-Maryam Guèbrou", "year": 1996},
+    {"artist": "Ethiopiques", "title": "Éthiopiques, Vol. 4", "year": 1998, "aliases": ["Various Artists", "Mulatu Astatke"]},
+    {"artist": "Getatchew Mekuria & The Ex", "title": "Moa Anbessa", "year": 2006, "aliases": ["Getatchew Mekuria", "The Ex"]},
+    {"artist": "Budos Band", "title": "The Budos Band II", "year": 2007, "aliases": ["The Budos Band"]},
+    {"artist": "Mulatu Astatke & The Heliocentrics", "title": "Inspiration Information", "year": 2009, "aliases": ["Mulatu Astatke"]},
+    {"artist": "Mulatu Astatke", "title": "Mulatu Steps Ahead", "year": 2010},
+    {"artist": "Imperial Tiger Orchestra", "title": "Mercato", "year": 2011},
+    {"artist": "Akalé Wubé", "title": "Mata", "year": 2012},
+    {"artist": "Debo Band", "title": "Debo Band", "year": 2012},
+    {"artist": "Mulatu Astatke", "title": "Sketches of Ethiopia", "year": 2013},
+    {"artist": "Hailu Mergia", "title": "Lala Belu", "year": 2018}
+  ]
+}

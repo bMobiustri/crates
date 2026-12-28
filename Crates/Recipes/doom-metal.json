@@ -1,0 +1,28 @@
+{
+  "id": "doom-metal",
+  "order": 120,
+  "genre": "Metal",
+  "name": "Doom Metal",
+  "detail": "Slow and heavy",
+  "albums": [
+    {"artist": "Black Sabbath", "title": "Master of Reality", "year": 1971},
+    {"artist": "Black Sabbath", "title": "Vol. 4", "year": 1972},
+    {"artist": "Trouble", "title": "Psalm 9", "year": 1984},
+    {"artist": "Pentagram", "title": "Relentless", "year": 1985},
+    {"artist": "Candlemass", "title": "Epicus Doomicus Metallicus", "year": 1986},
+    {"artist": "Saint Vitus", "title": "Born Too Late", "year": 1986},
+    {"artist": "Candlemass", "title": "Nightfall", "year": 1987},
+    {"artist": "Cathedral", "title": "Forest of Equilibrium", "year": 1991},
+    {"artist": "Paradise Lost", "title": "Gothic", "year": 1991},
+    {"artist": "My Dying Bride", "title": "Turn Loose the Swans", "year": 1993},
+    {"artist": "Katatonia", "title": "Brave Murder Day", "year": 1996},
+    {"artist": "Neurosis", "title": "Through Silver in Blood", "year": 1996},
+    {"artist": "Warning", "title": "Watching from a Distance", "year": 2006},
+    {"artist": "Earth", "title": "The Bees Made Honey in the Lion's Skull", "year": 2008},
+    {"artist": "SUNN O)))", "title": "Monoliths & Dimensions", "year": 2009},
+    {"artist": "Pallbearer", "title": "Sorrow and Extinction", "year": 2012},
+    {"artist": "Windhand", "title": "Soma", "year": 2013},
+    {"artist": "YOB", "title": "Clearing the Path to Ascend", "year": 2014},
+    {"artist": "Bell Witch", "title": "Mirror Reaper", "year": 2017}
+  ]
+}

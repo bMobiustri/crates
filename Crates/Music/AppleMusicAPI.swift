@@ -46,6 +46,7 @@ struct CatalogItem: Decodable, Sendable {
         var contentRating: String?
         var artwork: Artwork?
         var playParams: PlayParams?
+        var genreNames: [String]?
     }
     struct Artwork: Decodable, Sendable {
         var url: String

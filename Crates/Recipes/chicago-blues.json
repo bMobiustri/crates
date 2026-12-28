@@ -1,0 +1,30 @@
+{
+  "id": "chicago-blues",
+  "order": 139,
+  "genre": "Blues",
+  "name": "Chicago Blues",
+  "detail": "Amplified on the South Side",
+  "albums": [
+    {"artist": "Jimmy Reed", "title": "I'm Jimmy Reed", "year": 1958},
+    {"artist": "Howlin' Wolf", "title": "Moanin' in the Moonlight", "year": 1959},
+    {"artist": "Muddy Waters", "title": "At Newport 1960", "year": 1960},
+    {"artist": "Howlin' Wolf", "title": "Howlin' Wolf", "year": 1962},
+    {"artist": "Muddy Waters", "title": "Folk Singer", "year": 1964},
+    {"artist": "Junior Wells", "title": "Hoodoo Man Blues", "year": 1965},
+    {"artist": "Paul Butterfield Blues Band", "title": "The Paul Butterfield Blues Band", "year": 1965, "aliases": ["The Paul Butterfield Blues Band", "The Butterfield Blues Band"]},
+    {"artist": "Paul Butterfield Blues Band", "title": "East-West", "year": 1966, "aliases": ["The Paul Butterfield Blues Band", "The Butterfield Blues Band"]},
+    {"artist": "Magic Sam", "title": "West Side Soul", "year": 1967},
+    {"artist": "Buddy Guy", "title": "A Man and the Blues", "year": 1968},
+    {"artist": "Magic Sam", "title": "Black Magic", "year": 1968},
+    {"artist": "Little Walter", "title": "Hate to See You Go", "year": 1969},
+    {"artist": "Koko Taylor", "title": "Koko Taylor", "year": 1969},
+    {"artist": "Junior Wells", "title": "Southside Blues Jam", "year": 1970},
+    {"artist": "Hound Dog Taylor", "title": "Hound Dog Taylor and the HouseRockers", "year": 1971},
+    {"artist": "James Cotton", "title": "100% Cotton", "year": 1974},
+    {"artist": "Koko Taylor", "title": "I Got What It Takes", "year": 1975},
+    {"artist": "Otis Rush", "title": "Right Place, Wrong Time", "year": 1976},
+    {"artist": "Son Seals", "title": "Midnight Son", "year": 1976},
+    {"artist": "Muddy Waters", "title": "Hard Again", "year": 1977},
+    {"artist": "Buddy Guy", "title": "Damn Right, I've Got the Blues", "year": 1991}
+  ]
+}

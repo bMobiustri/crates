@@ -1,0 +1,28 @@
+{
+  "id": "stoner-rock",
+  "order": 116,
+  "genre": "Rock",
+  "name": "Desert and Stoner Rock",
+  "detail": "Fuzz by the acre",
+  "albums": [
+    {"artist": "Kyuss", "title": "Blues for the Red Sun", "year": 1992},
+    {"artist": "Sleep", "title": "Sleep's Holy Mountain", "year": 1992},
+    {"artist": "Kyuss", "title": "Welcome to Sky Valley", "year": 1994},
+    {"artist": "Monster Magnet", "title": "Dopes to Infinity", "year": 1995},
+    {"artist": "Fu Manchu", "title": "The Action Is Go", "year": 1997},
+    {"artist": "Queens of the Stone Age", "title": "Queens of the Stone Age", "year": 1998},
+    {"artist": "Nebula", "title": "To the Center", "year": 1999},
+    {"artist": "Acid King", "title": "Busse Woods", "year": 1999},
+    {"artist": "Fu Manchu", "title": "King of the Road", "year": 2000},
+    {"artist": "Queens of the Stone Age", "title": "Rated R", "year": 2000},
+    {"artist": "Electric Wizard", "title": "Dopethrone", "year": 2000},
+    {"artist": "Orange Goblin", "title": "The Big Black", "year": 2000},
+    {"artist": "Sleep", "title": "Dopesmoker", "year": 2003},
+    {"artist": "Clutch", "title": "Blast Tyrant", "year": 2004},
+    {"artist": "Truckfighters", "title": "Gravity X", "year": 2005},
+    {"artist": "Colour Haze", "title": "Tempel", "year": 2006},
+    {"artist": "All Them Witches", "title": "Lightning at the Door", "year": 2013},
+    {"artist": "Elder", "title": "Lore", "year": 2015},
+    {"artist": "King Buffalo", "title": "The Burden of Restlessness", "year": 2021}
+  ]
+}

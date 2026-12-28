@@ -27,8 +27,10 @@ struct AlbumTrack: Identifiable, Hashable, Sendable {
 struct CrateRecipe: Decodable, Sendable {
     let id: String
     let order: Int
-    /// Groups crates on the Themes page.
-    let section: String
+    /// Groups crates on the Themes page. Crates without one live only under their genre.
+    let section: String?
+    /// Apple Music's name for the genre whose shelf this crate also stands on.
+    let genre: String?
     let name: String
     let detail: String
     let albums: [RecipeAlbum]
@@ -65,6 +67,10 @@ protocol AlbumSource: Sendable {
     func recentPlays() async -> [Play]
     /// Every track in the phone's library that has been played.
     func libraryPlays() async -> [Play]
+    /// Albums Apple says are played a lot: this year's Replay and heavy rotation.
+    func favoriteAlbums() async -> [Play]
+    /// Label, release date and songwriters.
+    func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes
 }
 
 /// One track that has been played at some point.

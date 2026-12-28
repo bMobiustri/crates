@@ -25,6 +25,8 @@ final class Player {
     /// Counts down to when the current track counts as played.
     @ObservationIgnored private var countdown: Task<Void, Never>?
     @ObservationIgnored private var counting: String?
+    /// For a moment after a track starts, Apple's clock can still show the last one's time.
+    @ObservationIgnored private var startedAt = Date.distantPast
     @ObservationIgnored private var lastSeen: (index: Int, at: Date)?
     /// Pretend time for the Simulator.
     private var sampleTime = 0.0
@@ -67,6 +69,8 @@ final class Player {
             return
         }
 
+        // Quiet at once, so the old track doesn't play on under the new one's name.
+        if ApplicationMusicPlayer.shared.state.playbackStatus == .playing { ApplicationMusicPlayer.shared.pause() }
         do {
             let full = try await live.fullAlbum(id: album.id)
             // A newer tap wins over one that was still loading.
@@ -87,9 +91,17 @@ final class Player {
                 guard mine == request else { return }
                 try await player.play()
             }
-            sync()
+            guard mine == request else { return }
+            let first = tracks.first { $0.id == track?.id } ?? tracks.first
+            trackID = first?.id
+            trackTitle = first?.title
+            startedAt = .now
+            isPlaying = true
+            isStarting = false
+            countPlay()
         } catch {
             guard mine == request else { return }
+            isPlaying = false
             await explain(error)
         }
     }
@@ -110,10 +122,11 @@ final class Player {
     }
 
     private func sync() {
+        // While something new loads, Apple's player still describes the old track.
+        guard !isStarting else { return }
         let player = ApplicationMusicPlayer.shared
         isPlaying = player.state.playbackStatus == .playing
-        // While a new album loads, the queue still describes the old one.
-        guard !isStarting || isPlaying, let entry = player.queue.currentEntry else { return }
+        guard let entry = player.queue.currentEntry else { return }
         if case .song(let song)? = entry.item {
             let id = song.id.rawValue
             // Apple sometimes swaps in another copy of a track; its name still says which one it is.
@@ -136,12 +149,16 @@ final class Player {
 
     /// Seconds into the track. It moves on its own, so screens ask for it as often as they need it.
     var elapsed: TimeInterval {
-        let time = live != nil ? ApplicationMusicPlayer.shared.playbackTime
+        if isStarting { return 0 }
+        let clock = live != nil ? ApplicationMusicPlayer.shared.playbackTime : 0
+        if live != nil, clock > 3, Date.now.timeIntervalSince(startedAt) < 1.5 { return 0 }
+        let time = live != nil ? clock
             : sampleTime + (sampleSince.map { Date.now.timeIntervalSince($0) } ?? 0)
         return min(max(time, 0), duration ?? .infinity)
     }
 
     func seek(to time: TimeInterval) {
+        startedAt = .distantPast
         if live != nil {
             ApplicationMusicPlayer.shared.playbackTime = time
         } else {
@@ -154,6 +171,7 @@ final class Player {
         guard hasNext, let trackIndex else { return }
         guard live != nil else { pretend(at: trackIndex + 1); countPlay(); return }
         do { try await ApplicationMusicPlayer.shared.skipToNextEntry() } catch { await explain(error) }
+        startedAt = .now
         sync()
     }
 
@@ -162,6 +180,7 @@ final class Player {
         guard elapsed <= 3, let trackIndex, trackIndex > 0 else { seek(to: 0); return }
         guard live != nil else { pretend(at: trackIndex - 1); countPlay(); return }
         do { try await ApplicationMusicPlayer.shared.skipToPreviousEntry() } catch { await explain(error) }
+        startedAt = .now
         sync()
     }
 

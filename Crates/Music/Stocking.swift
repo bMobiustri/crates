@@ -6,6 +6,8 @@ struct PoolAlbum: Hashable, Sendable {
     /// Year-month-day, so plain text comparison puts dates in order.
     var released: String
     var isCompilation = false
+    /// Apple's genres for it, such as "Grunge", "Alternative" and "Music".
+    var genres: [String] = []
 }
 
 /// Everything Apple Music offers for the Floor, unsorted.
@@ -45,11 +47,6 @@ struct Crate: Identifiable, Codable, Hashable, Sendable {
     /// Groups crates on an aisle's page.
     var section: String?
     var albums: [CrateAlbum]
-
-    /// "1960s" is clear under a Jazz heading. Anywhere else it needs to say "Jazz, 1960s".
-    var fullName: String { isGenreDecade ? "\(detail), \(name)" : name }
-    var fullDetail: String { isGenreDecade ? "Most played now" : detail }
-    private var isGenreDecade: Bool { aisle == .genre && name != section }
 }
 
 /// Sorts what Apple Music offers into crates. No network and no clock of its own, so it can be tested.
@@ -111,15 +108,19 @@ enum Stocking {
             add("year-\(year)", String(year), "Every genre", .year, section: "Years", atLeast: 10, byYear[year] ?? [])
         }
 
-        // By genre, then by decade inside each genre
+        // By genre, then by any narrower genre Apple files enough of these albums under
+        let broad = Set(charts.map { AlbumMatcher.normalize($0.genre) } + ["music"])
+        var placed = Set<String>()
         for chart in charts {
             let before = crates.count
             add("genre-\(chart.genre)", chart.genre, "Most played now", .genre, section: chart.genre, atLeast: 10, chart.albums)
             guard crates.count > before else { continue }
-            let decades = Dictionary(grouping: chart.albums) { $0.album.year / 10 * 10 }
-            for decade in decades.keys.sorted(by: >) {
-                add("genre-\(chart.genre)-\(decade)", "\(decade)s", chart.genre, .genre, section: chart.genre, atLeast: 8,
-                    decades[decade] ?? [])
+            let narrow = Set(chart.albums.flatMap(\.genres)).filter { !broad.contains(AlbumMatcher.normalize($0)) }
+            for genre in narrow.sorted() where !placed.contains(genre) {
+                let albums = chart.albums.filter { $0.genres.contains(genre) }
+                guard albums.count >= 10 else { continue }
+                placed.insert(genre)
+                add("genre-\(chart.genre)-\(genre)", genre, "Most played now", .genre, section: chart.genre, atLeast: 10, albums)
             }
         }
 
@@ -150,7 +151,7 @@ enum Stocking {
         return PoolAlbum(album: CrateAlbum(id: item.id, title: a.name, artist: a.artistName, year: year,
                                            artwork: a.artwork?.url, color: a.artwork?.bgColor,
                                            tracks: a.trackCount),
-                         released: padded, isCompilation: a.isCompilation ?? false)
+                         released: padded, isCompilation: a.isCompilation ?? false, genres: a.genreNames ?? [])
     }
 
     /// Four tracks is enough: "A Love Supreme" has four.

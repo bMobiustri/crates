@@ -6,8 +6,20 @@ struct HeardRecord: Codable, Equatable, Sendable {
     /// Album name, then artist, then track names. Artists stay separate because a track's artist
     /// can read "OutKast feat. Raekwon" on an album by OutKast.
     private(set) var plays: [String: [String: Set<String>]] = [:]
-    /// Albums marked by hand, which beats counting.
+    /// Albums Apple says are played a lot. It doesn't say which tracks.
+    private(set) var favorites: Set<String> = []
+    /// Albums marked by hand, which beats everything else.
     private(set) var marks: [String: Bool] = [:]
+
+    init() {}
+
+    /// Reads records saved before there were favorites, too.
+    init(from decoder: Decoder) throws {
+        let box = try decoder.container(keyedBy: CodingKeys.self)
+        plays = try box.decodeIfPresent([String: [String: Set<String>]].self, forKey: .plays) ?? [:]
+        favorites = try box.decodeIfPresent(Set<String>.self, forKey: .favorites) ?? []
+        marks = try box.decodeIfPresent([String: Bool].self, forKey: .marks) ?? [:]
+    }
 
     mutating func add(_ list: [Play]) {
         for play in list {
@@ -15,12 +27,18 @@ struct HeardRecord: Codable, Equatable, Sendable {
         }
     }
 
+    mutating func addFavorites(_ albums: [Play]) {
+        for album in albums { favorites.insert(Self.albumKey(album.album, album.artist)) }
+    }
+
     mutating func mark(_ album: CrateAlbum, heard: Bool) {
         marks[Stocking.sameAlbumKey(album)] = heard
     }
 
     func isHeard(_ album: CrateAlbum) -> Bool {
-        if !marks.isEmpty, let mark = marks[Stocking.sameAlbumKey(album)] { return mark }
+        let name = Self.albumKey(album.title, album.artist)
+        if let mark = marks[name] { return mark }
+        if favorites.contains(name) { return true }
         guard let total = album.tracks, total > 0, let byArtist = plays[Self.key(album.title)] else { return false }
         let artist = AlbumMatcher.normalize(album.artist)
         let heard = byArtist
@@ -28,6 +46,8 @@ struct HeardRecord: Codable, Equatable, Sendable {
             .reduce(into: Set<String>()) { $0.formUnion($1.value) }
         return Double(heard.count) / Double(total) > 0.5
     }
+
+    private static func albumKey(_ title: String, _ artist: String) -> String { key(title) + "|" + AlbumMatcher.normalize(artist) }
 
     /// "Rosa Parks (feat. Raekwon)" and "Rosa Parks" are the same track; so are editions of an album.
     private static func key(_ name: String) -> String { AlbumMatcher.normalize(AlbumMatcher.withoutBrackets(name)) }
@@ -38,14 +58,14 @@ struct HeardRecord: Codable, Equatable, Sendable {
 @Observable
 final class HeardStore {
     private(set) var record = HeardRecord()
-    /// True once Apple Music's plays have been added since the app opened.
-    private(set) var isUpToDate = false
 
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
     @ObservationIgnored private var libraryRead = Date.distantPast
     @ObservationIgnored private var isRefreshing = false
     @ObservationIgnored private var saving: Task<Void, Never>?
+    /// Comparing names is too slow to repeat for every cover on every redraw.
+    @ObservationIgnored private var answers: [String: Bool] = [:]
 
     init(source: any AlbumSource, remembers: Bool) {
         self.source = source
@@ -65,8 +85,17 @@ final class HeardStore {
             let fromLibrary = await Task.detached { var record = HeardRecord(); record.add(plays); return record }.value
             libraryRead = .now
             change { $0.merge(fromLibrary) }
+            let favorites = await source.favoriteAlbums()
+            change { $0.addFavorites(favorites) }
         }
-        isUpToDate = true
+    }
+
+    func isHeard(_ album: CrateAlbum) -> Bool {
+        let record = record // Read first, so screens hear about changes even when the answer is remembered.
+        if let answer = answers[album.id] { return answer }
+        let answer = record.isHeard(album)
+        answers[album.id] = answer
+        return answer
     }
 
     func add(_ plays: [Play]) { change { $0.add(plays) } }
@@ -78,6 +107,7 @@ final class HeardStore {
         edit(&next)
         guard next != record else { return }
         record = next
+        answers = [:]
         save()
     }
 
@@ -98,6 +128,7 @@ extension HeardRecord {
         for (album, artists) in other.plays {
             plays[album, default: [:]].merge(artists) { $0.union($1) }
         }
+        favorites.formUnion(other.favorites)
         marks.merge(other.marks) { mine, _ in mine }
     }
 }

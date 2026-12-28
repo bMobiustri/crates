@@ -25,7 +25,7 @@ struct RootView: View {
                             case .recipe(let id):
                                 if let store = model.shelf.store(id) { RecipeCrateView(store: store) }
                             case .crate(let crate):
-                                CrateView(id: crate.id, name: crate.fullName, detail: crate.fullDetail, albums: crate.albums)
+                                CrateView(id: crate.id, name: crate.name, detail: crate.detail, albums: crate.albums)
                             }
                         }
                         .navigationDestination(for: CrateAlbum.self) { AlbumView(album: $0) }

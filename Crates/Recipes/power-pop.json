@@ -1,0 +1,29 @@
+{
+  "id": "power-pop",
+  "order": 117,
+  "genre": "Rock",
+  "name": "Power Pop",
+  "detail": "Hooks with volume",
+  "albums": [
+    {"artist": "Badfinger", "title": "Straight Up", "year": 1971},
+    {"artist": "Big Star", "title": "#1 Record", "year": 1972},
+    {"artist": "Raspberries", "title": "Raspberries", "year": 1972},
+    {"artist": "Todd Rundgren", "title": "Something/Anything?", "year": 1972},
+    {"artist": "Big Star", "title": "Radio City", "year": 1974},
+    {"artist": "The Flamin' Groovies", "title": "Shake Some Action", "year": 1976, "aliases": ["Flamin' Groovies"]},
+    {"artist": "Dwight Twilley Band", "title": "Sincerely", "year": 1976, "aliases": ["Dwight Twilley"]},
+    {"artist": "Cheap Trick", "title": "In Color", "year": 1977},
+    {"artist": "Shoes", "title": "Black Vinyl Shoes", "year": 1977},
+    {"artist": "Cheap Trick", "title": "Heaven Tonight", "year": 1978},
+    {"artist": "Nick Lowe", "title": "Labour of Lust", "year": 1979},
+    {"artist": "The Knack", "title": "Get the Knack", "year": 1979},
+    {"artist": "The Records", "title": "The Records", "year": 1979},
+    {"artist": "Matthew Sweet", "title": "Girlfriend", "year": 1991},
+    {"artist": "The Posies", "title": "Frosting on the Beater", "year": 1993},
+    {"artist": "Jellyfish", "title": "Spilt Milk", "year": 1993},
+    {"artist": "Sloan", "title": "One Chord to Another", "year": 1996},
+    {"artist": "Fountains of Wayne", "title": "Utopia Parkway", "year": 1999},
+    {"artist": "The New Pornographers", "title": "Mass Romantic", "year": 2000},
+    {"artist": "Fountains of Wayne", "title": "Welcome Interstate Managers", "year": 2003}
+  ]
+}

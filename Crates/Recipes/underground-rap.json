@@ -1,0 +1,30 @@
+{
+  "id": "underground-rap",
+  "order": 123,
+  "genre": "Hip-Hop/Rap",
+  "name": "Abstract Rap",
+  "detail": "The left field, 1997 on",
+  "albums": [
+    {"artist": "Dr. Octagon", "title": "Dr. Octagonecologyst", "year": 1996},
+    {"artist": "Company Flow", "title": "Funcrusher Plus", "year": 1997},
+    {"artist": "MF DOOM", "title": "Operation: Doomsday", "year": 1999},
+    {"artist": "Deltron 3030", "title": "Deltron 3030", "year": 2000},
+    {"artist": "Aesop Rock", "title": "Labor Days", "year": 2001},
+    {"artist": "Cannibal Ox", "title": "The Cold Vein", "year": 2001},
+    {"artist": "cLOUDDEAD", "title": "cLOUDDEAD", "year": 2001},
+    {"artist": "El-P", "title": "Fantastic Damage", "year": 2002},
+    {"artist": "El-P", "title": "I'll Sleep When You're Dead", "year": 2007},
+    {"artist": "Earl Sweatshirt", "title": "I Don't Like Shit, I Don't Go Outside", "year": 2015},
+    {"artist": "Aesop Rock", "title": "The Impossible Kid", "year": 2016},
+    {"artist": "Ka", "title": "Honor Killed the Samurai", "year": 2016},
+    {"artist": "Open Mike Eagle", "title": "Brick Body Kids Still Daydream", "year": 2017},
+    {"artist": "Earl Sweatshirt", "title": "Some Rap Songs", "year": 2018},
+    {"artist": "Quelle Chris", "title": "Everything's Fine", "year": 2018},
+    {"artist": "billy woods", "title": "Hiding Places", "year": 2019},
+    {"artist": "MIKE", "title": "Tears of Joy", "year": 2019},
+    {"artist": "Armand Hammer", "title": "Shrines", "year": 2020},
+    {"artist": "Navy Blue", "title": "Song of Sage: Post Panic!", "year": 2020},
+    {"artist": "Mach-Hommy", "title": "Pray for Haiti", "year": 2021},
+    {"artist": "billy woods", "title": "Maps", "year": 2023}
+  ]
+}

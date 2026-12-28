@@ -1,0 +1,29 @@
+{
+  "id": "dub-techno",
+  "order": 129,
+  "genre": "Electronic",
+  "name": "Dub and Minimal Techno",
+  "detail": "Space, hiss and pulse",
+  "albums": [
+    {"artist": "Robert Hood", "title": "Minimal Nation", "year": 1994},
+    {"artist": "Basic Channel", "title": "BCD", "year": 1995},
+    {"artist": "Porter Ricks", "title": "Biokinetics", "year": 1996},
+    {"artist": "Monolake", "title": "Hongkong", "year": 1997},
+    {"artist": "Pole", "title": "1", "year": 1998},
+    {"artist": "Pole", "title": "2", "year": 1999},
+    {"artist": "GAS", "title": "Königsforst", "year": 1999},
+    {"artist": "Vladislav Delay", "title": "Multila", "year": 2000},
+    {"artist": "Luomo", "title": "Vocalcity", "year": 2000},
+    {"artist": "Vladislav Delay", "title": "Anima", "year": 2001},
+    {"artist": "Jan Jelinek", "title": "Loop-Finding-Jazz-Records", "year": 2001},
+    {"artist": "Ricardo Villalobos", "title": "Alcachofa", "year": 2003},
+    {"artist": "Echospace", "title": "The Coldest Season", "year": 2007, "aliases": ["Deepchord"]},
+    {"artist": "Rod Modell", "title": "Incense & Black Light", "year": 2007},
+    {"artist": "The Field", "title": "From Here We Go Sublime", "year": 2007},
+    {"artist": "Shackleton", "title": "Three EPs", "year": 2009},
+    {"artist": "Yagya", "title": "Rigning", "year": 2009},
+    {"artist": "Deepchord", "title": "Hash-Bar Loops", "year": 2011, "aliases": ["DeepChord"]},
+    {"artist": "Andy Stott", "title": "Luxury Problems", "year": 2012},
+    {"artist": "Villalobos", "title": "Dependent and Happy", "year": 2012, "aliases": ["Ricardo Villalobos"]}
+  ]
+}

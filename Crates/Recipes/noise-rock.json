@@ -1,0 +1,29 @@
+{
+  "id": "noise-rock",
+  "order": 106,
+  "genre": "Alternative",
+  "name": "Noise Rock",
+  "detail": "Loud, warped, wonderful",
+  "albums": [
+    {"artist": "Swans", "title": "Filth", "year": 1983},
+    {"artist": "Big Black", "title": "Atomizer", "year": 1986},
+    {"artist": "Sonic Youth", "title": "Sister", "year": 1987},
+    {"artist": "Big Black", "title": "Songs About Fucking", "year": 1987},
+    {"artist": "Butthole Surfers", "title": "Locust Abortion Technician", "year": 1987},
+    {"artist": "Sonic Youth", "title": "Daydream Nation", "year": 1988},
+    {"artist": "The Jesus Lizard", "title": "Goat", "year": 1991},
+    {"artist": "Scratch Acid", "title": "The Greatest Gift", "year": 1991},
+    {"artist": "The Jesus Lizard", "title": "Liar", "year": 1992},
+    {"artist": "Helmet", "title": "Meantime", "year": 1992},
+    {"artist": "Shellac", "title": "At Action Park", "year": 1994},
+    {"artist": "Drive Like Jehu", "title": "Yank Crime", "year": 1994},
+    {"artist": "Unsane", "title": "Scattered, Smothered & Covered", "year": 1995},
+    {"artist": "Boredoms", "title": "Super æ", "year": 1998, "aliases": ["Boredoms"]},
+    {"artist": "Lightning Bolt", "title": "Wonderful Rainbow", "year": 2003},
+    {"artist": "METZ", "title": "METZ", "year": 2012},
+    {"artist": "Swans", "title": "To Be Kind", "year": 2014},
+    {"artist": "Gilla Band", "title": "Holding Hands with Jamie", "year": 2015, "aliases": ["Girl Band"]},
+    {"artist": "Daughters", "title": "You Won't Get What You Want", "year": 2018},
+    {"artist": "Chat Pile", "title": "God's Country", "year": 2022}
+  ]
+}

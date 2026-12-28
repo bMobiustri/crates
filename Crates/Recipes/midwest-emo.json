@@ -1,0 +1,29 @@
+{
+  "id": "midwest-emo",
+  "order": 103,
+  "genre": "Alternative",
+  "name": "Midwest Emo",
+  "detail": "First wave to revival",
+  "albums": [
+    {"artist": "Rites of Spring", "title": "Rites of Spring", "year": 1985},
+    {"artist": "Sunny Day Real Estate", "title": "Diary", "year": 1994},
+    {"artist": "Texas Is the Reason", "title": "Do You Know Who You Are?", "year": 1996},
+    {"artist": "Christie Front Drive", "title": "Christie Front Drive", "year": 1996},
+    {"artist": "Mineral", "title": "The Power of Failing", "year": 1997},
+    {"artist": "The Promise Ring", "title": "Nothing Feels Good", "year": 1997},
+    {"artist": "Cap'n Jazz", "title": "Analphabetapolothology", "year": 1998},
+    {"artist": "Mineral", "title": "EndSerenading", "year": 1998},
+    {"artist": "Braid", "title": "Frame & Canvas", "year": 1998},
+    {"artist": "Jets to Brazil", "title": "Orange Rhyming Dictionary", "year": 1998},
+    {"artist": "American Football", "title": "American Football", "year": 1999},
+    {"artist": "Jimmy Eat World", "title": "Clarity", "year": 1999},
+    {"artist": "The Get Up Kids", "title": "Something to Write Home About", "year": 1999},
+    {"artist": "Rainer Maria", "title": "Look Now Look Again", "year": 1999},
+    {"artist": "Algernon Cadwallader", "title": "Some Kind of Cadwallader", "year": 2008},
+    {"artist": "Snowing", "title": "I Could Do Whatever I Wanted If I Wanted", "year": 2010},
+    {"artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die", "title": "Whenever, If Ever", "year": 2013},
+    {"artist": "Foxing", "title": "The Albatross", "year": 2013},
+    {"artist": "Modern Baseball", "title": "You're Gonna Miss It All", "year": 2014},
+    {"artist": "The Hotelier", "title": "Home, Like Noplace Is There", "year": 2014}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "math-rock",
+  "order": 114,
+  "genre": "Rock",
+  "name": "Math Rock",
+  "detail": "Odd meters and tangled guitars",
+  "albums": [
+    {"artist": "Polvo", "title": "Exploded Drawing", "year": 1996},
+    {"artist": "Chavez", "title": "Ride the Fader", "year": 1996},
+    {"artist": "Don Caballero", "title": "What Burns Never Returns", "year": 1998},
+    {"artist": "Don Caballero", "title": "American Don", "year": 2000},
+    {"artist": "Hella", "title": "Hold Your Horse Is", "year": 2002},
+    {"artist": "Hella", "title": "Church Gone Wild / Chirpin Hard", "year": 2005},
+    {"artist": "toe", "title": "the book about my idle plot on a vague anxiety", "year": 2005},
+    {"artist": "Battles", "title": "Mirrored", "year": 2007},
+    {"artist": "Giraffes? Giraffes!", "title": "More Skin with Milk-Mouth", "year": 2007},
+    {"artist": "LITE", "title": "Phantasia", "year": 2008},
+    {"artist": "TTNG", "title": "Animals", "year": 2008},
+    {"artist": "Maps & Atlases", "title": "Perch Patchwork", "year": 2010},
+    {"artist": "Clever Girl", "title": "No Drum and Bass in the Jazz Room", "year": 2010},
+    {"artist": "Three Trapped Tigers", "title": "Route One or Die", "year": 2011},
+    {"artist": "And So I Watch You from Afar", "title": "Gangs", "year": 2011},
+    {"artist": "Tera Melos", "title": "X'ed Out", "year": 2013},
+    {"artist": "Tricot", "title": "T H E", "year": 2013},
+    {"artist": "Adebisi Shank", "title": "This Is the Third Album of a Band Called Adebisi Shank", "year": 2014},
+    {"artist": "Black Midi", "title": "Schlagenheim", "year": 2019, "aliases": ["black midi"]}
+  ]
+}

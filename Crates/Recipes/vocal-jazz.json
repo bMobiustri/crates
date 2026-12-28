@@ -1,0 +1,30 @@
+{
+  "id": "vocal-jazz",
+  "order": 131,
+  "genre": "Jazz",
+  "name": "Vocal Jazz",
+  "detail": "The great singers",
+  "albums": [
+    {"artist": "Sarah Vaughan", "title": "Sarah Vaughan with Clifford Brown", "year": 1955},
+    {"artist": "Helen Merrill", "title": "Helen Merrill", "year": 1955},
+    {"artist": "Ella Fitzgerald", "title": "Ella Fitzgerald Sings the Cole Porter Song Book", "year": 1956},
+    {"artist": "Ella Fitzgerald & Louis Armstrong", "title": "Ella and Louis", "year": 1956, "aliases": ["Ella Fitzgerald", "Louis Armstrong"]},
+    {"artist": "Billie Holiday", "title": "Songs for Distingué Lovers", "year": 1957},
+    {"artist": "Anita O'Day", "title": "Anita Sings the Most", "year": 1957},
+    {"artist": "Blossom Dearie", "title": "Blossom Dearie", "year": 1957},
+    {"artist": "Nina Simone", "title": "Little Girl Blue", "year": 1959},
+    {"artist": "Dinah Washington", "title": "What a Diff'rence a Day Makes!", "year": 1959},
+    {"artist": "Abbey Lincoln", "title": "Abbey Is Blue", "year": 1959},
+    {"artist": "Johnny Hartman", "title": "I Just Dropped By to Say Hello", "year": 1964},
+    {"artist": "Nina Simone", "title": "Wild Is the Wind", "year": 1966},
+    {"artist": "Carmen McRae", "title": "The Great American Songbook", "year": 1972},
+    {"artist": "Betty Carter", "title": "The Audience with Betty Carter", "year": 1980},
+    {"artist": "Sarah Vaughan", "title": "Crazy and Mixed Up", "year": 1982},
+    {"artist": "Shirley Horn", "title": "Here's to Life", "year": 1992},
+    {"artist": "Cassandra Wilson", "title": "Blue Light 'til Dawn", "year": 1993},
+    {"artist": "Gregory Porter", "title": "Liquid Spirit", "year": 2013},
+    {"artist": "Cécile McLorin Salvant", "title": "WomanChild", "year": 2013},
+    {"artist": "Cécile McLorin Salvant", "title": "The Window", "year": 2018},
+    {"artist": "Samara Joy", "title": "Linger Awhile", "year": 2022}
+  ]
+}

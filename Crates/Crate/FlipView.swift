@@ -23,6 +23,8 @@ struct FlipView: View {
             }
         }
         .sensoryFeedback(.selection, trigger: index)
+        // Marking the last record as heard can take it out of the bin.
+        .onChange(of: albums.count) { _, count in index = min(index, max(0, count - 1)) }
         .navigationDestination(item: $opened) { AlbumView(album: $0) }
         .task(id: index) {
             CoverStore.shared.prefetch(albums.dropFirst(index).prefix(4), size: .hero)
@@ -66,20 +68,26 @@ struct FlipView: View {
 
     private var front: some View {
         VStack(spacing: 16) {
-            Button { opened = current } label: {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(current.title).font(Theme.font(21, .title3)).lineLimit(2)
-                    Text("\(current.artist), \(String(current.year))")
-                        .font(Theme.font(16, .callout)).foregroundStyle(Theme.muted).lineLimit(1)
+            HStack(spacing: 0) {
+                Button { opened = current } label: {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(current.title).font(Theme.font(21, .title3)).lineLimit(2)
+                        Text("\(current.artist), \(String(current.year))")
+                            .font(Theme.font(16, .callout)).foregroundStyle(Theme.muted).lineLimit(1)
+                    }
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, minHeight: 58, alignment: .leading)
+                    .padding(.leading, 16)
+                    .padding(.vertical, 10)
+                    .contentShape(.rect)
                 }
-                .multilineTextAlignment(.leading)
-                .frame(maxWidth: .infinity, minHeight: 58, alignment: .leading)
-                .padding(.horizontal, 16)
-                .padding(.vertical, 10)
-                .background(Theme.paper, in: .rect(cornerRadius: 2))
+                .buttonStyle(.plain)
+                .accessibilityHint("Opens the album")
+                HeardButton(album: current)
+                    .labelStyle(StackedLabel())
+                    .buttonStyle(.plain)
             }
-            .buttonStyle(.plain)
-            .accessibilityHint("Opens the album")
+            .background(Theme.paper, in: .rect(cornerRadius: 2))
 
             HStack(spacing: 12) {
                 step("Previous album", "chevron.left", by: -1).disabled(index == 0)
@@ -122,6 +130,19 @@ struct FlipView: View {
             index = min(max(index + amount, 0), albums.count - 1)
             drag = 0
         }
+    }
+}
+
+/// The icon over a small word, for tight spots.
+private struct StackedLabel: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        VStack(spacing: 3) {
+            configuration.icon.font(.system(size: 22)).foregroundStyle(Theme.accent)
+            configuration.title.font(Theme.font(12, .caption)).foregroundStyle(Theme.muted)
+        }
+        .frame(width: 66)
+        .frame(minHeight: 58)
+        .contentShape(.rect)
     }
 }
 

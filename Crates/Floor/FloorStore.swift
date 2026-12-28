@@ -15,7 +15,7 @@ final class FloorStore {
     @ObservationIgnored private var stocked: Date?
     @ObservationIgnored private let source: any AlbumSource
     @ObservationIgnored private let file: URL?
-    private static let version = 2
+    private static let version = 3
     private static let refreshAfter: TimeInterval = 12 * 60 * 60
 
     init(source: any AlbumSource, remembers: Bool) {
@@ -25,7 +25,8 @@ final class FloorStore {
            let saved = try? JSONDecoder().decode(Saved.self, from: data), saved.version <= Self.version {
             // An older copy is still good to look at while it's replaced.
             if saved.version == Self.version { stocked = saved.stocked }
-            show(saved.crates)
+            // Genres used to be split into decades.
+            show(saved.version < 3 ? saved.crates.filter { $0.aisle != .genre || $0.name == $0.section } : saved.crates)
         }
     }
 

@@ -1,0 +1,29 @@
+{
+  "id": "drum-and-bass",
+  "order": 127,
+  "genre": "Electronic",
+  "name": "Drum and Bass",
+  "detail": "Jungle to liquid",
+  "albums": [
+    {"artist": "Goldie", "title": "Timeless", "year": 1995},
+    {"artist": "A Guy Called Gerald", "title": "Black Secret Technology", "year": 1995},
+    {"artist": "Omni Trio", "title": "The Deepest Cut", "year": 1995},
+    {"artist": "Alex Reece", "title": "So Far", "year": 1996},
+    {"artist": "Omni Trio", "title": "The Haunted Science", "year": 1996},
+    {"artist": "Squarepusher", "title": "Feed Me Weird Things", "year": 1996},
+    {"artist": "Plug", "title": "Drum 'n' Bass for Papa", "year": 1996},
+    {"artist": "Photek", "title": "Modus Operandi", "year": 1997},
+    {"artist": "Roni Size", "title": "New Forms", "year": 1997, "aliases": ["Roni Size & Reprazent"]},
+    {"artist": "Adam F", "title": "Colours", "year": 1997},
+    {"artist": "4hero", "title": "Two Pages", "year": 1998},
+    {"artist": "LTJ Bukem", "title": "Journey Inwards", "year": 2000},
+    {"artist": "High Contrast", "title": "True Colours", "year": 2002},
+    {"artist": "High Contrast", "title": "High Society", "year": 2004},
+    {"artist": "Pendulum", "title": "Hold Your Colour", "year": 2005},
+    {"artist": "Calibre", "title": "Second Sun", "year": 2005},
+    {"artist": "Commix", "title": "Call to Mind", "year": 2007},
+    {"artist": "dBridge", "title": "The Gemini Principle", "year": 2008},
+    {"artist": "Calibre", "title": "Even If...", "year": 2010},
+    {"artist": "Nia Archives", "title": "Silence Is Loud", "year": 2024}
+  ]
+}

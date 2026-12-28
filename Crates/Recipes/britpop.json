@@ -1,0 +1,30 @@
+{
+  "id": "britpop",
+  "order": 101,
+  "genre": "Alternative",
+  "name": "Britpop",
+  "detail": "1993–1997",
+  "albums": [
+    {"artist": "Suede", "title": "Suede", "year": 1993},
+    {"artist": "Blur", "title": "Modern Life Is Rubbish", "year": 1993},
+    {"artist": "The Boo Radleys", "title": "Giant Steps", "year": 1993},
+    {"artist": "Suede", "title": "Dog Man Star", "year": 1994},
+    {"artist": "Blur", "title": "Parklife", "year": 1994},
+    {"artist": "Oasis", "title": "Definitely Maybe", "year": 1994},
+    {"artist": "Pulp", "title": "His 'n' Hers", "year": 1994},
+    {"artist": "Oasis", "title": "(What's the Story) Morning Glory?", "year": 1995},
+    {"artist": "Pulp", "title": "Different Class", "year": 1995},
+    {"artist": "Elastica", "title": "Elastica", "year": 1995},
+    {"artist": "Supergrass", "title": "I Should Coco", "year": 1995},
+    {"artist": "Echobelly", "title": "On", "year": 1995},
+    {"artist": "Gene", "title": "Olympian", "year": 1995},
+    {"artist": "Ash", "title": "1977", "year": 1996},
+    {"artist": "Sleeper", "title": "The It Girl", "year": 1996},
+    {"artist": "Manic Street Preachers", "title": "Everything Must Go", "year": 1996},
+    {"artist": "Ocean Colour Scene", "title": "Moseley Shoals", "year": 1996},
+    {"artist": "Super Furry Animals", "title": "Fuzzy Logic", "year": 1996},
+    {"artist": "Supergrass", "title": "In It for the Money", "year": 1997},
+    {"artist": "The Charlatans", "title": "Tellin' Stories", "year": 1997},
+    {"artist": "The Verve", "title": "Urban Hymns", "year": 1997}
+  ]
+}

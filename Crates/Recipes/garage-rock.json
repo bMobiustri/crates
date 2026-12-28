@@ -1,0 +1,30 @@
+{
+  "id": "garage-rock",
+  "order": 109,
+  "genre": "Rock",
+  "name": "Garage Rock",
+  "detail": "1965 and its revivals",
+  "albums": [
+    {"artist": "The Sonics", "title": "Here Are the Sonics!!!", "year": 1965},
+    {"artist": "The Sonics", "title": "Boom", "year": 1966},
+    {"artist": "The Seeds", "title": "The Seeds", "year": 1966},
+    {"artist": "The Troggs", "title": "From Nowhere", "year": 1966},
+    {"artist": "The Monks", "title": "Black Monk Time", "year": 1966},
+    {"artist": "The Stooges", "title": "The Stooges", "year": 1969},
+    {"artist": "The Stooges", "title": "Fun House", "year": 1970},
+    {"artist": "MC5", "title": "Back in the USA", "year": 1970},
+    {"artist": "The Gories", "title": "I Know You Fine, but How You Doin'", "year": 1990},
+    {"artist": "The Hives", "title": "Veni Vidi Vicious", "year": 2000},
+    {"artist": "The White Stripes", "title": "De Stijl", "year": 2000},
+    {"artist": "The Dirtbombs", "title": "Ultraglide in Black", "year": 2001},
+    {"artist": "The Detroit Cobras", "title": "Life, Love and Leaving", "year": 2001},
+    {"artist": "The White Stripes", "title": "Elephant", "year": 2003},
+    {"artist": "The Black Keys", "title": "Rubber Factory", "year": 2004},
+    {"artist": "Jay Reatard", "title": "Blood Visions", "year": 2006},
+    {"artist": "Black Lips", "title": "Good Bad Not Evil", "year": 2007},
+    {"artist": "Thee Oh Sees", "title": "Carrion Crawler/The Dream", "year": 2011, "aliases": ["Osees"]},
+    {"artist": "Ty Segall", "title": "Slaughterhouse", "year": 2012},
+    {"artist": "Parquet Courts", "title": "Light Up Gold", "year": 2012},
+    {"artist": "Ty Segall", "title": "Manipulator", "year": 2014}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "glam-rock",
+  "order": 110,
+  "genre": "Rock",
+  "name": "Glam Rock",
+  "detail": "1970–1975",
+  "albums": [
+    {"artist": "T. Rex", "title": "Electric Warrior", "year": 1971},
+    {"artist": "David Bowie", "title": "Hunky Dory", "year": 1971},
+    {"artist": "Alice Cooper", "title": "Killer", "year": 1971},
+    {"artist": "T. Rex", "title": "The Slider", "year": 1972},
+    {"artist": "David Bowie", "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars", "year": 1972},
+    {"artist": "Mott the Hoople", "title": "All the Young Dudes", "year": 1972},
+    {"artist": "Lou Reed", "title": "Transformer", "year": 1972},
+    {"artist": "Slade", "title": "Slayed?", "year": 1972},
+    {"artist": "David Bowie", "title": "Aladdin Sane", "year": 1973},
+    {"artist": "Roxy Music", "title": "For Your Pleasure", "year": 1973},
+    {"artist": "Roxy Music", "title": "Stranded", "year": 1973},
+    {"artist": "Mott the Hoople", "title": "Mott", "year": 1973},
+    {"artist": "Iggy & The Stooges", "title": "Raw Power", "year": 1973, "aliases": ["The Stooges"]},
+    {"artist": "Alice Cooper", "title": "Billion Dollar Babies", "year": 1973},
+    {"artist": "Suzi Quatro", "title": "Suzi Quatro", "year": 1973},
+    {"artist": "Jobriath", "title": "Jobriath", "year": 1973},
+    {"artist": "Sweet", "title": "Desolation Boulevard", "year": 1974},
+    {"artist": "Brian Eno", "title": "Here Come the Warm Jets", "year": 1974},
+    {"artist": "Sparks", "title": "Kimono My House", "year": 1974},
+    {"artist": "Queen", "title": "Sheer Heart Attack", "year": 1974},
+    {"artist": "Cockney Rebel", "title": "The Psychomodo", "year": 1974, "aliases": ["Steve Harley"]}
+  ]
+}

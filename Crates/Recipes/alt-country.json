@@ -1,0 +1,30 @@
+{
+  "id": "alt-country",
+  "order": 137,
+  "genre": "Country",
+  "name": "Alt-Country",
+  "detail": "No Depression and after",
+  "albums": [
+    {"artist": "Lucinda Williams", "title": "Lucinda Williams", "year": 1988},
+    {"artist": "Uncle Tupelo", "title": "No Depression", "year": 1990},
+    {"artist": "The Jayhawks", "title": "Hollywood Town Hall", "year": 1992},
+    {"artist": "Uncle Tupelo", "title": "Anodyne", "year": 1993},
+    {"artist": "Son Volt", "title": "Trace", "year": 1995},
+    {"artist": "The Jayhawks", "title": "Tomorrow the Green Grass", "year": 1995},
+    {"artist": "Freakwater", "title": "Old Paint", "year": 1995},
+    {"artist": "Wilco", "title": "Being There", "year": 1996},
+    {"artist": "Steve Earle", "title": "I Feel Alright", "year": 1996},
+    {"artist": "Whiskeytown", "title": "Strangers Almanac", "year": 1997},
+    {"artist": "Old 97's", "title": "Too Far to Care", "year": 1997},
+    {"artist": "Ryan Adams", "title": "Heartbreaker", "year": 2000},
+    {"artist": "Neko Case", "title": "Blacklisted", "year": 2002},
+    {"artist": "Drive-By Truckers", "title": "Decoration Day", "year": 2003},
+    {"artist": "Songs: Ohia", "title": "The Magnolia Electric Co.", "year": 2003, "aliases": ["Magnolia Electric Co."]},
+    {"artist": "Drive-By Truckers", "title": "The Dirty South", "year": 2004},
+    {"artist": "Neko Case", "title": "Fox Confessor Brings the Flood", "year": 2006},
+    {"artist": "Jason Isbell", "title": "Southeastern", "year": 2013},
+    {"artist": "Sturgill Simpson", "title": "Metamodern Sounds in Country Music", "year": 2014},
+    {"artist": "Margo Price", "title": "Midwest Farmer's Daughter", "year": 2016},
+    {"artist": "Plains", "title": "I Walked with You a Ways", "year": 2022}
+  ]
+}

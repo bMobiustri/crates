@@ -1,0 +1,30 @@
+{
+  "id": "folk-revival",
+  "order": 147,
+  "genre": "Singer/Songwriter",
+  "name": "Folk Revival",
+  "detail": "1956–1971",
+  "albums": [
+    {"artist": "Odetta", "title": "Odetta Sings Ballads and Blues", "year": 1956},
+    {"artist": "Joan Baez", "title": "Joan Baez", "year": 1960},
+    {"artist": "Bob Dylan", "title": "The Freewheelin' Bob Dylan", "year": 1963},
+    {"artist": "Bob Dylan", "title": "The Times They Are A-Changin'", "year": 1964},
+    {"artist": "Dave Van Ronk", "title": "Inside Dave Van Ronk", "year": 1964},
+    {"artist": "Shirley Collins & Davy Graham", "title": "Folk Roots, New Routes", "year": 1964, "aliases": ["Shirley Collins"]},
+    {"artist": "Buffy Sainte-Marie", "title": "It's My Way!", "year": 1964},
+    {"artist": "Joan Baez", "title": "Farewell, Angelina", "year": 1965},
+    {"artist": "Phil Ochs", "title": "I Ain't Marching Anymore", "year": 1965},
+    {"artist": "Jackson C. Frank", "title": "Jackson C. Frank", "year": 1965},
+    {"artist": "Tim Hardin", "title": "Tim Hardin 1", "year": 1966},
+    {"artist": "Fred Neil", "title": "Fred Neil", "year": 1966},
+    {"artist": "Simon & Garfunkel", "title": "Parsley, Sage, Rosemary and Thyme", "year": 1966},
+    {"artist": "Gordon Lightfoot", "title": "Lightfoot!", "year": 1966},
+    {"artist": "Phil Ochs", "title": "Pleasures of the Harbor", "year": 1967},
+    {"artist": "Judy Collins", "title": "Wildflowers", "year": 1967},
+    {"artist": "Tim Buckley", "title": "Happy Sad", "year": 1969},
+    {"artist": "Pentangle", "title": "Basket of Light", "year": 1969},
+    {"artist": "Fairport Convention", "title": "Liege & Lief", "year": 1969},
+    {"artist": "Karen Dalton", "title": "It's So Hard to Tell Who's Going to Love You the Best", "year": 1969},
+    {"artist": "John Prine", "title": "John Prine", "year": 1971}
+  ]
+}

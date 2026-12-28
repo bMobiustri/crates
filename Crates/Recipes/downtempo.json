@@ -1,0 +1,30 @@
+{
+  "id": "downtempo",
+  "order": 128,
+  "genre": "Electronic",
+  "name": "Downtempo and Trip-Hop",
+  "detail": "Smoke and slow drums",
+  "albums": [
+    {"artist": "Portishead", "title": "Dummy", "year": 1994},
+    {"artist": "DJ Krush", "title": "Strictly Turntablized", "year": 1994},
+    {"artist": "Tricky", "title": "Maxinquaye", "year": 1995},
+    {"artist": "Morcheeba", "title": "Who Can You Trust?", "year": 1996},
+    {"artist": "Lamb", "title": "Lamb", "year": 1996},
+    {"artist": "Sneaker Pimps", "title": "Becoming X", "year": 1996},
+    {"artist": "Amon Tobin", "title": "Bricolage", "year": 1997},
+    {"artist": "Massive Attack", "title": "Mezzanine", "year": 1998},
+    {"artist": "Morcheeba", "title": "Big Calm", "year": 1998},
+    {"artist": "Kruder & Dorfmeister", "title": "The K&D Sessions", "year": 1998},
+    {"artist": "UNKLE", "title": "Psyence Fiction", "year": 1998},
+    {"artist": "Nightmares on Wax", "title": "Carboot Soul", "year": 1999},
+    {"artist": "The Cinematic Orchestra", "title": "Motion", "year": 1999},
+    {"artist": "Thievery Corporation", "title": "The Mirror Conspiracy", "year": 2000},
+    {"artist": "Amon Tobin", "title": "Supermodified", "year": 2000},
+    {"artist": "Zero 7", "title": "Simple Things", "year": 2001},
+    {"artist": "Röyksopp", "title": "Melody A.M.", "year": 2001},
+    {"artist": "Thievery Corporation", "title": "The Richest Man in Babylon", "year": 2002},
+    {"artist": "The Cinematic Orchestra", "title": "Every Day", "year": 2002},
+    {"artist": "Bonobo", "title": "Dial 'M' for Monkey", "year": 2003},
+    {"artist": "Bonobo", "title": "Black Sands", "year": 2010}
+  ]
+}

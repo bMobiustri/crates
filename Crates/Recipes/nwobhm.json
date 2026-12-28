@@ -1,0 +1,29 @@
+{
+  "id": "nwobhm",
+  "order": 121,
+  "genre": "Metal",
+  "name": "British Heavy Metal",
+  "detail": "1976–1984",
+  "albums": [
+    {"artist": "Judas Priest", "title": "Sad Wings of Destiny", "year": 1976},
+    {"artist": "Judas Priest", "title": "Stained Class", "year": 1978},
+    {"artist": "Motörhead", "title": "Overkill", "year": 1979},
+    {"artist": "Judas Priest", "title": "British Steel", "year": 1980},
+    {"artist": "Iron Maiden", "title": "Iron Maiden", "year": 1980},
+    {"artist": "Motörhead", "title": "Ace of Spades", "year": 1980},
+    {"artist": "Saxon", "title": "Wheels of Steel", "year": 1980},
+    {"artist": "Diamond Head", "title": "Lightning to the Nations", "year": 1980},
+    {"artist": "Angel Witch", "title": "Angel Witch", "year": 1980},
+    {"artist": "Iron Maiden", "title": "Killers", "year": 1981},
+    {"artist": "Saxon", "title": "Denim and Leather", "year": 1981},
+    {"artist": "Tygers of Pan Tang", "title": "Spellbound", "year": 1981},
+    {"artist": "Def Leppard", "title": "High 'n' Dry", "year": 1981},
+    {"artist": "Girlschool", "title": "Hit and Run", "year": 1981},
+    {"artist": "Judas Priest", "title": "Screaming for Vengeance", "year": 1982},
+    {"artist": "Iron Maiden", "title": "The Number of the Beast", "year": 1982},
+    {"artist": "Witchfinder General", "title": "Death Penalty", "year": 1982},
+    {"artist": "Raven", "title": "All for One", "year": 1983},
+    {"artist": "Satan", "title": "Court in the Act", "year": 1983},
+    {"artist": "Iron Maiden", "title": "Powerslave", "year": 1984}
+  ]
+}

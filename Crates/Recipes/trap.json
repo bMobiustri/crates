@@ -1,0 +1,29 @@
+{
+  "id": "trap",
+  "order": 124,
+  "genre": "Hip-Hop/Rap",
+  "name": "Trap",
+  "detail": "2003–2020",
+  "albums": [
+    {"artist": "T.I.", "title": "Trap Muzik", "year": 2003},
+    {"artist": "Young Jeezy", "title": "Let's Get It: Thug Motivation 101", "year": 2005, "aliases": ["Jeezy"]},
+    {"artist": "Gucci Mane", "title": "The State vs. Radric Davis", "year": 2009},
+    {"artist": "Waka Flocka Flame", "title": "Flockaveli", "year": 2010},
+    {"artist": "Rick Ross", "title": "Teflon Don", "year": 2010},
+    {"artist": "2 Chainz", "title": "Based on a T.R.U. Story", "year": 2012},
+    {"artist": "Future", "title": "DS2", "year": 2015},
+    {"artist": "Travis Scott", "title": "Rodeo", "year": 2015},
+    {"artist": "Young Thug", "title": "JEFFERY", "year": 2016},
+    {"artist": "Future", "title": "HNDRXX", "year": 2017},
+    {"artist": "Migos", "title": "Culture", "year": 2017},
+    {"artist": "Lil Uzi Vert", "title": "Luv Is Rage 2", "year": 2017},
+    {"artist": "Travis Scott", "title": "ASTROWORLD", "year": 2018},
+    {"artist": "21 Savage", "title": "i am > i was", "year": 2018},
+    {"artist": "Playboi Carti", "title": "Die Lit", "year": 2018},
+    {"artist": "Young Thug", "title": "So Much Fun", "year": 2019},
+    {"artist": "Gunna", "title": "Drip or Drown 2", "year": 2019},
+    {"artist": "21 Savage & Metro Boomin", "title": "Savage Mode II", "year": 2020, "aliases": ["21 Savage"]},
+    {"artist": "Playboi Carti", "title": "Whole Lotta Red", "year": 2020},
+    {"artist": "Lil Baby", "title": "My Turn", "year": 2020}
+  ]
+}

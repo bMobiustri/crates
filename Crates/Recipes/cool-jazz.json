@@ -1,0 +1,29 @@
+{
+  "id": "cool-jazz",
+  "order": 130,
+  "genre": "Jazz",
+  "name": "Cool Jazz",
+  "detail": "1950s California and beyond",
+  "albums": [
+    {"artist": "Dave Brubeck", "title": "Jazz at Oberlin", "year": 1953, "aliases": ["The Dave Brubeck Quartet"]},
+    {"artist": "Chet Baker", "title": "Chet Baker Sings", "year": 1954},
+    {"artist": "Modern Jazz Quartet", "title": "Django", "year": 1956, "aliases": ["The Modern Jazz Quartet"]},
+    {"artist": "Lennie Tristano", "title": "Lennie Tristano", "year": 1956},
+    {"artist": "Shorty Rogers", "title": "Martians Come Back!", "year": 1956},
+    {"artist": "Miles Davis", "title": "Birth of the Cool", "year": 1957},
+    {"artist": "Gerry Mulligan", "title": "Mulligan Meets Monk", "year": 1957},
+    {"artist": "Stan Getz", "title": "The Steamer", "year": 1957},
+    {"artist": "Art Pepper", "title": "Art Pepper Meets the Rhythm Section", "year": 1957},
+    {"artist": "Jimmy Giuffre", "title": "The Jimmy Giuffre 3", "year": 1957},
+    {"artist": "Dave Brubeck", "title": "Time Out", "year": 1959, "aliases": ["The Dave Brubeck Quartet"]},
+    {"artist": "Chet Baker", "title": "Chet", "year": 1959},
+    {"artist": "Art Pepper", "title": "Smack Up", "year": 1960},
+    {"artist": "Bill Evans", "title": "Portrait in Jazz", "year": 1960},
+    {"artist": "Stan Getz", "title": "Focus", "year": 1961},
+    {"artist": "Lee Konitz", "title": "Motion", "year": 1961},
+    {"artist": "Bill Evans & Jim Hall", "title": "Undercurrent", "year": 1962, "aliases": ["Bill Evans"]},
+    {"artist": "Gerry Mulligan", "title": "Night Lights", "year": 1963},
+    {"artist": "Paul Desmond", "title": "Take Ten", "year": 1963},
+    {"artist": "Jim Hall", "title": "Concierto", "year": 1975}
+  ]
+}
