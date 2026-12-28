@@ -1,0 +1,29 @@
+{
+  "id": "haunted-house",
+  "order": 155,
+  "aisle": "moods",
+  "name": "Haunted House",
+  "detail": "Beautiful and unwell",
+  "albums": [
+    {"artist": "Nico", "title": "The Marble Index", "year": 1968},
+    {"artist": "Diamanda Galás", "title": "The Litanies of Satan", "year": 1982},
+    {"artist": "Danielle Dax", "title": "Dark Adapted Eye", "year": 1988},
+    {"artist": "Scott Walker", "title": "Tilt", "year": 1995},
+    {"artist": "Nick Cave & The Bad Seeds", "title": "Murder Ballads", "year": 1996},
+    {"artist": "Coil", "title": "Musick to Play in the Dark", "year": 1999},
+    {"artist": "Broadcast", "title": "Tender Buttons", "year": 2005},
+    {"artist": "The Knife", "title": "Silent Shout", "year": 2006},
+    {"artist": "Burial", "title": "Untrue", "year": 2007},
+    {"artist": "Portishead", "title": "Third", "year": 2008},
+    {"artist": "Fever Ray", "title": "Fever Ray", "year": 2009},
+    {"artist": "The Caretaker", "title": "An Empty Bliss Beyond This World", "year": 2011},
+    {"artist": "Demdike Stare", "title": "Tryptych", "year": 2011},
+    {"artist": "Zola Jesus", "title": "Conatus", "year": 2011},
+    {"artist": "Timber Timbre", "title": "Creep On Creepin' On", "year": 2011},
+    {"artist": "Chelsea Wolfe", "title": "Pain Is Beauty", "year": 2013},
+    {"artist": "FKA twigs", "title": "LP1", "year": 2014},
+    {"artist": "Anna von Hausswolff", "title": "Dead Magic", "year": 2018},
+    {"artist": "Lingua Ignota", "title": "Caligula", "year": 2019},
+    {"artist": "Ethel Cain", "title": "Preacher's Daughter", "year": 2022}
+  ]
+}

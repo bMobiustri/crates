@@ -1,7 +1,7 @@
 {
   "id": "late-night",
   "order": 32,
-  "section": "Moods",
+  "aisle": "moods",
   "name": "After Midnight",
   "detail": "Quiet, slow and close",
   "albums": [

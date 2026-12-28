@@ -1,0 +1,30 @@
+{
+  "id": "cooking-dinner",
+  "order": 171,
+  "aisle": "activities",
+  "name": "Cooking Dinner",
+  "detail": "Onions on, wine open",
+  "albums": [
+    {"artist": "Ella Fitzgerald & Louis Armstrong", "title": "Ella and Louis", "year": 1956},
+    {"artist": "Booker T. & The M.G.'s", "title": "Green Onions", "year": 1962},
+    {"artist": "Aretha Franklin", "title": "I Never Loved a Man the Way I Love You", "year": 1967},
+    {"artist": "Dr. John", "title": "Dr. John's Gumbo", "year": 1972},
+    {"artist": "Fela Kuti", "title": "Expensive Shit", "year": 1975},
+    {"artist": "Hall & Oates", "title": "Voices", "year": 1980},
+    {"artist": "Paul Simon", "title": "Graceland", "year": 1986},
+    {"artist": "Cesária Évora", "title": "Miss Perfumado", "year": 1992},
+    {"artist": "Buena Vista Social Club", "title": "Buena Vista Social Club", "year": 1997},
+    {"artist": "Manu Chao", "title": "Clandestino", "year": 1998},
+    {"artist": "Thievery Corporation", "title": "The Mirror Conspiracy", "year": 2000},
+    {"artist": "Jill Scott", "title": "Who Is Jill Scott? Words and Sounds Vol. 1", "year": 2000},
+    {"artist": "Bebel Gilberto", "title": "Tanto Tempo", "year": 2000},
+    {"artist": "Vampire Weekend", "title": "Vampire Weekend", "year": 2008},
+    {"artist": "Raphael Saadiq", "title": "The Way I See It", "year": 2008},
+    {"artist": "Bomba Estéreo", "title": "Elegancia Tropical", "year": 2012},
+    {"artist": "Antibalas", "title": "Antibalas", "year": 2012},
+    {"artist": "Lake Street Dive", "title": "Bad Self Portraits", "year": 2014},
+    {"artist": "Ibeyi", "title": "Ibeyi", "year": 2015},
+    {"artist": "Anderson .Paak", "title": "Malibu", "year": 2016},
+    {"artist": "Charlotte Adigéry & Bolis Pupul", "title": "Topical Dancer", "year": 2022}
+  ]
+}

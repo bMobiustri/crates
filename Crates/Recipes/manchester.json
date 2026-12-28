@@ -1,7 +1,8 @@
 {
   "id": "manchester",
   "order": 8,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "name": "Manchester",
   "detail": "1978–1994",
   "albums": [

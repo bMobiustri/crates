@@ -1,7 +1,7 @@
 {
   "id": "headphones",
   "order": 39,
-  "section": "Moods",
+  "aisle": "activities",
   "name": "Headphones On",
   "detail": "Records built in layers",
   "albums": [

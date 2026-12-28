@@ -1,0 +1,30 @@
+{
+  "id": "unhinged",
+  "order": 161,
+  "aisle": "moods",
+  "name": "Slightly Unhinged",
+  "detail": "Lovingly strange",
+  "albums": [
+    {"artist": "Captain Beefheart & His Magic Band", "title": "Trout Mask Replica", "year": 1969},
+    {"artist": "Frank Zappa", "title": "Hot Rats", "year": 1969},
+    {"artist": "The Residents", "title": "Duck Stab / Buster & Glen", "year": 1978},
+    {"artist": "DEVO", "title": "Q: Are We Not Men? A: We Are Devo!", "year": 1978},
+    {"artist": "The B-52's", "title": "The B-52's", "year": 1979},
+    {"artist": "Oingo Boingo", "title": "Only a Lad", "year": 1981},
+    {"artist": "Butthole Surfers", "title": "Locust Abortion Technician", "year": 1987},
+    {"artist": "They Might Be Giants", "title": "Flood", "year": 1990},
+    {"artist": "Primus", "title": "Sailing the Seas of Cheese", "year": 1991},
+    {"artist": "Ween", "title": "Chocolate and Cheese", "year": 1994},
+    {"artist": "Mr. Bungle", "title": "California", "year": 1999},
+    {"artist": "Kool Keith", "title": "Black Elvis / Lost in Space", "year": 1999},
+    {"artist": "Deltron 3030", "title": "Deltron 3030", "year": 2000},
+    {"artist": "Dan Deacon", "title": "Spiderman of the Rings", "year": 2007},
+    {"artist": "Of Montreal", "title": "Hissing Fauna, Are You the Destroyer?", "year": 2007},
+    {"artist": "Animal Collective", "title": "Strawberry Jam", "year": 2007},
+    {"artist": "Battles", "title": "Mirrored", "year": 2007},
+    {"artist": "tUnE-yArDs", "title": "w h o k i l l", "year": 2011},
+    {"artist": "Death Grips", "title": "The Money Store", "year": 2012},
+    {"artist": "Danny Brown", "title": "Atrocity Exhibition", "year": 2016},
+    {"artist": "black midi", "title": "Cavalcade", "year": 2021}
+  ]
+}

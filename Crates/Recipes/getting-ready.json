@@ -1,0 +1,30 @@
+{
+  "id": "getting-ready",
+  "order": 176,
+  "aisle": "activities",
+  "name": "Getting Ready",
+  "detail": "An hour before out",
+  "albums": [
+    {"artist": "Madonna", "title": "Madonna", "year": 1983},
+    {"artist": "Prince", "title": "Sign o' the Times", "year": 1987},
+    {"artist": "Deee-Lite", "title": "World Clique", "year": 1990},
+    {"artist": "TLC", "title": "CrazySexyCool", "year": 1994},
+    {"artist": "Spice Girls", "title": "Spice", "year": 1996},
+    {"artist": "Aaliyah", "title": "One in a Million", "year": 1996},
+    {"artist": "Lil' Kim", "title": "Hard Core", "year": 1996},
+    {"artist": "Kelis", "title": "Kaleidoscope", "year": 1999},
+    {"artist": "Nelly Furtado", "title": "Loose", "year": 2006},
+    {"artist": "Justin Timberlake", "title": "FutureSex/LoveSounds", "year": 2006},
+    {"artist": "Rihanna", "title": "Good Girl Gone Bad", "year": 2007},
+    {"artist": "Lady Gaga", "title": "The Fame Monster", "year": 2009},
+    {"artist": "Azealia Banks", "title": "Broke with Expensive Taste", "year": 2014},
+    {"artist": "Tinashe", "title": "Aquarius", "year": 2014},
+    {"artist": "KAYTRANADA", "title": "99.9%", "year": 2016},
+    {"artist": "Doja Cat", "title": "Hot Pink", "year": 2019},
+    {"artist": "Bad Bunny", "title": "Un Verano Sin Ti", "year": 2022},
+    {"artist": "Chappell Roan", "title": "The Rise and Fall of a Midwest Princess", "year": 2023},
+    {"artist": "Troye Sivan", "title": "Something to Give Each Other", "year": 2023},
+    {"artist": "Victoria Monét", "title": "JAGUAR II", "year": 2023},
+    {"artist": "Charli xcx", "title": "BRAT", "year": 2024}
+  ]
+}

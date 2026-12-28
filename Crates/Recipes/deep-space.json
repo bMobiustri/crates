@@ -1,0 +1,31 @@
+{
+  "id": "deep-space",
+  "order": 165,
+  "aisle": "moods",
+  "name": "Floating in Space",
+  "detail": "No gravity, no hurry",
+  "albums": [
+    {"artist": "Pink Floyd", "title": "Meddle", "year": 1971},
+    {"artist": "Sun Ra", "title": "Space Is the Place", "year": 1973},
+    {"artist": "Hawkwind", "title": "Space Ritual", "year": 1973},
+    {"artist": "Tangerine Dream", "title": "Phaedra", "year": 1974},
+    {"artist": "Klaus Schulze", "title": "Timewind", "year": 1975},
+    {"artist": "Jean-Michel Jarre", "title": "Oxygène", "year": 1976},
+    {"artist": "Vangelis", "title": "Albedo 0.39", "year": 1976},
+    {"artist": "Ashra", "title": "New Age of Earth", "year": 1976},
+    {"artist": "Brian Eno", "title": "Apollo: Atmospheres and Soundtracks", "year": 1983},
+    {"artist": "Spacemen 3", "title": "Playing with Fire", "year": 1989},
+    {"artist": "The Orb", "title": "The Orb's Adventures Beyond the Ultraworld", "year": 1991},
+    {"artist": "Spiritualized", "title": "Lazer Guided Melodies", "year": 1992},
+    {"artist": "The Future Sound of London", "title": "Lifeforms", "year": 1994},
+    {"artist": "Hum", "title": "You'd Prefer an Astronaut", "year": 1995},
+    {"artist": "Failure", "title": "Fantastic Planet", "year": 1996},
+    {"artist": "Jeff Mills", "title": "Blue Potential", "year": 2006},
+    {"artist": "Flying Lotus", "title": "Los Angeles", "year": 2008},
+    {"artist": "Shabazz Palaces", "title": "Black Up", "year": 2011},
+    {"artist": "Jon Hopkins", "title": "Immunity", "year": 2013},
+    {"artist": "Floating Points", "title": "Elaenia", "year": 2015},
+    {"artist": "The Comet Is Coming", "title": "Trust in the Lifeforce of the Deep Mystery", "year": 2019},
+    {"artist": "Nala Sinephro", "title": "Space 1.8", "year": 2021}
+  ]
+}

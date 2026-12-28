@@ -1,7 +1,8 @@
 {
   "id": "paris-house",
   "order": 18,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Electronic",
   "genre": "Electronic",
   "name": "French Touch",
   "detail": "1996–2007",

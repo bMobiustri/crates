@@ -146,13 +146,22 @@ final class RecipeShelf {
 
     func store(_ id: String) -> CrateStore? { stores.first { $0.recipe.id == id } }
 
-    /// The crates that stand in an aisle. Some stand in both Themes and By genre.
+    /// The crates that stand in an aisle. Some stand under their genre too.
     func stores(in aisle: Aisle) -> [CrateStore] {
         switch aisle {
-        case .themes: stores.filter { $0.recipe.section != nil }
         case .genre: stores.filter { $0.recipe.genre != nil }
-        default: []
+        case .scenes:
+            // Broad sounds in a fixed order, oldest scene first within each.
+            stores.filter { $0.recipe.aisle == .scenes }.sorted { Self.place($0.recipe) < Self.place($1.recipe) }
+        default: stores.filter { $0.recipe.aisle == aisle }
         }
+    }
+
+    nonisolated static let scenes = ["Rock & Alternative", "Hip-Hop", "Soul & R&B", "Jazz", "Blues", "Folk & Country", "Electronic", "Pop",
+                         "Metal", "Around the world"]
+
+    private static func place(_ recipe: CrateRecipe) -> (Int, Int, Int) {
+        (scenes.firstIndex(of: recipe.section ?? "") ?? scenes.count, recipe.albums.map(\.year).min() ?? 0, recipe.order)
     }
 
     /// Three crates for the Floor, different every day.

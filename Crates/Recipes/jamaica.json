@@ -1,7 +1,8 @@
 {
   "id": "jamaica",
   "order": 15,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Around the world",
   "genre": "Reggae",
   "name": "Kingston, Jamaica",
   "detail": "1969–1982",

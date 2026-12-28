@@ -1,0 +1,29 @@
+{
+  "id": "first-coffee",
+  "order": 174,
+  "aisle": "activities",
+  "name": "First Coffee",
+  "detail": "Easy into the day",
+  "albums": [
+    {"artist": "Vince Guaraldi Trio", "title": "Jazz Impressions of Black Orpheus", "year": 1962},
+    {"artist": "The Beatles", "title": "Abbey Road", "year": 1969},
+    {"artist": "Cat Stevens", "title": "Tea for the Tillerman", "year": 1970},
+    {"artist": "James Taylor", "title": "Sweet Baby James", "year": 1970},
+    {"artist": "Carole King", "title": "Tapestry", "year": 1971},
+    {"artist": "Caetano Veloso", "title": "Caetano Veloso", "year": 1971},
+    {"artist": "Joni Mitchell", "title": "Court and Spark", "year": 1974},
+    {"artist": "Belle and Sebastian", "title": "If You're Feeling Sinister", "year": 1996},
+    {"artist": "Keith Jarrett", "title": "The Melody At Night, With You", "year": 1999},
+    {"artist": "Feist", "title": "Let It Die", "year": 2004},
+    {"artist": "Wilco", "title": "Sky Blue Sky", "year": 2007},
+    {"artist": "Andrew Bird", "title": "Armchair Apocrypha", "year": 2007},
+    {"artist": "Kevin Morby", "title": "Singing Saw", "year": 2016},
+    {"artist": "Whitney", "title": "Light Upon the Lake", "year": 2016},
+    {"artist": "Julian Lage", "title": "Arclight", "year": 2016},
+    {"artist": "Nick Hakim", "title": "Green Twins", "year": 2017},
+    {"artist": "Hollow Coves", "title": "Moments", "year": 2019},
+    {"artist": "Fleet Foxes", "title": "Shore", "year": 2020},
+    {"artist": "Courtney Barnett", "title": "Things Take Time, Take Time", "year": 2021},
+    {"artist": "Madison Cunningham", "title": "Revealer", "year": 2022}
+  ]
+}

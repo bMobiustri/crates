@@ -1,7 +1,8 @@
 {
   "id": "spiritual-jazz",
   "order": 20,
-  "section": "Eras",
+  "aisle": "scenes",
+  "section": "Jazz",
   "genre": "Jazz",
   "name": "Spiritual Jazz",
   "detail": "1964–1977",

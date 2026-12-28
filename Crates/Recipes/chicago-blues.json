@@ -1,6 +1,8 @@
 {
   "id": "chicago-blues",
   "order": 139,
+  "aisle": "scenes",
+  "section": "Blues",
   "genre": "Blues",
   "name": "Chicago Blues",
   "detail": "South Side",

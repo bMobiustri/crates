@@ -52,9 +52,10 @@ private let atlanta = CrateRecipe.all.first { $0.id == "atlanta-hip-hop" }!
 
 struct RecipeTests {
     @Test func everyRecipeIsWellFormed() {
-        #expect(CrateRecipe.all.count == 105)
-        #expect(Set(CrateRecipe.all.map(\.id)).count == 105 && Set(CrateRecipe.all.map(\.order)).count == 105)
-        #expect(CrateRecipe.all.allSatisfy { $0.section != nil || $0.genre != nil })
+        #expect(CrateRecipe.all.count == 135)
+        #expect(Set(CrateRecipe.all.map(\.id)).count == 135 && Set(CrateRecipe.all.map(\.order)).count == 135)
+        #expect(CrateRecipe.all.allSatisfy { $0.aisle != nil || $0.genre != nil })
+        #expect(CrateRecipe.all.allSatisfy { ($0.aisle == .scenes) == RecipeShelf.scenes.contains($0.section ?? "") })
         for recipe in CrateRecipe.all {
             #expect(recipe.albums.count >= 15, "\(recipe.id)")
             #expect(Set(recipe.albums.map(\.key)).count == recipe.albums.count, "\(recipe.id)")

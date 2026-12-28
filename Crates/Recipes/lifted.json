@@ -1,0 +1,30 @@
+{
+  "id": "lifted",
+  "order": 162,
+  "aisle": "moods",
+  "name": "Counting Your Blessings",
+  "detail": "Grateful, hands up",
+  "albums": [
+    {"artist": "Pharoah Sanders", "title": "Karma", "year": 1969},
+    {"artist": "Alice Coltrane", "title": "Journey in Satchidananda", "year": 1971},
+    {"artist": "The Staple Singers", "title": "Be Altitude: Respect Yourself", "year": 1972},
+    {"artist": "Stevie Wonder", "title": "Innervisions", "year": 1973},
+    {"artist": "Stevie Wonder", "title": "Songs in the Key of Life", "year": 1976},
+    {"artist": "Al Green", "title": "The Belle Album", "year": 1977},
+    {"artist": "Sounds of Blackness", "title": "The Evolution of Gospel", "year": 1991},
+    {"artist": "Kirk Franklin", "title": "The Nu Nation Project", "year": 1998},
+    {"artist": "Fred Hammond", "title": "Pages of Life: Chapters I & II", "year": 1998},
+    {"artist": "Lauryn Hill", "title": "The Miseducation of Lauryn Hill", "year": 1998},
+    {"artist": "Donnie McClurkin", "title": "Live in London and More...", "year": 2000},
+    {"artist": "Robert Randolph & The Family Band", "title": "Unclassified", "year": 2003},
+    {"artist": "Common", "title": "Be", "year": 2005},
+    {"artist": "Mavis Staples", "title": "We'll Never Turn Back", "year": 2007},
+    {"artist": "Sharon Jones & The Dap-Kings", "title": "I Learned the Hard Way", "year": 2010},
+    {"artist": "Chance the Rapper", "title": "Coloring Book", "year": 2016},
+    {"artist": "Tasha Cobbs Leonard", "title": "Heart. Passion. Pursuit.", "year": 2017},
+    {"artist": "Kamasi Washington", "title": "Heaven and Earth", "year": 2018},
+    {"artist": "SAULT", "title": "UNTITLED (Black Is)", "year": 2020},
+    {"artist": "Cleo Sol", "title": "Mother", "year": 2021},
+    {"artist": "Jon Batiste", "title": "WE ARE", "year": 2021}
+  ]
+}

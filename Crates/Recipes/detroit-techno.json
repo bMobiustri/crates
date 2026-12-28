@@ -1,7 +1,8 @@
 {
   "id": "detroit-techno",
   "order": 1,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Electronic",
   "genre": "Electronic",
   "name": "Detroit Techno and After",
   "detail": "1988–2008",

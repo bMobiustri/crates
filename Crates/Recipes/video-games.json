@@ -1,0 +1,29 @@
+{
+  "id": "video-games",
+  "order": 182,
+  "aisle": "activities",
+  "name": "Boss Level",
+  "detail": "Games, late, one more",
+  "albums": [
+    {"artist": "Kraftwerk", "title": "The Man-Machine", "year": 1978},
+    {"artist": "Yellow Magic Orchestra", "title": "Solid State Survivor", "year": 1979},
+    {"artist": "Nobuo Uematsu", "title": "FINAL FANTASY VII Original Soundtrack", "year": 1997},
+    {"artist": "The Crystal Method", "title": "Vegas", "year": 1997},
+    {"artist": "Pendulum", "title": "Hold Your Colour", "year": 2005},
+    {"artist": "Crystal Castles", "title": "Crystal Castles", "year": 2008},
+    {"artist": "Daft Punk", "title": "TRON: Legacy", "year": 2010},
+    {"artist": "C418", "title": "Minecraft - Volume Alpha", "year": 2011},
+    {"artist": "Austin Wintory", "title": "Journey", "year": 2012},
+    {"artist": "Anamanaguchi", "title": "Endless Fantasy", "year": 2013},
+    {"artist": "Perturbator", "title": "Dangerous Days", "year": 2014},
+    {"artist": "John Carpenter", "title": "Lost Themes", "year": 2015},
+    {"artist": "Toby Fox", "title": "UNDERTALE Soundtrack", "year": 2015},
+    {"artist": "Carpenter Brut", "title": "Trilogy", "year": 2015},
+    {"artist": "Gunship", "title": "Gunship", "year": 2015},
+    {"artist": "Disasterpeace", "title": "Hyper Light Drifter", "year": 2016},
+    {"artist": "Mick Gordon", "title": "DOOM (Original Game Soundtrack)", "year": 2016},
+    {"artist": "ConcernedApe", "title": "Stardew Valley (Original Game Soundtrack)", "year": 2016},
+    {"artist": "Lena Raine", "title": "Celeste (Original Soundtrack)", "year": 2018},
+    {"artist": "Darren Korb", "title": "Hades: Original Soundtrack", "year": 2020}
+  ]
+}

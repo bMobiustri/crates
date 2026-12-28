@@ -1,0 +1,29 @@
+{
+  "id": "reading-chair",
+  "order": 175,
+  "aisle": "activities",
+  "name": "The Reading Chair",
+  "detail": "Lamp on, phone away",
+  "albums": [
+    {"artist": "Bill Evans & Jim Hall", "title": "Undercurrent", "year": 1962},
+    {"artist": "John Fahey", "title": "The Dance of Death & Other Plantation Favorites", "year": 1965},
+    {"artist": "Ralph Towner", "title": "Diary", "year": 1974},
+    {"artist": "Keith Jarrett", "title": "The Köln Concert", "year": 1975},
+    {"artist": "Gavin Bryars", "title": "The Sinking of the Titanic", "year": 1975},
+    {"artist": "George Winston", "title": "Autumn", "year": 1980},
+    {"artist": "Penguin Cafe Orchestra", "title": "Penguin Cafe Orchestra", "year": 1981},
+    {"artist": "William Ackerman", "title": "Passage", "year": 1981},
+    {"artist": "Harold Budd", "title": "The White Arcades", "year": 1988},
+    {"artist": "Rachel's", "title": "Music for Egon Schiele", "year": 1996},
+    {"artist": "Jóhann Jóhannsson", "title": "Englabörn", "year": 2002},
+    {"artist": "Pat Metheny", "title": "One Quiet Night", "year": 2003},
+    {"artist": "James Blackshaw", "title": "The Cloud of Unknowing", "year": 2007},
+    {"artist": "Goldmund", "title": "The Malady of Elegance", "year": 2008},
+    {"artist": "Balmorhea", "title": "All Is Wild, All Is Silent", "year": 2009},
+    {"artist": "Dustin O'Halloran", "title": "Lumiere", "year": 2011},
+    {"artist": "William Tyler", "title": "Modern Country", "year": 2016},
+    {"artist": "Hania Rani", "title": "Esja", "year": 2019},
+    {"artist": "Mary Lattimore", "title": "Silver Ladders", "year": 2020},
+    {"artist": "Alabaster DePlume", "title": "To Cy & Lee: Instrumentals Vol. 1", "year": 2020}
+  ]
+}

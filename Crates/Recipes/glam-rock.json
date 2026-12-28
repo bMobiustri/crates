@@ -1,6 +1,8 @@
 {
   "id": "glam-rock",
   "order": 110,
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "genre": "Rock",
   "name": "Glam Rock",
   "detail": "1970–1975",

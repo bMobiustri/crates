@@ -1,7 +1,8 @@
 {
   "id": "brazil",
   "order": 14,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Around the world",
   "genre": "Latin",
   "name": "Brazil, Bossa to Tropicália",
   "detail": "1959–1979",

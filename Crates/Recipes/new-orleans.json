@@ -1,7 +1,8 @@
 {
   "id": "new-orleans",
   "order": 5,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Soul & R&B",
   "name": "New Orleans",
   "detail": "1959–2010",
   "albums": [

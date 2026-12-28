@@ -1,0 +1,29 @@
+{
+  "id": "film-noir",
+  "order": 163,
+  "aisle": "moods",
+  "name": "Smoke and Neon",
+  "detail": "Detective hours",
+  "albums": [
+    {"artist": "Art Blakey & The Jazz Messengers", "title": "Moanin'", "year": 1958},
+    {"artist": "Duke Ellington", "title": "Anatomy of a Murder", "year": 1959},
+    {"artist": "Henry Mancini", "title": "The Music from Peter Gunn", "year": 1959},
+    {"artist": "John Barry", "title": "The Ipcress File", "year": 1965},
+    {"artist": "Tom Waits", "title": "Small Change", "year": 1976},
+    {"artist": "Tom Waits", "title": "Rain Dogs", "year": 1985},
+    {"artist": "John Zorn", "title": "Spillane", "year": 1987},
+    {"artist": "Barry Adamson", "title": "Moss Side Story", "year": 1989},
+    {"artist": "Julee Cruise", "title": "Floating into the Night", "year": 1989},
+    {"artist": "Morphine", "title": "Cure for Pain", "year": 1993},
+    {"artist": "Portishead", "title": "Dummy", "year": 1994},
+    {"artist": "Barry Adamson", "title": "Oedipus Schmoedipus", "year": 1996},
+    {"artist": "Lamb", "title": "Lamb", "year": 1996},
+    {"artist": "Hooverphonic", "title": "The Magnificent Tree", "year": 2000},
+    {"artist": "Bohren & der Club of Gore", "title": "Black Earth", "year": 2002},
+    {"artist": "The Kilimanjaro Darkjazz Ensemble", "title": "The Kilimanjaro Darkjazz Ensemble", "year": 2006},
+    {"artist": "Dirty Beaches", "title": "Badlands", "year": 2011},
+    {"artist": "Chromatics", "title": "Kill for Love", "year": 2012},
+    {"artist": "Lana Del Rey", "title": "Ultraviolence", "year": 2014},
+    {"artist": "Badbadnotgood", "title": "IV", "year": 2016}
+  ]
+}

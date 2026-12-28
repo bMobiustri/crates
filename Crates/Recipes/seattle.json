@@ -1,7 +1,8 @@
 {
   "id": "seattle",
   "order": 6,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "name": "Seattle and the Northwest",
   "detail": "1987–1996",
   "albums": [

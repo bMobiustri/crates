@@ -1,0 +1,30 @@
+{
+  "id": "long-run",
+  "order": 170,
+  "aisle": "activities",
+  "name": "The Long Run",
+  "detail": "Steady, miles of it",
+  "albums": [
+    {"artist": "NEU!", "title": "NEU! '75", "year": 1975},
+    {"artist": "Kraftwerk", "title": "Trans-Europe Express", "year": 1977},
+    {"artist": "Donna Summer", "title": "Once Upon a Time", "year": 1977},
+    {"artist": "Orbital", "title": "Orbital 2", "year": 1993},
+    {"artist": "Underworld", "title": "dubnobasswithmyheadman", "year": 1994},
+    {"artist": "Underworld", "title": "Second Toughest in the Infants", "year": 1996},
+    {"artist": "The Chemical Brothers", "title": "Dig Your Own Hole", "year": 1997},
+    {"artist": "The Prodigy", "title": "The Fat of the Land", "year": 1997},
+    {"artist": "The Chemical Brothers", "title": "Surrender", "year": 1999},
+    {"artist": "Basement Jaxx", "title": "Rooty", "year": 2001},
+    {"artist": "Daft Punk", "title": "Discovery", "year": 2001},
+    {"artist": "Justice", "title": "Cross", "year": 2007},
+    {"artist": "The Field", "title": "From Here We Go Sublime", "year": 2007},
+    {"artist": "Fuck Buttons", "title": "Tarot Sport", "year": 2009},
+    {"artist": "LCD Soundsystem", "title": "This Is Happening", "year": 2010},
+    {"artist": "Caribou", "title": "Swim", "year": 2010},
+    {"artist": "Holy Fuck", "title": "Latin", "year": 2010},
+    {"artist": "Disclosure", "title": "Settle", "year": 2013},
+    {"artist": "Todd Terje", "title": "It's Album Time", "year": 2014},
+    {"artist": "Daphni", "title": "Joli Mai", "year": 2017},
+    {"artist": "Overmono", "title": "Good Lies", "year": 2023}
+  ]
+}

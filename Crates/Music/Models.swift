@@ -27,7 +27,9 @@ struct AlbumTrack: Identifiable, Hashable, Sendable {
 struct CrateRecipe: Decodable, Sendable {
     let id: String
     let order: Int
-    /// Groups crates on the Themes page. Crates without one live only under their genre.
+    /// The aisle this crate stands in. Crates without one live only under their genre.
+    let aisle: Aisle?
+    /// Groups crates on that aisle's page.
     let section: String?
     /// Apple Music's name for the genre whose shelf this crate also stands on.
     let genre: String?

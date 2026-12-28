@@ -1,7 +1,8 @@
 {
   "id": "bristol",
   "order": 9,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Electronic",
   "name": "Bristol After Dark",
   "detail": "1991–2010",
   "albums": [

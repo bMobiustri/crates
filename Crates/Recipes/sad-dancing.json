@@ -1,0 +1,30 @@
+{
+  "id": "sad-dancing",
+  "order": 158,
+  "aisle": "moods",
+  "name": "Sad but Dancing",
+  "detail": "Tears on the floor",
+  "albums": [
+    {"artist": "New Order", "title": "Low-Life", "year": 1985},
+    {"artist": "The Cure", "title": "Disintegration", "year": 1989},
+    {"artist": "Pet Shop Boys", "title": "Behaviour", "year": 1990},
+    {"artist": "Depeche Mode", "title": "Violator", "year": 1990},
+    {"artist": "Saint Etienne", "title": "Foxbase Alpha", "year": 1991},
+    {"artist": "Everything But the Girl", "title": "Walking Wounded", "year": 1996},
+    {"artist": "Everything But the Girl", "title": "Temperamental", "year": 1999},
+    {"artist": "Moloko", "title": "Statues", "year": 2003},
+    {"artist": "Junior Boys", "title": "So This Is Goodbye", "year": 2006},
+    {"artist": "LCD Soundsystem", "title": "Sound of Silver", "year": 2007},
+    {"artist": "Cut Copy", "title": "In Ghost Colours", "year": 2008},
+    {"artist": "Hot Chip", "title": "One Life Stand", "year": 2010},
+    {"artist": "Caribou", "title": "Our Love", "year": 2014},
+    {"artist": "Christine and the Queens", "title": "Chaleur humaine", "year": 2014},
+    {"artist": "Future Islands", "title": "Singles", "year": 2014},
+    {"artist": "Jamie xx", "title": "In Colour", "year": 2015},
+    {"artist": "Kelela", "title": "Take Me Apart", "year": 2017},
+    {"artist": "The Weeknd", "title": "After Hours", "year": 2020},
+    {"artist": "Kelly Lee Owens", "title": "Inner Song", "year": 2020},
+    {"artist": "Fred again..", "title": "Actual Life 3 (January 1 - September 9 2022)", "year": 2022},
+    {"artist": "Romy", "title": "Mid Air", "year": 2023}
+  ]
+}

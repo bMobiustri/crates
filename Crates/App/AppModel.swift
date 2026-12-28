@@ -100,7 +100,7 @@ enum LaunchOptions {
 
     static var firstScreen: Route? {
         if arguments.contains("-aisle") { return .aisle(.genre) }
-        if arguments.contains("-themes") { return .aisle(.themes) }
+        for aisle in Aisle.allCases where arguments.contains("-" + aisle.rawValue) { return .aisle(aisle) }
         if startsInFlip || opensAlbum || startsUnheard || arguments.contains("-crate") { return .recipe("atlanta-hip-hop") }
         return nil
     }

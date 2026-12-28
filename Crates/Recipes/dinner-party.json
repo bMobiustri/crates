@@ -1,0 +1,30 @@
+{
+  "id": "dinner-party",
+  "order": 173,
+  "aisle": "activities",
+  "name": "Dinner Party",
+  "detail": "Good behind talking",
+  "albums": [
+    {"artist": "Nat King Cole", "title": "Love Is the Thing", "year": 1957},
+    {"artist": "Dave Brubeck Quartet", "title": "Time Out", "year": 1959},
+    {"artist": "Bill Evans Trio", "title": "Portrait in Jazz", "year": 1960},
+    {"artist": "Stan Getz & João Gilberto", "title": "Getz/Gilberto", "year": 1964},
+    {"artist": "Antônio Carlos Jobim", "title": "Wave", "year": 1967},
+    {"artist": "Wes Montgomery", "title": "A Day in the Life", "year": 1967},
+    {"artist": "Dusty Springfield", "title": "Dusty in Memphis", "year": 1969},
+    {"artist": "Serge Gainsbourg", "title": "Histoire de Melody Nelson", "year": 1971},
+    {"artist": "Roxy Music", "title": "Avalon", "year": 1982},
+    {"artist": "Sade", "title": "Diamond Life", "year": 1984},
+    {"artist": "Everything But the Girl", "title": "Eden", "year": 1984},
+    {"artist": "Bryan Ferry", "title": "Boys and Girls", "year": 1985},
+    {"artist": "St Germain", "title": "Tourist", "year": 2000},
+    {"artist": "Norah Jones", "title": "Come Away with Me", "year": 2002},
+    {"artist": "Air", "title": "Talkie Walkie", "year": 2004},
+    {"artist": "Feist", "title": "The Reminder", "year": 2007},
+    {"artist": "Robert Glasper Experiment", "title": "Black Radio", "year": 2012},
+    {"artist": "Gregory Porter", "title": "Liquid Spirit", "year": 2013},
+    {"artist": "Rhye", "title": "Woman", "year": 2013},
+    {"artist": "Hiatus Kaiyote", "title": "Choose Your Weapon", "year": 2015},
+    {"artist": "Laufey", "title": "Bewitched", "year": 2023}
+  ]
+}

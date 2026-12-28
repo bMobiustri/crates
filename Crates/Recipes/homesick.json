@@ -1,0 +1,30 @@
+{
+  "id": "homesick",
+  "order": 156,
+  "aisle": "moods",
+  "name": "Homesick for Nowhere",
+  "detail": "Hazy false memories",
+  "albums": [
+    {"artist": "Cocteau Twins", "title": "Heaven or Las Vegas", "year": 1990},
+    {"artist": "Yo La Tengo", "title": "I Can Hear the Heart Beating as One", "year": 1997},
+    {"artist": "Air", "title": "Moon Safari", "year": 1998},
+    {"artist": "Boards of Canada", "title": "The Campfire Headphase", "year": 2005},
+    {"artist": "M83", "title": "Saturdays = Youth", "year": 2008},
+    {"artist": "Neon Indian", "title": "Psychic Chasms", "year": 2009},
+    {"artist": "Ariel Pink's Haunted Graffiti", "title": "Before Today", "year": 2010},
+    {"artist": "Toro y Moi", "title": "Causers of This", "year": 2010},
+    {"artist": "Beach House", "title": "Teen Dream", "year": 2010},
+    {"artist": "Wild Nothing", "title": "Gemini", "year": 2010},
+    {"artist": "The Radio Dept.", "title": "Clinging to a Scheme", "year": 2010},
+    {"artist": "Washed Out", "title": "Within and Without", "year": 2011},
+    {"artist": "Real Estate", "title": "Days", "year": 2011},
+    {"artist": "Tycho", "title": "Dive", "year": 2011},
+    {"artist": "Beach House", "title": "Bloom", "year": 2012},
+    {"artist": "DIIV", "title": "Oshin", "year": 2012},
+    {"artist": "Alvvays", "title": "Alvvays", "year": 2014},
+    {"artist": "Alex G", "title": "Rocket", "year": 2017},
+    {"artist": "Men I Trust", "title": "Oncle Jazz", "year": 2019},
+    {"artist": "Weyes Blood", "title": "Titanic Rising", "year": 2019},
+    {"artist": "Clairo", "title": "Sling", "year": 2021}
+  ]
+}

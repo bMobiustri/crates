@@ -23,7 +23,7 @@ struct Pools: Sendable {
 }
 
 enum Aisle: String, Codable, CaseIterable, Identifiable, Sendable {
-    case new, throwback, year, genre, themes, library
+    case new, throwback, year, genre, scenes, moods, activities, labels, picks, library
 
     var id: Self { self }
 
@@ -33,7 +33,11 @@ enum Aisle: String, Codable, CaseIterable, Identifiable, Sendable {
         case .throwback: "Throwback"
         case .year: "By year"
         case .genre: "By genre"
-        case .themes: "Themes"
+        case .scenes: "Scenes & Eras"
+        case .moods: "Moods"
+        case .activities: "Activities"
+        case .labels: "Labels"
+        case .picks: "Staff picks"
         case .library: "From your library"
         }
     }

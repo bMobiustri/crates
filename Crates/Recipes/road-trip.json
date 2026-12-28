@@ -1,7 +1,7 @@
 {
   "id": "road-trip",
   "order": 38,
-  "section": "Moods",
+  "aisle": "activities",
   "name": "Long Drive",
   "detail": "Windows down",
   "albums": [

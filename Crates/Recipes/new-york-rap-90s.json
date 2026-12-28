@@ -1,7 +1,8 @@
 {
   "id": "new-york-rap-90s",
   "order": 2,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Hip-Hop",
   "genre": "Hip-Hop/Rap",
   "name": "New York Rap",
   "detail": "1991–1999",

@@ -1,6 +1,8 @@
 {
   "id": "black-metal",
   "order": 118,
+  "aisle": "scenes",
+  "section": "Metal",
   "genre": "Metal",
   "name": "Black Metal",
   "detail": "Norway outward",

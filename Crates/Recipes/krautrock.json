@@ -1,7 +1,8 @@
 {
   "id": "krautrock",
   "order": 12,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "genre": "Rock",
   "name": "West Germany, Wide Open",
   "detail": "1969–1979",

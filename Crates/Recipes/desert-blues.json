@@ -1,6 +1,8 @@
 {
   "id": "desert-blues",
   "order": 150,
+  "aisle": "scenes",
+  "section": "Around the world",
   "genre": "African",
   "name": "Desert Blues",
   "detail": "Guitars from the Sahara",

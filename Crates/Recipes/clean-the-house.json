@@ -1,0 +1,30 @@
+{
+  "id": "clean-the-house",
+  "order": 168,
+  "aisle": "activities",
+  "name": "Clean the House",
+  "detail": "Upbeat, no skips",
+  "albums": [
+    {"artist": "The Supremes", "title": "The Supremes A' Go-Go", "year": 1966},
+    {"artist": "The Jackson 5", "title": "ABC", "year": 1970},
+    {"artist": "ABBA", "title": "Arrival", "year": 1976},
+    {"artist": "Blondie", "title": "Parallel Lines", "year": 1978},
+    {"artist": "Earth, Wind & Fire", "title": "I Am", "year": 1979},
+    {"artist": "The Go-Go's", "title": "Beauty and the Beat", "year": 1981},
+    {"artist": "Wham!", "title": "Make It Big", "year": 1984},
+    {"artist": "Madonna", "title": "True Blue", "year": 1986},
+    {"artist": "Whitney Houston", "title": "Whitney", "year": 1987},
+    {"artist": "George Michael", "title": "Faith", "year": 1987},
+    {"artist": "Paula Abdul", "title": "Forever Your Girl", "year": 1988},
+    {"artist": "Shania Twain", "title": "Come On Over", "year": 1997},
+    {"artist": "Destiny's Child", "title": "The Writing's on the Wall", "year": 1999},
+    {"artist": "Kylie Minogue", "title": "Fever", "year": 2001},
+    {"artist": "Scissor Sisters", "title": "Scissor Sisters", "year": 2004},
+    {"artist": "Gwen Stefani", "title": "Love. Angel. Music. Baby.", "year": 2004},
+    {"artist": "Janelle Monáe", "title": "The ArchAndroid", "year": 2010},
+    {"artist": "Carly Rae Jepsen", "title": "E•MO•TION", "year": 2015},
+    {"artist": "Bruno Mars", "title": "24K Magic", "year": 2016},
+    {"artist": "Lizzo", "title": "Cuz I Love You", "year": 2019},
+    {"artist": "Sabrina Carpenter", "title": "Short n' Sweet", "year": 2024}
+  ]
+}

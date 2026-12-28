@@ -1,7 +1,8 @@
 {
   "id": "london-electronic",
   "order": 16,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Electronic",
   "genre": "Electronic",
   "name": "London Bass",
   "detail": "1994–2012",

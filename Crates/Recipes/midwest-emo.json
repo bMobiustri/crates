@@ -1,6 +1,8 @@
 {
   "id": "midwest-emo",
   "order": 103,
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "genre": "Alternative",
   "name": "Midwest Emo",
   "detail": "First wave to revival",

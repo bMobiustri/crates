@@ -1,0 +1,30 @@
+{
+  "id": "cookout",
+  "order": 177,
+  "aisle": "activities",
+  "name": "Backyard Cookout",
+  "detail": "Grill on, all invited",
+  "albums": [
+    {"artist": "Otis Redding", "title": "Otis Blue / Otis Redding Sings Soul", "year": 1965},
+    {"artist": "The Meters", "title": "Look-Ka Py Py", "year": 1969},
+    {"artist": "Santana", "title": "Abraxas", "year": 1970},
+    {"artist": "Bill Withers", "title": "+'Justments", "year": 1974},
+    {"artist": "The Isley Brothers", "title": "Go for Your Guns", "year": 1977},
+    {"artist": "Commodores", "title": "Commodores", "year": 1977},
+    {"artist": "Bob Marley & The Wailers", "title": "Exodus", "year": 1977},
+    {"artist": "Maze", "title": "Joy and Pain", "year": 1980, "aliases": ["Maze featuring Frankie Beverly", "Frankie Beverly & Maze"]},
+    {"artist": "Frankie Paul", "title": "Pass the Tu-Sheng-Peng", "year": 1984},
+    {"artist": "Cameo", "title": "Word Up!", "year": 1986},
+    {"artist": "Dr. Dre", "title": "The Chronic", "year": 1992},
+    {"artist": "Snoop Dogg", "title": "Doggystyle", "year": 1993},
+    {"artist": "Sublime", "title": "Sublime", "year": 1996},
+    {"artist": "UGK", "title": "Ridin' Dirty", "year": 1996},
+    {"artist": "Outkast", "title": "Stankonia", "year": 2000},
+    {"artist": "Nelly", "title": "Country Grammar", "year": 2000},
+    {"artist": "Zac Brown Band", "title": "The Foundation", "year": 2008},
+    {"artist": "Chris Stapleton", "title": "Traveller", "year": 2015},
+    {"artist": "Luke Combs", "title": "This One's for You", "year": 2017},
+    {"artist": "Chronixx", "title": "Chronology", "year": 2017},
+    {"artist": "Silk Sonic", "title": "An Evening with Silk Sonic", "year": 2021}
+  ]
+}

@@ -1,7 +1,8 @@
 {
   "id": "atlanta-hip-hop",
   "order": 0,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Hip-Hop",
   "genre": "Hip-Hop/Rap",
   "name": "Atlanta Hip-Hop",
   "detail": "1994–2006",

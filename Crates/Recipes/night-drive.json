@@ -1,0 +1,29 @@
+{
+  "id": "night-drive",
+  "order": 178,
+  "aisle": "activities",
+  "name": "Night Drive",
+  "detail": "Empty road, dash lit",
+  "albums": [
+    {"artist": "Kraftwerk", "title": "Autobahn", "year": 1974},
+    {"artist": "Iggy Pop", "title": "The Idiot", "year": 1977},
+    {"artist": "Gary Numan", "title": "The Pleasure Principle", "year": 1979},
+    {"artist": "Bruce Springsteen", "title": "Nebraska", "year": 1982},
+    {"artist": "Don Henley", "title": "The End of the Innocence", "year": 1989},
+    {"artist": "Massive Attack", "title": "Mezzanine", "year": 1998},
+    {"artist": "Interpol", "title": "Turn On the Bright Lights", "year": 2002},
+    {"artist": "DJ Shadow", "title": "The Private Press", "year": 2002},
+    {"artist": "Chromatics", "title": "Night Drive", "year": 2007},
+    {"artist": "College", "title": "Northern Council", "year": 2008},
+    {"artist": "Desire", "title": "II", "year": 2009},
+    {"artist": "Com Truise", "title": "Galactic Melt", "year": 2011},
+    {"artist": "Drake", "title": "Take Care", "year": 2011},
+    {"artist": "The Weeknd", "title": "House of Balloons", "year": 2011},
+    {"artist": "Kendrick Lamar", "title": "good kid, m.A.A.d city", "year": 2012},
+    {"artist": "Kavinsky", "title": "OutRun", "year": 2013},
+    {"artist": "Arctic Monkeys", "title": "AM", "year": 2013},
+    {"artist": "Vince Staples", "title": "Summertime '06", "year": 2015},
+    {"artist": "Travis Scott", "title": "Rodeo", "year": 2015},
+    {"artist": "Brent Faiyaz", "title": "Wasteland", "year": 2022}
+  ]
+}

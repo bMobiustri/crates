@@ -1,0 +1,30 @@
+{
+  "id": "garage-project",
+  "order": 181,
+  "aisle": "activities",
+  "name": "Fixing Something",
+  "detail": "Garage, radio, wrench",
+  "albums": [
+    {"artist": "Creedence Clearwater Revival", "title": "Willy and the Poor Boys", "year": 1969},
+    {"artist": "Led Zeppelin", "title": "Led Zeppelin II", "year": 1969},
+    {"artist": "Free", "title": "Fire and Water", "year": 1970},
+    {"artist": "Faces", "title": "A Nod Is as Good as a Wink...To a Blind Horse", "year": 1971},
+    {"artist": "Aerosmith", "title": "Toys in the Attic", "year": 1975},
+    {"artist": "Bad Company", "title": "Straight Shooter", "year": 1975},
+    {"artist": "Bob Seger", "title": "Night Moves", "year": 1976},
+    {"artist": "Boston", "title": "Boston", "year": 1976},
+    {"artist": "Foreigner", "title": "Foreigner", "year": 1977},
+    {"artist": "Tom Petty & The Heartbreakers", "title": "Damn the Torpedoes", "year": 1979},
+    {"artist": "George Thorogood & The Destroyers", "title": "Bad to the Bone", "year": 1982},
+    {"artist": "ZZ Top", "title": "Eliminator", "year": 1983},
+    {"artist": "John Mellencamp", "title": "Scarecrow", "year": 1985},
+    {"artist": "The Black Crowes", "title": "Shake Your Money Maker", "year": 1990},
+    {"artist": "Travis Tritt", "title": "It's All About to Change", "year": 1991},
+    {"artist": "Soundgarden", "title": "Superunknown", "year": 1994},
+    {"artist": "Foo Fighters", "title": "The Colour and the Shape", "year": 1997},
+    {"artist": "The White Stripes", "title": "Elephant", "year": 2003},
+    {"artist": "The Black Keys", "title": "Brothers", "year": 2010},
+    {"artist": "Alabama Shakes", "title": "Boys & Girls", "year": 2012},
+    {"artist": "Sturgill Simpson", "title": "Metamodern Sounds in Country Music", "year": 2014}
+  ]
+}

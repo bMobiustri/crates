@@ -1,7 +1,8 @@
 {
   "id": "thrash",
   "order": 30,
-  "section": "Eras",
+  "aisle": "scenes",
+  "section": "Metal",
   "genre": "Metal",
   "name": "Thrash Metal",
   "detail": "1983–1991",

@@ -1,6 +1,8 @@
 {
   "id": "britpop",
   "order": 101,
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "genre": "Alternative",
   "name": "Britpop",
   "detail": "1993–1997",

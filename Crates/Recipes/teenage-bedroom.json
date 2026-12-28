@@ -1,0 +1,29 @@
+{
+  "id": "teenage-bedroom",
+  "order": 166,
+  "aisle": "moods",
+  "name": "Teenage Bedroom",
+  "detail": "Door shut, posters up",
+  "albums": [
+    {"artist": "The Replacements", "title": "Let It Be", "year": 1984},
+    {"artist": "The Smiths", "title": "The Queen Is Dead", "year": 1986},
+    {"artist": "Green Day", "title": "Dookie", "year": 1994},
+    {"artist": "Weezer", "title": "Weezer (Blue Album)", "year": 1994},
+    {"artist": "Smashing Pumpkins", "title": "Mellon Collie and the Infinite Sadness", "year": 1995},
+    {"artist": "No Doubt", "title": "Tragic Kingdom", "year": 1995},
+    {"artist": "blink-182", "title": "Enema of the State", "year": 1999},
+    {"artist": "Jimmy Eat World", "title": "Bleed American", "year": 2001},
+    {"artist": "Dashboard Confessional", "title": "The Places You Have Come to Fear the Most", "year": 2001},
+    {"artist": "Avril Lavigne", "title": "Let Go", "year": 2002},
+    {"artist": "The Used", "title": "The Used", "year": 2002},
+    {"artist": "My Chemical Romance", "title": "Three Cheers for Sweet Revenge", "year": 2004},
+    {"artist": "Bright Eyes", "title": "I'm Wide Awake, It's Morning", "year": 2005},
+    {"artist": "Fall Out Boy", "title": "From Under the Cork Tree", "year": 2005},
+    {"artist": "Paramore", "title": "Riot!", "year": 2007},
+    {"artist": "Car Seat Headrest", "title": "Teens of Denial", "year": 2016},
+    {"artist": "Tyler, The Creator", "title": "Flower Boy", "year": 2017},
+    {"artist": "Soccer Mommy", "title": "Clean", "year": 2018},
+    {"artist": "Taylor Swift", "title": "Fearless (Taylor's Version)", "year": 2021},
+    {"artist": "Olivia Rodrigo", "title": "SOUR", "year": 2021}
+  ]
+}

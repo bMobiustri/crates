@@ -1,0 +1,30 @@
+{
+  "id": "summer-over",
+  "order": 164,
+  "aisle": "moods",
+  "name": "Summer, Already Over",
+  "detail": "Sunburn and regret",
+  "albums": [
+    {"artist": "The Beach Boys", "title": "Sunflower", "year": 1970},
+    {"artist": "The Beach Boys", "title": "Surf's Up", "year": 1971},
+    {"artist": "Big Star", "title": "#1 Record", "year": 1972},
+    {"artist": "Don Henley", "title": "Building the Perfect Beast", "year": 1984},
+    {"artist": "The Go-Betweens", "title": "16 Lovers Lane", "year": 1988},
+    {"artist": "The Lemonheads", "title": "It's a Shame About Ray", "year": 1992},
+    {"artist": "Pavement", "title": "Crooked Rain, Crooked Rain", "year": 1994},
+    {"artist": "Weezer", "title": "Pinkerton", "year": 1996},
+    {"artist": "Neutral Milk Hotel", "title": "In the Aeroplane Over the Sea", "year": 1998},
+    {"artist": "The Wrens", "title": "The Meadowlands", "year": 2003},
+    {"artist": "Girls", "title": "Album", "year": 2009},
+    {"artist": "Best Coast", "title": "Crazy for You", "year": 2010},
+    {"artist": "The Walkmen", "title": "Lisbon", "year": 2010},
+    {"artist": "Frank Ocean", "title": "channel ORANGE", "year": 2012},
+    {"artist": "Mac DeMarco", "title": "Salad Days", "year": 2014},
+    {"artist": "Tame Impala", "title": "Currents", "year": 2015},
+    {"artist": "Frank Ocean", "title": "Blonde", "year": 2016},
+    {"artist": "Snail Mail", "title": "Lush", "year": 2018},
+    {"artist": "Lana Del Rey", "title": "Norman Fucking Rockwell!", "year": 2019},
+    {"artist": "Faye Webster", "title": "Atlanta Millionaires Club", "year": 2019},
+    {"artist": "Steve Lacy", "title": "Gemini Rights", "year": 2022}
+  ]
+}

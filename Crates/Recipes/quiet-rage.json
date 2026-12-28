@@ -1,0 +1,29 @@
+{
+  "id": "quiet-rage",
+  "order": 157,
+  "aisle": "moods",
+  "name": "Quiet Rage",
+  "detail": "Smiling through teeth",
+  "albums": [
+    {"artist": "Nina Simone", "title": "Pastel Blues", "year": 1965},
+    {"artist": "Gil Scott-Heron", "title": "Pieces of a Man", "year": 1971},
+    {"artist": "Elvis Costello", "title": "This Year's Model", "year": 1978},
+    {"artist": "The Fall", "title": "Hex Enduction Hour", "year": 1982},
+    {"artist": "Slint", "title": "Spiderland", "year": 1991},
+    {"artist": "PJ Harvey", "title": "Rid of Me", "year": 1993},
+    {"artist": "Hole", "title": "Live Through This", "year": 1994},
+    {"artist": "Shellac", "title": "At Action Park", "year": 1994},
+    {"artist": "Alanis Morissette", "title": "Jagged Little Pill", "year": 1995},
+    {"artist": "Fiona Apple", "title": "When the Pawn...", "year": 1999},
+    {"artist": "Sleater-Kinney", "title": "The Woods", "year": 2005},
+    {"artist": "St. Vincent", "title": "Strange Mercy", "year": 2011},
+    {"artist": "Savages", "title": "Silence Yourself", "year": 2013},
+    {"artist": "Solange", "title": "A Seat at the Table", "year": 2016},
+    {"artist": "Mitski", "title": "Puberty 2", "year": 2016},
+    {"artist": "IDLES", "title": "Joy as an Act of Resistance.", "year": 2018},
+    {"artist": "Fontaines D.C.", "title": "Dogrel", "year": 2019},
+    {"artist": "Little Simz", "title": "GREY Area", "year": 2019},
+    {"artist": "Fiona Apple", "title": "Fetch the Bolt Cutters", "year": 2020},
+    {"artist": "Dry Cleaning", "title": "New Long Leg", "year": 2021}
+  ]
+}

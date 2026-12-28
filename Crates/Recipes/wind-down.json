@@ -1,0 +1,29 @@
+{
+  "id": "wind-down",
+  "order": 180,
+  "aisle": "activities",
+  "name": "Winding Down",
+  "detail": "The last hour awake",
+  "albums": [
+    {"artist": "Chet Baker", "title": "Chet", "year": 1959},
+    {"artist": "John Coltrane", "title": "Ballads", "year": 1963},
+    {"artist": "Brian Eno", "title": "Another Green World", "year": 1975},
+    {"artist": "Gigi Masin", "title": "Wind", "year": 1986},
+    {"artist": "Pat Metheny & Charlie Haden", "title": "Beyond the Missouri Sky", "year": 1997},
+    {"artist": "Maxwell", "title": "Embrya", "year": 1998},
+    {"artist": "Goldfrapp", "title": "Felt Mountain", "year": 2000},
+    {"artist": "Hope Sandoval & The Warm Inventions", "title": "Bavarian Fruit Bread", "year": 2001},
+    {"artist": "Nils Frahm", "title": "Felt", "year": 2011},
+    {"artist": "A Winged Victory for the Sullen", "title": "A Winged Victory for the Sullen", "year": 2011},
+    {"artist": "Marconi Union", "title": "Weightless", "year": 2012},
+    {"artist": "Max Richter", "title": "from Sleep", "year": 2015},
+    {"artist": "Norah Jones", "title": "Day Breaks", "year": 2016},
+    {"artist": "Moses Sumney", "title": "Aromanticism", "year": 2017},
+    {"artist": "Ryuichi Sakamoto", "title": "async", "year": 2017},
+    {"artist": "Rhye", "title": "Blood", "year": 2018},
+    {"artist": "Sam Gendel & Sam Wilkes", "title": "Music for Saxofone & Bass Guitar", "year": 2018},
+    {"artist": "James Blake", "title": "Assume Form", "year": 2019},
+    {"artist": "Cigarettes After Sex", "title": "Cry", "year": 2019},
+    {"artist": "Snoh Aalegra", "title": "Ugh, those feels again", "year": 2019}
+  ]
+}

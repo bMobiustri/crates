@@ -1,0 +1,29 @@
+{
+  "id": "warm-static",
+  "order": 167,
+  "aisle": "moods",
+  "name": "Warm Static",
+  "detail": "Fuzz as a blanket",
+  "albums": [
+    {"artist": "The Jesus and Mary Chain", "title": "Psychocandy", "year": 1985},
+    {"artist": "Sonic Youth", "title": "Daydream Nation", "year": 1988},
+    {"artist": "Medicine", "title": "Shot Forth Self Living", "year": 1992},
+    {"artist": "Yo La Tengo", "title": "Painful", "year": 1993},
+    {"artist": "Swirlies", "title": "Blonder Tongue Audio Baton", "year": 1993},
+    {"artist": "Guided by Voices", "title": "Bee Thousand", "year": 1994},
+    {"artist": "Flying Saucer Attack", "title": "Further", "year": 1995},
+    {"artist": "Duster", "title": "Stratosphere", "year": 1998},
+    {"artist": "Mogwai", "title": "Come On Die Young", "year": 1999},
+    {"artist": "Philip Jeck", "title": "Stoke", "year": 2002},
+    {"artist": "Tim Hecker", "title": "Harmony in Ultraviolet", "year": 2006},
+    {"artist": "Black Moth Super Rainbow", "title": "Dandelion Gum", "year": 2007},
+    {"artist": "No Age", "title": "Nouns", "year": 2008},
+    {"artist": "Deerhunter", "title": "Microcastle", "year": 2008},
+    {"artist": "Atlas Sound", "title": "Logos", "year": 2009},
+    {"artist": "The Pains of Being Pure at Heart", "title": "The Pains of Being Pure at Heart", "year": 2009},
+    {"artist": "A Sunny Day in Glasgow", "title": "Ashes Grammar", "year": 2009},
+    {"artist": "Yuck", "title": "Yuck", "year": 2011},
+    {"artist": "They Are Gutting a Body of Water", "title": "Lucky Styles", "year": 2022},
+    {"artist": "feeble little horse", "title": "Girl with Fish", "year": 2023}
+  ]
+}

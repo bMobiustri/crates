@@ -1,7 +1,7 @@
 {
   "id": "rainy-day",
   "order": 33,
-  "section": "Moods",
+  "aisle": "moods",
   "name": "Rainy Sunday",
   "detail": "Folk and hushed songs",
   "albums": [

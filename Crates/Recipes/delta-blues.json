@@ -1,6 +1,8 @@
 {
   "id": "delta-blues",
   "order": 140,
+  "aisle": "scenes",
+  "section": "Blues",
   "genre": "Blues",
   "name": "Delta and Country Blues",
   "detail": "One voice, one guitar",

@@ -1,7 +1,8 @@
 {
   "id": "japan-city-pop",
   "order": 50,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Around the world",
   "genre": "J-Pop",
   "name": "Tokyo, City Pop and Beyond",
   "detail": "1971–1986",

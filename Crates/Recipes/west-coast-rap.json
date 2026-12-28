@@ -1,7 +1,8 @@
 {
   "id": "west-coast-rap",
   "order": 3,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Hip-Hop",
   "genre": "Hip-Hop/Rap",
   "name": "West Coast Rap",
   "detail": "1988–1996",

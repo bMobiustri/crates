@@ -1,6 +1,8 @@
 {
   "id": "psychedelic-rock",
   "order": 108,
+  "aisle": "scenes",
+  "section": "Rock & Alternative",
   "genre": "Rock",
   "name": "Psychedelic Rock",
   "detail": "1966–1970",

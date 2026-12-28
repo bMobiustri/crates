@@ -1,7 +1,8 @@
 {
   "id": "latin-ny",
   "order": 51,
-  "section": "Scenes",
+  "aisle": "scenes",
+  "section": "Around the world",
   "genre": "Latin",
   "name": "Salsa and the Nuyorican Sound",
   "detail": "1967–1980",

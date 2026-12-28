@@ -1,0 +1,30 @@
+{
+  "id": "golden-hour",
+  "order": 160,
+  "aisle": "moods",
+  "name": "Golden Hour",
+  "detail": "Last good light",
+  "albums": [
+    {"artist": "Van Morrison", "title": "Moondance", "year": 1970},
+    {"artist": "George Harrison", "title": "All Things Must Pass", "year": 1970},
+    {"artist": "Stevie Wonder", "title": "Talking Book", "year": 1972},
+    {"artist": "Shuggie Otis", "title": "Inspiration Information", "year": 1974},
+    {"artist": "Minnie Riperton", "title": "Adventures in Paradise", "year": 1975},
+    {"artist": "Jorge Ben", "title": "África Brasil", "year": 1976},
+    {"artist": "Bill Withers", "title": "Menagerie", "year": 1977},
+    {"artist": "Maze", "title": "Golden Time of Day", "year": 1978, "aliases": ["Maze featuring Frankie Beverly"]},
+    {"artist": "Nightmares on Wax", "title": "Carboot Soul", "year": 1999},
+    {"artist": "Zero 7", "title": "Simple Things", "year": 2001},
+    {"artist": "Jack Johnson", "title": "In Between Dreams", "year": 2005},
+    {"artist": "Corinne Bailey Rae", "title": "Corinne Bailey Rae", "year": 2006},
+    {"artist": "Khruangbin", "title": "The Universe Smiles Upon You", "year": 2015},
+    {"artist": "Leon Bridges", "title": "Coming Home", "year": 2015},
+    {"artist": "Natalia Lafourcade", "title": "Hasta la Raíz", "year": 2015},
+    {"artist": "Michael Kiwanuka", "title": "Love & Hate", "year": 2016},
+    {"artist": "Rex Orange County", "title": "Apricot Princess", "year": 2017},
+    {"artist": "Kacey Musgraves", "title": "Golden Hour", "year": 2018},
+    {"artist": "Mac Ayres", "title": "Something to Feel", "year": 2018},
+    {"artist": "Tom Misch", "title": "Geography", "year": 2018},
+    {"artist": "Cleo Sol", "title": "Rose in the Dark", "year": 2020}
+  ]
+}

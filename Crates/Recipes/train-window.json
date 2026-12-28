@@ -1,0 +1,30 @@
+{
+  "id": "train-window",
+  "order": 179,
+  "aisle": "activities",
+  "name": "Train Window",
+  "detail": "Watching towns go by",
+  "albums": [
+    {"artist": "Simon & Garfunkel", "title": "Parsley, Sage, Rosemary and Thyme", "year": 1966},
+    {"artist": "Pat Metheny Group", "title": "Still Life (Talking)", "year": 1987},
+    {"artist": "Penguin Cafe Orchestra", "title": "Signs of Life", "year": 1987},
+    {"artist": "Steve Reich", "title": "Different Trains / Electric Counterpoint", "year": 1989},
+    {"artist": "Stereolab", "title": "Dots and Loops", "year": 1997},
+    {"artist": "The Sea and Cake", "title": "Oui", "year": 2000},
+    {"artist": "Wilco", "title": "Yankee Hotel Foxtrot", "year": 2002},
+    {"artist": "Broken Social Scene", "title": "You Forgot It in People", "year": 2002},
+    {"artist": "The Books", "title": "The Lemon of Pink", "year": 2003},
+    {"artist": "The Postal Service", "title": "Give Up", "year": 2003},
+    {"artist": "Death Cab for Cutie", "title": "Transatlanticism", "year": 2003},
+    {"artist": "Fennesz", "title": "Venice", "year": 2004},
+    {"artist": "Sufjan Stevens", "title": "Illinois", "year": 2005},
+    {"artist": "The National", "title": "Boxer", "year": 2007},
+    {"artist": "Destroyer", "title": "Kaputt", "year": 2011},
+    {"artist": "Kurt Vile", "title": "Smoke Ring for My Halo", "year": 2011},
+    {"artist": "Bill Callahan", "title": "Apocalypse", "year": 2011},
+    {"artist": "Bonobo", "title": "Migration", "year": 2017},
+    {"artist": "Hand Habits", "title": "placeholder", "year": 2019},
+    {"artist": "Lomelda", "title": "Hannah", "year": 2020},
+    {"artist": "Cassandra Jenkins", "title": "An Overview on Phenomenal Nature", "year": 2021}
+  ]
+}

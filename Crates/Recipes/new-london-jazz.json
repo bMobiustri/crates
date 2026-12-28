@@ -1,7 +1,8 @@
 {
   "id": "new-london-jazz",
   "order": 22,
-  "section": "Eras",
+  "aisle": "scenes",
+  "section": "Jazz",
   "genre": "Jazz",
   "name": "Jazz Right Now",
   "detail": "2015–2024",

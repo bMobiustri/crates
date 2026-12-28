@@ -1,6 +1,8 @@
 {
   "id": "cool-jazz",
   "order": 130,
+  "aisle": "scenes",
+  "section": "Jazz",
   "genre": "Jazz",
   "name": "Cool Jazz",
   "detail": "California, 1950s on",

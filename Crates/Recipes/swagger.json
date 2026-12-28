@@ -1,0 +1,30 @@
+{
+  "id": "swagger",
+  "order": 154,
+  "aisle": "moods",
+  "name": "Walking Like You Own It",
+  "detail": "Strut, volume up",
+  "albums": [
+    {"artist": "T. Rex", "title": "Electric Warrior", "year": 1971},
+    {"artist": "Isaac Hayes", "title": "Shaft", "year": 1971},
+    {"artist": "The Stooges", "title": "Raw Power", "year": 1973},
+    {"artist": "AC/DC", "title": "Highway to Hell", "year": 1979},
+    {"artist": "Prince", "title": "1999", "year": 1982},
+    {"artist": "Run-DMC", "title": "Raising Hell", "year": 1986},
+    {"artist": "Janet Jackson", "title": "Control", "year": 1986},
+    {"artist": "Big Daddy Kane", "title": "Long Live the Kane", "year": 1988},
+    {"artist": "Lenny Kravitz", "title": "Are You Gonna Go My Way", "year": 1993},
+    {"artist": "The Notorious B.I.G.", "title": "Life After Death", "year": 1997},
+    {"artist": "Missy Elliott", "title": "Supa Dupa Fly", "year": 1997},
+    {"artist": "JAY-Z", "title": "The Blueprint", "year": 2001},
+    {"artist": "The Strokes", "title": "Is This It", "year": 2001},
+    {"artist": "Yeah Yeah Yeahs", "title": "Fever to Tell", "year": 2003},
+    {"artist": "Clipse", "title": "Hell Hath No Fury", "year": 2006},
+    {"artist": "Rick Ross", "title": "Teflon Don", "year": 2010},
+    {"artist": "Beyoncé", "title": "4", "year": 2011},
+    {"artist": "Pusha T", "title": "DAYTONA", "year": 2018},
+    {"artist": "Megan Thee Stallion", "title": "Good News", "year": 2020},
+    {"artist": "Beyoncé", "title": "RENAISSANCE", "year": 2022},
+    {"artist": "Doechii", "title": "Alligator Bites Never Heal", "year": 2024}
+  ]
+}
