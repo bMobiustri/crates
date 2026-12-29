@@ -33,6 +33,7 @@ struct RootView: View {
                         }
                         .navigationDestination(for: CrateAlbum.self) { AlbumView(album: $0) }
                 }
+                .keeping(model.keeper, isOn: !isPlayerOpen)
                 MiniPlayer(isPlayerOpen: $isPlayerOpen)
             }
             .background(Theme.wall)

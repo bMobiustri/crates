@@ -14,6 +14,7 @@ final class AppModel {
     let shelf: RecipeShelf
     let floor: FloorStore
     let heard: HeardStore
+    let keeper: Keeper
     private(set) var fronts: FrontCovers
     @ObservationIgnored private let remembersFronts: Bool
     @ObservationIgnored private var diggers: [String: Digger] = [:]
@@ -21,6 +22,7 @@ final class AppModel {
     init(useSampleData: Bool = LaunchOptions.useSampleData) {
         let source: any AlbumSource = useSampleData ? SampleSource() : AppleMusicSource()
         self.source = source
+        keeper = Keeper(source: source)
         let player = Player(source: source)
         self.player = player
         shelf = RecipeShelf(source: source, remembers: !useSampleData)

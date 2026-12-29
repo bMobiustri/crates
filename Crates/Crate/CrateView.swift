@@ -184,10 +184,10 @@ struct CrateView: View {
         ForEach(Array(list.enumerated()), id: \.element.id) { index, album in
             NavigationLink(value: album) { CoverView(album: album, size: .wall) }
                 .buttonStyle(.plain)
-                .overlay(alignment: .bottomTrailing) {
-                    if model.heard.isHeard(album) { HeardBadge() }
+                .contextMenu {
+                    HeardButton(album: album)
+                    KeepButtons(item: .album(album))
                 }
-                .contextMenu { HeardButton(album: album) }
                 .onAppear {
                     CoverStore.shared.prefetch(list.dropFirst(index + 1).prefix(10), size: .wall)
                     appeared(index)

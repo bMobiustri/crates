@@ -5,6 +5,7 @@ import SwiftUI
 struct PlayerView: View {
     let openAlbum: (CrateAlbum) -> Void
     @Environment(Player.self) private var player
+    @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     /// Where the thumb is. It follows the music, except while you hold it.
     @State private var position: TimeInterval = 0
@@ -33,13 +34,20 @@ struct PlayerView: View {
         .presentationDragIndicator(.visible)
         .presentationBackground(Theme.wall)
         .playbackAlert(player, isOn: true)
+        .keeping(model.keeper, isOn: true)
         .accessibilityAction(.escape) { dismiss() }
     }
 
     private func names(_ album: CrateAlbum) -> some View {
         VStack(alignment: .leading, spacing: 3) {
-            Text(player.trackTitle ?? album.title)
-                .font(Theme.font(24, .title2)).lineLimit(2).minimumScaleFactor(0.8)
+            HStack(alignment: .top, spacing: 4) {
+                Text(player.trackTitle ?? album.title)
+                    .font(Theme.font(24, .title2)).lineLimit(2).minimumScaleFactor(0.8)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                if let track = player.tracks.first(where: { $0.id == player.trackID }) {
+                    SongMenu(track: track, album: album).padding(.top, -6)
+                }
+            }
             Button { openAlbum(album) } label: {
                 HStack(spacing: 6) {
                     Text("\(album.title), \(album.artist)").lineLimit(1)

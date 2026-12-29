@@ -6,6 +6,8 @@ actor AppleMusicSource: AlbumSource {
     private var loaded: [String: Album] = [:]
     private var loading: [String: Task<Album, Error>] = [:]
     let api = AppleMusicAPI()
+    /// Playlists by ID, from the last time they were listed.
+    var myPlaylists: [String: Playlist] = [:]
 
     func album(for recipe: RecipeAlbum) async throws -> CrateAlbum? {
         // Apple's search sometimes trips over an artist's name, so a miss gets a second try by title.
@@ -51,7 +53,14 @@ actor AppleMusicSource: AlbumSource {
 }
 
 enum SourceError: LocalizedError {
-    case albumUnavailable
+    case albumUnavailable, songUnavailable, playlistUnavailable, syncIsOff
 
-    var errorDescription: String? { "This album isn't available on Apple Music right now." }
+    var errorDescription: String? {
+        switch self {
+        case .albumUnavailable: "This album isn't available on Apple Music right now."
+        case .songUnavailable: "This song isn't available on Apple Music right now."
+        case .playlistUnavailable: "That playlist isn't in your library any more."
+        case .syncIsOff: "Turn on Sync Library for Music in the Settings app, then try again."
+        }
+    }
 }

@@ -31,8 +31,8 @@ enum Aisle: String, Codable, CaseIterable, Identifiable, Sendable {
         switch self {
         case .new: "New arrivals"
         case .throwback: "Throwback"
-        case .year: "By year"
-        case .genre: "By genre"
+        case .year: "Year"
+        case .genre: "Genre"
         case .scenes: "Scenes & Eras"
         case .moods: "Moods"
         case .activities: "Activities"
@@ -87,7 +87,7 @@ enum Stocking {
         add("new-popular", "New and popular", "The last two months", .new,
             everyChart.filter { $0.released >= twoMonthsAgo }.sorted(by: newestFirst))
         for chart in charts {
-            add("new-\(chart.genre)", "New \(chart.genre)", "The last six months", .new, section: "By genre",
+            add("new-\(chart.genre)", "New \(chart.genre)", "The last six months", .new, section: "Genre",
                 chart.albums.filter { $0.released >= halfYearAgo }.sorted(by: newestFirst))
         }
 

@@ -73,6 +73,13 @@ protocol AlbumSource: Sendable {
     func favorites() async -> [Favorites]
     /// Label, release date and songwriters.
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes
+    func isInLibrary(_ album: CrateAlbum) async -> Bool
+    /// Saves an album or song to the person's Apple Music library.
+    func save(_ item: Keepsake) async throws
+    /// The person's own playlists.
+    func playlists() async throws -> [PlaylistName]
+    func add(_ item: Keepsake, to playlist: PlaylistName) async throws
+    func createPlaylist(named name: String, with item: Keepsake) async throws
 }
 
 /// One of Apple's most-played lists.

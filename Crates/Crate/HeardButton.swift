@@ -16,18 +16,3 @@ struct HeardButton: View {
         .sensoryFeedback(.selection, trigger: isHeard)
     }
 }
-
-/// The small check on the cover of an album you've heard.
-struct HeardBadge: View {
-    var body: some View {
-        Image(systemName: "checkmark")
-            .font(.system(size: 11, weight: .bold))
-            .foregroundStyle(.white)
-            .frame(width: 24, height: 24)
-            .background(Theme.accent, in: .circle)
-            .overlay { Circle().stroke(Theme.paper, lineWidth: 1.5) }
-            .padding(8)
-            .allowsHitTesting(false)
-            .accessibilityLabel("Heard")
-    }
-}

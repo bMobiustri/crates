@@ -31,6 +31,11 @@ struct SampleSource: AlbumSource {
     }
 
     func libraryPlays() async -> [Play] { [] }
+    func isInLibrary(_ album: CrateAlbum) async -> Bool { false }
+    func save(_ item: Keepsake) async throws { try await Task.sleep(for: .milliseconds(300)) }
+    func playlists() async throws -> [PlaylistName] { ["Sunday drive", "Kitchen", "For Sam"].map { PlaylistName(id: $0, name: $0) } }
+    func add(_ item: Keepsake, to playlist: PlaylistName) async throws { try await Task.sleep(for: .milliseconds(300)) }
+    func createPlaylist(named name: String, with item: Keepsake) async throws {}
     func favorites() async -> [Favorites] {
         [Favorites(name: "Heavy rotation", albums: [Play(track: "", album: "Aquemini", artist: "OutKast")])]
     }

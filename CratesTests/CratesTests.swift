@@ -103,6 +103,41 @@ private struct PatchySource: AlbumSource {
     func libraryPlays() async -> [Play] { [] }
     func favorites() async -> [Favorites] { [] }
     func sleeveNotes(of album: CrateAlbum) async -> SleeveNotes { SleeveNotes() }
+    func isInLibrary(_ album: CrateAlbum) async -> Bool { false }
+    func save(_ item: Keepsake) async throws { throw SourceError.syncIsOff }
+    func playlists() async throws -> [PlaylistName] { [] }
+    func add(_ item: Keepsake, to playlist: PlaylistName) async throws { throw URLError(.timedOut) }
+    func createPlaylist(named name: String, with item: Keepsake) async throws {}
+}
+
+@MainActor
+struct KeeperTests {
+    private let album = CrateAlbum(id: "1", title: "ATLiens", artist: "OutKast", year: 1996, artwork: nil, color: nil)
+
+    @Test func savesAnAlbumAndSaysSo() async {
+        let keeper = Keeper(source: SampleSource())
+        await keeper.save(.album(album))
+        #expect(keeper.saved == ["1"] && keeper.notice == "Saved ATLiens to your library" && !keeper.isBusy)
+    }
+
+    @Test func explainsWhatWentWrong() async {
+        let keeper = Keeper(source: PatchySource())
+        await keeper.save(.album(album))
+        #expect(keeper.saved.isEmpty && keeper.notice?.contains("Sync Library") == true)
+        keeper.choosing = .album(album)
+        // The list stays open when adding fails, and closes when it works.
+        #expect(await keeper.add(.album(album), to: PlaylistName(id: "a", name: "Kitchen"))?.hasPrefix("Couldn't add to Kitchen") == true)
+        #expect(keeper.choosing != nil)
+        #expect(await keeper.add(.album(album), toNewPlaylist: "New") == nil)
+        #expect(keeper.choosing == nil && keeper.notice == "Added ATLiens to New")
+    }
+
+    @Test func readsWhetherAnAlbumIsInTheLibrary() throws {
+        func read(_ json: String) throws -> Bool { try JSONDecoder().decode(InLibraryPayload.self, from: Data(json.utf8)).isInLibrary }
+        #expect(try read(#"{"data":[{"id":"1","relationships":{"library":{"data":[{"id":"l.x","type":"library-albums"}]}}}]}"#))
+        #expect(try !read(#"{"data":[{"id":"1","relationships":{"library":{"data":[]}}}]}"#))
+        #expect(try !read(#"{"data":[{"id":"1"}]}"#))
+    }
 }
 
 @MainActor

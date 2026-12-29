@@ -27,7 +27,10 @@ struct AlbumView: View {
                     playButton
                     HeardButton(album: album).buttonStyle(.paperLabel)
                 }
-                .padding(.vertical, 18)
+                .padding(.top, 18)
+                keepButtons
+                    .padding(.top, 10)
+                    .padding(.bottom, 18)
                 trackList
             }
             .padding(20)
@@ -36,6 +39,7 @@ struct AlbumView: View {
         .foregroundStyle(Theme.ink)
         .navigationBarTitleDisplayMode(.inline)
         .task(id: album.id) { await loadTracks() }
+        .task(id: album.id) { await model.keeper.check(album) }
     }
 
     private var playButton: some View {
@@ -49,6 +53,24 @@ struct AlbumView: View {
                 .frame(maxWidth: .infinity)
         }
         .buttonStyle(.primaryLabel)
+    }
+
+    private var keepButtons: some View {
+        let isSaved = model.keeper.saved.contains(album.id)
+        return HStack(spacing: 10) {
+            Button { Task { await model.keeper.save(.album(album)) } } label: {
+                Label(isSaved ? "In Library" : "Save to Library", systemImage: isSaved ? "checkmark" : "plus")
+                    .frame(maxWidth: .infinity)
+            }
+            .disabled(isSaved || model.keeper.isBusy)
+            Button { model.keeper.choosing = .album(album) } label: {
+                Label("Playlist", systemImage: "text.badge.plus").frame(maxWidth: .infinity)
+            }
+            .accessibilityLabel("Add to playlist")
+        }
+        .buttonStyle(.paperLabel)
+        .lineLimit(1)
+        .minimumScaleFactor(0.7)
     }
 
     @ViewBuilder private var trackList: some View {
@@ -69,24 +91,27 @@ struct AlbumView: View {
 
     private func row(_ track: AlbumTrack) -> some View {
         let isOn = isCurrent && player.trackID == track.id
-        return Button { Task { await player.play(album, from: track) } } label: {
-            HStack(spacing: 14) {
-                Text("\(track.number)").foregroundStyle(isOn ? Theme.accent : Theme.muted).frame(width: 26, alignment: .leading)
-                Text(track.title).lineLimit(2).multilineTextAlignment(.leading)
-                    .foregroundStyle(isOn ? Theme.accent : Theme.ink)
-                Spacer(minLength: 8)
-                if let duration = track.duration {
-                    Text(Duration.seconds(duration), format: .time(pattern: .minuteSecond))
-                        .foregroundStyle(Theme.muted).monospacedDigit()
+        return HStack(spacing: 0) {
+            Button { Task { await player.play(album, from: track) } } label: {
+                HStack(spacing: 14) {
+                    Text("\(track.number)").foregroundStyle(isOn ? Theme.accent : Theme.muted).frame(width: 26, alignment: .leading)
+                    Text(track.title).lineLimit(2).multilineTextAlignment(.leading)
+                        .foregroundStyle(isOn ? Theme.accent : Theme.ink)
+                    Spacer(minLength: 8)
+                    if let duration = track.duration {
+                        Text(Duration.seconds(duration), format: .time(pattern: .minuteSecond))
+                            .foregroundStyle(Theme.muted).monospacedDigit()
+                    }
                 }
+                .font(Theme.font(17, .body))
+                .frame(minHeight: 48)
+                .contentShape(.rect)
             }
-            .font(Theme.font(17, .body))
-            .frame(minHeight: 48)
-            .contentShape(.rect)
-            .overlay(alignment: .top) { Theme.line.frame(height: 1) }
+            .buttonStyle(.plain)
+            .accessibilityAddTraits(isOn ? .isSelected : [])
+            SongMenu(track: track, album: album)
         }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(isOn ? .isSelected : [])
+        .overlay(alignment: .top) { Theme.line.frame(height: 1) }
     }
 
     private func loadTracks() async {
